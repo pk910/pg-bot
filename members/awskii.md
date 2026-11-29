@@ -868,6 +868,11 @@ Team: Erigon
 * [Commit] [db/snaptype: use registered Caplin types instead of name prefixes (#26879)](https://github.com/erigontech/erigon/commit/b7f19389f9c312a14d97057856b7dfed4bee2245) - 2026-11-27
 * [Commit] [cmd/capcli: check Beacon API status before decoding and close bodies (#26880)](https://github.com/erigontech/erigon/commit/e22984a4d5ff74fe62ec1ad9155ad053656ab13e) - 2026-11-27
 * [Commit] [execution/commitment, rpc/jsonrpc: apply the #26898 review cleanups (#26918)](https://github.com/erigontech/erigon/commit/e3ba1d059c9eead70a82a11f4b9e5595b983c0c3) - 2026-11-27
+* [Review] [Review on: execution/stagedsync: re-run a stale tx after its writer commits, not tx-1](https://github.com/erigontech/erigon/pull/26974#pullrequestreview-6095979968) - 2026-11-28
+* [Review] [Review on: db/state, execution/state: store executed code without a second copy](https://github.com/erigontech/erigon/pull/26995#pullrequestreview-6096852204) - 2026-11-28
+* [Issue] [tracers/js: a global regexp call in a JS tracer runs past the trace timeout](https://github.com/erigontech/erigon/issues/27002) - 2026-11-28
+* [Commit] [execution/stagedsync: re-run a stale tx after its writer commits, not tx-1 (#26974)](https://github.com/erigontech/erigon/commit/ed7c836ba3261dd65ecbdc926300f0c76689ab18) - 2026-11-29
+* [Commit] [execution/p2p, node/ethconfig: make block download limits configurable (#26762)](https://github.com/erigontech/erigon/commit/57dd451de043b08f6bfc38cca7988f4ace0d4cef) - 2026-11-28
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

@@ -166,6 +166,12 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6092642078) - 2026-11-27
 * [Review] [Review on: FlatDb: set long-finality reorg backstop to EIP-8252 retention window](https://github.com/NethermindEth/nethermind/pull/16457#pullrequestreview-6092372224) - 2026-11-27
 * [Commit] [perf(light-client): reduce memory and metrics traffic (#16396)](https://github.com/NethermindEth/nethermind/commit/797cacaad25cac2080b3ed65e54a0577f8a482af) - 2026-11-27
+* [Review] [Review on: feat(discovery): limit discv4 routing-table entries per subnet](https://github.com/NethermindEth/nethermind/pull/16416#pullrequestreview-6099084598) - 2026-11-28
+* [Review] [Review on: perf(flat): keep catch-up sync off the persisted-snapshot tier and unblock its writers](https://github.com/NethermindEth/nethermind/pull/16413#pullrequestreview-6099272596) - 2026-11-28
+* [Review] [Review on: FlatDb: set long-finality reorg backstop to EIP-8252 retention window](https://github.com/NethermindEth/nethermind/pull/16457#pullrequestreview-6098717233) - 2026-11-28
+* [Review] [Review on: fix(xdc): keep the XDC header type when tracing and drop blob gas from processed headers](https://github.com/NethermindEth/nethermind/pull/16400#pullrequestreview-6099417769) - 2026-11-28
+* [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6098812958) - 2026-11-28
+* [Review] [Review on: chore(chains): update JOC mainnet bootnodes](https://github.com/NethermindEth/nethermind/pull/16394#pullrequestreview-6099356580) - 2026-11-28
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 
