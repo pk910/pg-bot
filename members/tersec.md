@@ -43,6 +43,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [update to Nim 2.2.14 (#5111)](https://github.com/status-im/nimbus-eth1/commit/64523a79401c581b03bb32f7c9a373edccd7a4e5) - 2026-10-28
 * [Commit] [switch Nim version check to simple >= (#5108)](https://github.com/status-im/nimbus-eth1/commit/a37448affff0ccde0cdf3299348490e73ef37361) - 2026-10-28
 * [Review] [Review on: proxy: abstract storage to store checkpoints](https://github.com/status-im/nimbus-eth1/pull/5103#pullrequestreview-5815537278) - 2026-11-07
+* [Pull Request] [bump nimbus-eth2](https://github.com/status-im/nimbus-eth1/pull/5231) - 2026-11-30
+* [Commit] [bump nimbus-eth2 (#5231)](https://github.com/status-im/nimbus-eth1/commit/860e35141c8d21636d9ab15b1523c6e1ffbab976) - 2026-11-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
 * [Review] [Review on: loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159#pullrequestreview-5377368273) - 2026-10-01
@@ -142,6 +144,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [update zlib to v1.4](https://github.com/status-im/nimbus-eth2/pull/9488) - 2026-11-28
 * [Pull Request] [schedule Hoodi Glamsterdam activation at epoch 143616](https://github.com/status-im/nimbus-eth2/pull/9487) - 2026-11-28
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6099893399) - 2026-11-28
+* [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6102473592) - 2026-11-29
+* [Review] [Review on: Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486#pullrequestreview-6103156680) - 2026-11-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

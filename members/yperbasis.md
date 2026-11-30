@@ -624,6 +624,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [txpool: delete pool DB rows that addLocked rejects on reload (#26828)](https://github.com/erigontech/erigon/commit/2d50a904afd09237cf50f77209e4d1bf339b81ee) - 2026-11-27
 * [Commit] [execution: require a changeset for each block an unwind removes (#26934)](https://github.com/erigontech/erigon/commit/76c8a57383f41d4c2e76f60b38a3d25c51d679b1) - 2026-11-28
 * [Commit] [rpc, state: replay witnesses with code written earlier in the block (#26952)](https://github.com/erigontech/erigon/commit/94b9cca54c76fd316e0a3fb7963ef96b39f22667) - 2026-11-28
+* [Issue] [cl/spectest: remove the Gloas envelope failure budget after the trie fix](https://github.com/erigontech/erigon/issues/27044) - 2026-11-29
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
