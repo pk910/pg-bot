@@ -200,6 +200,10 @@ Github: [@matkt](https://github.com/matkt)
 * [Review] [Review on: Make cancellation win over background failure in BAL state root committer](https://github.com/besu-eth/besu/pull/12057#pullrequestreview-6087551414) - 2026-11-27
 * [Pull Request] [SNAP2: keep the back-fill off syncing peers](https://github.com/besu-eth/besu/pull/12064) - 2026-11-27
 * [Review] [Review on: [5/5] snap/2 sorted ingest: write the downloaded state as sorted files](https://github.com/besu-eth/besu/pull/11856#pullrequestreview-6084647577) - 2026-11-27
+* [Review] [Review on: [1/5] Optimistic processor handoff: index the storage slots each run read and wrote](https://github.com/besu-eth/besu/pull/12044#pullrequestreview-6126113692) - 2026-12-01
+* [Review] [Review on: Document how the SNAP2 sync works](https://github.com/besu-eth/besu/pull/12061#pullrequestreview-6126458103) - 2026-12-01
+* [Review] [Review on: Read cleared Bonsai storage as zero after commit](https://github.com/besu-eth/besu/pull/11647#pullrequestreview-6126482818) - 2026-12-01
+* [Review] [Review on: SNAP2: keep the back-fill off syncing peers](https://github.com/besu-eth/besu/pull/12064#pullrequestreview-6126515530) - 2026-12-01
 ## Q3 2026
 
 

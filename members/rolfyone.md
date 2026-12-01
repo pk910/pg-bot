@@ -308,6 +308,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793#pullrequestreview-6106816980) - 2026-11-30
 * [Review] [Review on: Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788#pullrequestreview-6105943261) - 2026-11-30
 * [Review] [Review on: allow higher bid from the same builder when proposing](https://github.com/Consensys-Incorporated/teku/pull/11778#pullrequestreview-6104749309) - 2026-11-29
+* [Review] [Review on: Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793#pullrequestreview-6117910998) - 2026-11-30
+* [Pull Request] [Remove dead clause from interchange version check](https://github.com/Consensys-Incorporated/teku/pull/11806) - 2026-12-01
+* [Pull Request] [Drop REST headers set after an async response ended](https://github.com/Consensys-Incorporated/teku/pull/11805) - 2026-12-01
+* [Pull Request] [Resolve votes for pre-Gloas blocks to the base node](https://github.com/Consensys-Incorporated/teku/pull/11803) - 2026-12-01
+* [Review] [Review on: Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799#pullrequestreview-6121513542) - 2026-11-30
+* [Issue] [when cleandb is run, cleanup the other persistance files](https://github.com/Consensys-Incorporated/teku/issues/11810) - 2026-12-01
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Issue] [heze-devnet-2 on master raised an error](https://github.com/ethpandaops/dora/issues/900) - 2026-10-13
 

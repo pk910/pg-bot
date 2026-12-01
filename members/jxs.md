@@ -26,6 +26,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajxs)
 * [Pull Request] [Remove `AppRequestId` in favor of `Option<SyncRequestId>`](https://github.com/sigp/lighthouse/pull/10398) - 2026-10-20
 * [Review] [Review on: Remove `AppRequestId` in favor of `Option<SyncRequestId>`](https://github.com/sigp/lighthouse/pull/10398#pullrequestreview-5589194943) - 2026-10-20
 * [Pull Request] [reclaim timed-out inbound RPC substreams](https://github.com/sigp/lighthouse/pull/10486) - 2026-10-28
+* [Pull Request] [update libp2p](https://github.com/sigp/lighthouse/pull/10605) - 2026-12-01
 [sigp/enr](https://github.com/sigp/enr)
 * [Review] [Review on: Replace Decodable impl with Enr::decode returning enr::Error](https://github.com/sigp/enr/pull/93#pullrequestreview-5557791526) - 2026-10-17
 ## Q3 2026

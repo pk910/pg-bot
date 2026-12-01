@@ -42,6 +42,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Commit] [Fix BlobSidecarsByRange handling of requests at the Deneb and Fulu fork boundaries (#11762)](https://github.com/Consensys-Incorporated/teku/commit/b1c389d883b2dbf6dbd7ddc0857783d85d967b69) - 2026-11-27
 * [Pull Request] [enable blobdb by default](https://github.com/Consensys-Incorporated/teku/pull/11791) - 2026-11-30
 * [Review] [Review on: Pin snappy-java to 1.1.10.12](https://github.com/Consensys-Incorporated/teku/pull/11789#pullrequestreview-6106016275) - 2026-11-30
+* [Review] [Review on: Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793#pullrequestreview-6123596598) - 2026-12-01
+* [Pull Request] [Reject `BlobSidecarsByRoot` requests longer than the spec limit](https://github.com/Consensys-Incorporated/teku/pull/11804) - 2026-12-01
+* [Review] [Review on: Reject `BlobSidecarsByRoot` requests longer than the spec limit](https://github.com/Consensys-Incorporated/teku/pull/11804#pullrequestreview-6125503323) - 2026-12-01
+* [Review] [Review on: Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808#pullrequestreview-6124635993) - 2026-12-01
+* [Review] [Review on: Verify Maven Central deployment state after publishing](https://github.com/Consensys-Incorporated/teku/pull/11807#pullrequestreview-6124655979) - 2026-12-01
+* [Commit] [Reject `BlobSidecarsByRoot` requests longer than the spec limit (#11804)](https://github.com/Consensys-Incorporated/teku/commit/a78c9ae4730b2c33dafd8e27976847aee387dea5) - 2026-12-01
 ## Q3 2026
 
 

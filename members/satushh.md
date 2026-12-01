@@ -107,6 +107,8 @@ Github: [@satushh](https://github.com/satushh)
 * [Commit] [Mark attester slashings seen before inserting them into the pool (#17888)](https://github.com/OffchainLabs/prysm/commit/241c0c47f7f06d6d343cc8a27916f72314da1c20) - 2026-11-23
 * [Review] [Review on: Return the decode error from the remote web3signer client's response unmarshalling](https://github.com/OffchainLabs/prysm/pull/17321#pullrequestreview-6041950951) - 2026-11-24
 * [Pull Request] [Reschedule the Gloas fork on Hoodi](https://github.com/OffchainLabs/prysm/pull/17938) - 2026-11-26
+* [Review] [Review on: Remove the deprecated /prysm/v1/beacon/blobs endpoint](https://github.com/OffchainLabs/prysm/pull/17948#pullrequestreview-6117464573) - 2026-11-30
+* [Review] [Review on: `ComputeCommittee`: Copy the committee out instead of returning subslice](https://github.com/OffchainLabs/prysm/pull/17606#pullrequestreview-6112503425) - 2026-11-30
 ## Q3 2026
 
 

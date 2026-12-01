@@ -173,6 +173,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(config): expand ${VAR} in config values (bogota-devnet-2)](https://github.com/ethpandaops/xatu/pull/985) - 2026-11-27
 * [Review] [Review on: feat(config): expand ${VAR} in sentry, cannon and consumoor configs; fix xatu output authorization override](https://github.com/ethpandaops/xatu/pull/984#pullrequestreview-6083921497) - 2026-11-27
 * [Commit] [Merge pull request #984 from ethpandaops/fix/config-env-sentry-cannon-consumoor](https://github.com/ethpandaops/xatu/commit/79b66ab25b180168ace0ac31d2e93f478963d7d7) - 2026-11-27
+* [Pull Request] [feat: receive client telemetry events over OTLP in the sentry (otel_pq_*)](https://github.com/ethpandaops/xatu/pull/1000) - 2026-12-01
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

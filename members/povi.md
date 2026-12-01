@@ -120,6 +120,9 @@ Team: Grandine
 * [Review] [Review on: Look up v2 aggregate attestations by data root](https://github.com/grandinetech/grandine/pull/1080#pullrequestreview-6089973131) - 2026-11-27
 * [Issue] [Update to consensus specs v1.7.0-beta.5](https://github.com/grandinetech/grandine/issues/1079) - 2026-11-27
 * [Commit] [Skip FCU for heads the execution engine rejected](https://github.com/grandinetech/grandine/commit/9261c9ec6fb0584c5154d8e1d5b1c2c88fc4b3f2) - 2026-11-27
+* [Pull Request] [Feature/consensus specs v1.7.0 beta.5](https://github.com/grandinetech/grandine/pull/1084) - 2026-11-30
+* [Pull Request] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082) - 2026-11-30
+* [Commit] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/commit/b0b6fc6b6e075eb1007b38c520bf8189b9c16f51) - 2026-11-30
 ## Q3 2026
 
 

@@ -513,6 +513,16 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [engine_getBlobsV4: when is a blob available?](https://github.com/ethereum/execution-apis/issues/1046) - 2026-11-28
 * [Issue] [eth_simulateV1: a call that names more gas than the global gas limit left](https://github.com/ethereum/execution-apis/issues/1047) - 2026-11-29
 * [Commit] [engine: allow null withdrawals in ExecutionPayloadBodyV1 and V2 (#1022)](https://github.com/ethereum/execution-apis/commit/1159cb0b4a5e3be2b11ffc6dc2d19d8a13432d0a) - 2026-11-29
+* [Commit] [Look up transactions by hash on the canonical chain only (#1008)](https://github.com/ethereum/execution-apis/commit/88d5b7b00961c366b07b93bcaa55518849fa8d4e) - 2026-11-30
+* [Commit] [engine: use a full blob and its cell proofs in the getPayloadV6 example (#1029)](https://github.com/ethereum/execution-apis/commit/e7f9579df878944ed16a2cd9d51c4979c7bee53b) - 2026-11-30
+* [Commit] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6 (#1007)](https://github.com/ethereum/execution-apis/commit/7e72c46745ccc3395f80843b9caa5edf595af04f) - 2026-11-30
+* [Commit] [Replace the eth_getLogs example with one whose result matches its filter (#1024)](https://github.com/ethereum/execution-apis/commit/2b6541f3fe136094854098c404e733085ac510d5) - 2026-11-30
+* [Commit] [debug: fix summary of debug_getRawTransaction (#1018)](https://github.com/ethereum/execution-apis/commit/2743d020052f77b36d8e97bad958e5f26bd9378c) - 2026-11-30
+* [Commit] [Fix example transaction hashes in submit.yaml (#1016)](https://github.com/ethereum/execution-apis/commit/5119af835668900f467f6ded40dd6a81629d5108) - 2026-11-30
+* [Commit] [Type the authorization chainId and nonce as uint256 and uint64 (#1015)](https://github.com/ethereum/execution-apis/commit/6935ba939681f0b60e9cba95dccea015e5f167b4) - 2026-11-30
+* [Commit] [Type the withdrawal amount as uint64 (#1013)](https://github.com/ethereum/execution-apis/commit/80c01b972eff24a4e9acd701502176ab365bc223) - 2026-11-30
+* [Commit] [Require an even number of hex digits in bytes (#1023)](https://github.com/ethereum/execution-apis/commit/2ed771dbed42617a68d561e6832e6374ba2f3c9a) - 2026-11-30
+* [Commit] [engine: replace the blockAccessList of the engine_newPayloadV5 example with a valid encoding (#1026)](https://github.com/ethereum/execution-apis/commit/b06abee59b78f9f18d5cf640d981507a2a9eeecb) - 2026-11-30
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -528,6 +538,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Which gas price and origin should a system call see?](https://github.com/ethereum/execution-specs/issues/4096) - 2026-11-28
 * [Issue] [Negative refund counter after an authorization destroys an empty account with storage](https://github.com/ethereum/execution-specs/issues/4095) - 2026-11-28
 * [Issue] [Six Amsterdam docstrings and comments disagree with the code or the EIPs](https://github.com/ethereum/execution-specs/issues/4102) - 2026-11-29
+* [Commit] [docs(spec-specs): describe the header gas used under EIP-8037 (#4099)](https://github.com/ethereum/execution-specs/commit/6d91dc40b592c16a8e8bb4944f4407222f8f04de) - 2026-11-30
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 

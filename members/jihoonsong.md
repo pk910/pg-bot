@@ -49,6 +49,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Commit] [Clarify honest validator's IL proposal (#5792)](https://github.com/ethereum/consensus-specs/commit/45fba517b6beb562f2b9d7a58f8eeece318ba64a) - 2026-11-20
 * [Review] [Review on: Extend Gloas optimistic sync in Heze](https://github.com/ethereum/consensus-specs/pull/5852#pullrequestreview-6013578173) - 2026-11-22
 * [Review] [Review on: Ignore execution payload bids a proposer cannot select](https://github.com/ethereum/consensus-specs/pull/5803#pullrequestreview-6077619745) - 2026-11-26
+* [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6127440411) - 2026-12-01
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 
@@ -62,6 +63,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470#pullrequestreview-5648081896) - 2026-10-26
 * [Review] [Review on: Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470#pullrequestreview-5992463980) - 2026-11-20
 * [Commit] [Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/commit/fbc43ec3a187f0b3dd448e995a041227f4baa7b1) - 2026-11-27
+* [Review] [Review on: Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/pull/12723#pullrequestreview-6128585891) - 2026-12-01
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [FOCIL Breakout #44, October 13, 2026](https://github.com/ethereum/pm/issues/2268) - 2026-10-12
 * [Issue] [FOCIL Breakout #45, October 27, 2026](https://github.com/ethereum/pm/issues/2286) - 2026-10-26

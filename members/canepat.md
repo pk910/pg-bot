@@ -53,6 +53,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [eez: compose L2 calls to L1 into steady Sync blocks](https://github.com/erigontech/erigon/pull/26836) - 2026-11-25
 * [Pull Request] [eez: post batches under the manager's quorum and harden recovery](https://github.com/erigontech/erigon/pull/26909) - 2026-11-27
 * [Review] [Review on: eez: post batches under the manager's quorum and harden recovery](https://github.com/erigontech/erigon/pull/26909#pullrequestreview-6082119824) - 2026-11-27
+* [Pull Request] [eez: retain prover sessions and prevalidate committed blocks](https://github.com/erigontech/erigon/pull/27088) - 2026-12-01
+* [Review] [Review on: eez: retain prover sessions and prevalidate committed blocks](https://github.com/erigontech/erigon/pull/27088#pullrequestreview-6121465161) - 2026-11-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: rpc_pattern_gen: eth_getLogs filter families and or-lists, profiles drawn from the window](https://github.com/erigontech/rpc-tests/pull/624#pullrequestreview-5556942658) - 2026-10-17
 * [Review] [Review on: rpc_pattern_gen: gzip the output tar when --out ends in .tar.gz or .tgz](https://github.com/erigontech/rpc-tests/pull/625#pullrequestreview-5556945322) - 2026-10-17

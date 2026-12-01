@@ -32,6 +32,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [db/state/statecfg: bump code .kv/.v/.ef and storage .kv versions (#26817)](https://github.com/erigontech/erigon/commit/2841804a8ebbb7e595d3cc4aaaf5329bf79b18fb) - 2026-11-25
 * [Commit] [cmd/bumper: rename the .ef and .efi files of domains (#26871)](https://github.com/erigontech/erigon/commit/b01e6878e69e8935b9dced8dfb14c8207f69a63c) - 2026-11-26
 * [Issue] [bsc: test and fix RPC on Chapel and bsc](https://github.com/erigontech/erigon/issues/26922) - 2026-11-27
+* [Pull Request] [db/kv/prune, db/kv/mdbx: run the prune scan loops in native code](https://github.com/erigontech/erigon/pull/27130) - 2026-12-01
+* [Commit] [cmd/integration: stage_custom_trace asks to enable persisted receipts when producing rcache (#27083)](https://github.com/erigontech/erigon/commit/f53a3fc08af90d117d4df05669ff281490148189) - 2026-12-01
 ## Q3 2026
 
 
