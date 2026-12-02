@@ -123,6 +123,8 @@ Team: Grandine
 * [Pull Request] [Feature/consensus specs v1.7.0 beta.5](https://github.com/grandinetech/grandine/pull/1084) - 2026-11-30
 * [Pull Request] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082) - 2026-11-30
 * [Commit] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/commit/b0b6fc6b6e075eb1007b38c520bf8189b9c16f51) - 2026-11-30
+* [Pull Request] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088) - 2026-12-02
+* [Commit] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/commit/e8050bccdaf8a2fee3d33d71df822d81ac337099) - 2026-12-02
 ## Q3 2026
 
 

@@ -132,6 +132,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6114190618) - 2026-11-30
 * [Pull Request] [Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799) - 2026-11-30
 * [Pull Request] [Validate slot for sidecar returned from byRoot handler](https://github.com/Consensys-Incorporated/teku/pull/11798) - 2026-11-30
+* [Review] [Review on: Read the recorded storage mode in the weak subjectivity command](https://github.com/Consensys-Incorporated/teku/pull/11814#pullrequestreview-6138567724) - 2026-12-01
 ## Q3 2026
 
 

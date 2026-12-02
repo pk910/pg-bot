@@ -111,6 +111,13 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: chore(rpc): create `LiveBlock` model for blocks from RPC](https://github.com/ethereum/execution-specs/pull/3381#pullrequestreview-6125339195) - 2026-12-01
 * [Review] [Review on: feat(test-types, test-forks, test-tools): add fork-aware tx protection, EIP-150 call gas helpers and `Operands`](https://github.com/ethereum/execution-specs/pull/4091#pullrequestreview-6125428657) - 2026-12-01
 * [Review] [Review on: docs(spec-specs): describe the header gas used under EIP-8037](https://github.com/ethereum/execution-specs/pull/4099#pullrequestreview-6112927156) - 2026-11-30
+* [Review] [Review on: refactor(tests): derive amsterdam mainnet test gas limits, add EIP-7778/8070](https://github.com/ethereum/execution-specs/pull/3884#pullrequestreview-6151003439) - 2026-12-02
+* [Review] [Review on: feat(test-benchmark): benchmark blocks rejected for a false BAL](https://github.com/ethereum/execution-specs/pull/4019#pullrequestreview-6150473057) - 2026-12-02
+* [Review] [Review on: 🏌️perf(test-specs):  Speed up BAL invariant check ](https://github.com/ethereum/execution-specs/pull/4114#pullrequestreview-6150944724) - 2026-12-02
+* [Review] [Review on: feat(tests): test BAL factory nonce when create init code fails](https://github.com/ethereum/execution-specs/pull/4113#pullrequestreview-6147822332) - 2026-12-02
+* [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6146442197) - 2026-12-02
+* [Commit] [feat(test-benchmark): benchmark blocks rejected for a false BAL (#4019)](https://github.com/ethereum/execution-specs/commit/be65a87322b82b11246ca052b2c053583231a927) - 2026-12-02
+* [Commit] [feat(test-execution): verify block access lists against the network (#3915)](https://github.com/ethereum/execution-specs/commit/b6c7852410c385bf9db95f96af5da81d8b10c408) - 2026-12-01
 ## Q3 2026
 
 

@@ -62,6 +62,9 @@ Team: Geth
 * [Review] [Review on: internal/ethapi: reject gasPrice with blob hashes](https://github.com/ethereum/go-ethereum/pull/35333#pullrequestreview-6112913738) - 2026-11-30
 * [Review] [Review on: ethclient: ensure FeeHistory rewardPercentiles parameter is not null](https://github.com/ethereum/go-ethereum/pull/35898#pullrequestreview-6112873565) - 2026-11-30
 * [Review] [Review on: eth/protocols/eth: drop peer info dump from skip overflow warning](https://github.com/ethereum/go-ethereum/pull/36100#pullrequestreview-6112819437) - 2026-11-30
+* [Review] [Review on: version: release v1.17.11](https://github.com/ethereum/go-ethereum/pull/36279#pullrequestreview-6151444019) - 2026-12-02
+* [Review] [Review on: eth/tracers/js: copy contract code for javascript tracers](https://github.com/ethereum/go-ethereum/pull/36277#pullrequestreview-6150249829) - 2026-12-02
+* [Commit] [core, params: schedule amsterdam fork on hoodi (#36247)](https://github.com/ethereum/go-ethereum/commit/30fb5148b2290869cc6f4bdc1a394b22aca85ab9) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

@@ -96,6 +96,8 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Commit] [BAL prefetch slot chunks (#5225)](https://github.com/status-im/nimbus-eth1/commit/ea0c7e600b6745ca1a82c3da3e7f8071a97a26cb) - 2026-11-26
 * [Pull Request] [Store contract code with its jumpdest bitmap](https://github.com/status-im/nimbus-eth1/pull/5228) - 2026-11-27
 * [Pull Request] [Warm written trie paths in a second BAL prefetch pass](https://github.com/status-im/nimbus-eth1/pull/5236) - 2026-11-30
+* [Pull Request] [Keep the RIPEMD160 touch when a failed call is rolled back](https://github.com/status-im/nimbus-eth1/pull/5244) - 2026-12-01
+* [Commit] [Keep the RIPEMD160 touch when a failed call is rolled back (#5244)](https://github.com/status-im/nimbus-eth1/commit/f030e945c206810fbb6e93c64a4ea89dcbdcfb58) - 2026-12-01
 ## Q3 2026
 
 

@@ -981,6 +981,7 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [test(state): read a block below the new persisted state during a persist (#16523)](https://github.com/NethermindEth/nethermind/commit/65c8328c21ae6fe27fac77e4c5f45ede6bc5b512) - 2026-12-01
 * [Commit] [fix(bench): read grouped reports from resume-enabled runs (#16442)](https://github.com/NethermindEth/nethermind/commit/592e27cddaf4e111a34db94ed802a2b59f6e683b) - 2026-12-01
 * [Commit] [fix(flat): discard persisted snapshots after a resync wipe (#16482)](https://github.com/NethermindEth/nethermind/commit/1126be93dab0b3a3b0b248342573ff816101e5c7) - 2026-11-30
+* [Review] [Review on: fix(tracing): align native and JavaScript tracer config parsing with Geth (NAT-18, NAT-21, JS-11, SWJ-10)](https://github.com/NethermindEth/nethermind/pull/16289#pullrequestreview-6143940308) - 2026-12-02
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026
