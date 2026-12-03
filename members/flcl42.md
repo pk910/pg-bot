@@ -172,6 +172,9 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: fix(xdc): keep the XDC header type when tracing and drop blob gas from processed headers](https://github.com/NethermindEth/nethermind/pull/16400#pullrequestreview-6099417769) - 2026-11-28
 * [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6098812958) - 2026-11-28
 * [Review] [Review on: chore(chains): update JOC mainnet bootnodes](https://github.com/NethermindEth/nethermind/pull/16394#pullrequestreview-6099356580) - 2026-11-28
+* [Commit] [fix(light-client): lift log query caps and clarify future ranges (#16513)](https://github.com/NethermindEth/nethermind/commit/e134a9c678fb2661e71bc0a44705e7249fb5a926) - 2026-12-03
+* [Commit] [fix(light-client): support longer verified log queries (#16555)](https://github.com/NethermindEth/nethermind/commit/8fd3d4744cb86f97d2b880c7a552ce4aa18bc57a) - 2026-12-03
+* [Commit] [feat(light-client): resolve safe to finalized (#16512)](https://github.com/NethermindEth/nethermind/commit/d278d6aded5d3c1471ef5e3b7f80457350860ac0) - 2026-12-03
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 

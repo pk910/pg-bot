@@ -641,6 +641,23 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix(builder): reject a builder bid deadline before the payload attestation deadline (#10811)](https://github.com/ChainSafe/lodestar/commit/055e423ed95d6d3b5159a8c4f6ecb14706db56ea) - 2026-12-02
 * [Commit] [fix(era): handle both empty-slot encodings (#10888)](https://github.com/ChainSafe/lodestar/commit/0de411e3a12d72f70fc9f19482cd18522a859af7) - 2026-12-02
 * [Commit] [fix: match payload status variants of the same root in `isDescendant()` (#10131)](https://github.com/ChainSafe/lodestar/commit/5dd2d9c725a6cb5ab3420da360a50dfc89cfb74c) - 2026-12-01
+* [Pull Request] [fix: use balance to split withdrawal_possible and withdrawal_done](https://github.com/ChainSafe/lodestar/pull/10952) - 2026-12-03
+* [Pull Request] [fix: check column order from the first column of each slot](https://github.com/ChainSafe/lodestar/pull/10954) - 2026-12-03
+* [Pull Request] [fix: apply attester slashings submitted via api to fork choice](https://github.com/ChainSafe/lodestar/pull/10953) - 2026-12-03
+* [Pull Request] [fix: return `not_found` when deleting keys without slashing protection history](https://github.com/ChainSafe/lodestar/pull/10931) - 2026-12-03
+* [Pull Request] [fix: advertise custody update slot as `earliest_available_slot`](https://github.com/ChainSafe/lodestar/pull/10916) - 2026-12-03
+* [Review] [Review on: fix: serve data columns by range in column index order](https://github.com/ChainSafe/lodestar/pull/10895#pullrequestreview-6174199787) - 2026-12-03
+* [Pull Request] [chore: merge pq-devnet-1 into pq-devnet-2](https://github.com/ChainSafe/lodestar/pull/10943) - 2026-12-03
+* [Review] [Review on: fix: model a pre-Gloas anchor of a Gloas state by its block's fork](https://github.com/ChainSafe/lodestar/pull/10881#pullrequestreview-6170912553) - 2026-12-03
+* [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6160900109) - 2026-12-02
+* [Review] [Review on: fix: ignore and slash fulu data column sidecars of a repeated proposal](https://github.com/ChainSafe/lodestar/pull/10875#pullrequestreview-6168272770) - 2026-12-03
+* [Review] [Review on: fix: count only slashable validators in attester slashing block rewards](https://github.com/ChainSafe/lodestar/pull/10903#pullrequestreview-6174199445) - 2026-12-03
+* [Review] [Review on: test: run ssz-specs v0.2.0 conformance fixtures](https://github.com/ChainSafe/lodestar/pull/10845#pullrequestreview-6174200361) - 2026-12-03
+* [Review] [Review on: fix: report a remote key repeated in one import request as duplicate](https://github.com/ChainSafe/lodestar/pull/10926#pullrequestreview-6169979187) - 2026-12-03
+* [Review] [Review on: test: commit phase0 perf state attestations and fix sanity check threshold](https://github.com/ChainSafe/lodestar/pull/8548#pullrequestreview-6174200108) - 2026-12-03
+* [Commit] [fix: return `not_found` when deleting keys without slashing protection history (#10931)](https://github.com/ChainSafe/lodestar/commit/04f41d12f7cfb63421837e571a804c6ab1a6a5ef) - 2026-12-03
+* [Commit] [chore: bump ssz to 1.9.2 (#10918)](https://github.com/ChainSafe/lodestar/commit/641ffdb07b5a87881b62a440d2be274c354d89a8) - 2026-12-03
+* [Commit] [fix: reject proposer slashings with unknown proposer index (#10908)](https://github.com/ChainSafe/lodestar/commit/a046f269a1b84a990e54155e15f54e7866e363ea) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -691,6 +708,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873) - 2026-11-27
 * [Review] [Review on: Use `get_contribution_due_ms` for the sync contribution deadline](https://github.com/ethereum/consensus-specs/pull/5903#pullrequestreview-6121736612) - 2026-11-30
 * [Commit] [Apply block messages before queued children in comptests (#5873)](https://github.com/ethereum/consensus-specs/commit/9c20be38d8d884bcff8ac0390877cc860eff63fe) - 2026-11-30
+* [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6166361934) - 2026-12-03
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

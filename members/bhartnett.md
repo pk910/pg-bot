@@ -98,6 +98,10 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Warm written trie paths in a second BAL prefetch pass](https://github.com/status-im/nimbus-eth1/pull/5236) - 2026-11-30
 * [Pull Request] [Keep the RIPEMD160 touch when a failed call is rolled back](https://github.com/status-im/nimbus-eth1/pull/5244) - 2026-12-01
 * [Commit] [Keep the RIPEMD160 touch when a failed call is rolled back (#5244)](https://github.com/status-im/nimbus-eth1/commit/f030e945c206810fbb6e93c64a4ea89dcbdcfb58) - 2026-12-01
+* [Pull Request] [Transient storage journal](https://github.com/status-im/nimbus-eth1/pull/5249) - 2026-12-03
+* [Pull Request] [Grow ConcurrentLruCache cache gradually](https://github.com/status-im/nimbus-eth1/pull/5248) - 2026-12-03
+* [Commit] [Transient storage journal (#5249)](https://github.com/status-im/nimbus-eth1/commit/8250bb58d68ef3c480cb9cb962d2e716d84db2e0) - 2026-12-03
+* [Commit] [Grow ConcurrentLruCache cache gradually (#5248)](https://github.com/status-im/nimbus-eth1/commit/c6fcd94933f74659138ee106a43a15e7f9a286f6) - 2026-12-03
 ## Q3 2026
 
 

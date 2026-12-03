@@ -275,6 +275,29 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [refactor(ssz): group operations by representation](https://github.com/ChainSafe/lodestar/pull/10871) - 2026-12-01
 * [Pull Request] [refactor(ssz): remove hashTreeRoot allocator](https://github.com/ChainSafe/lodestar/pull/10868) - 2026-12-02
 * [Commit] [refactor(ssz): remove hashTreeRoot allocator (#10868)](https://github.com/ChainSafe/lodestar/commit/acc02fe35ab8315379d580209f682a17ca1ec375) - 2026-12-02
+* [Review] [Review on: fix: era file name at the capella fork boundary](https://github.com/ChainSafe/lodestar/pull/10909#pullrequestreview-6178198018) - 2026-12-03
+* [Pull Request] [fix(sync): preserve retry deadlines on range downloads](https://github.com/ChainSafe/lodestar/pull/10946) - 2026-12-03
+* [Review] [Review on: fix: use balance to split withdrawal_possible and withdrawal_done](https://github.com/ChainSafe/lodestar/pull/10952#pullrequestreview-6179679639) - 2026-12-03
+* [Pull Request] [fix(validator): check the fee recipient before signing proposals](https://github.com/ChainSafe/lodestar/pull/10945) - 2026-12-03
+* [Pull Request] [fix(validator): validate checkpoint epochs before signing attestations](https://github.com/ChainSafe/lodestar/pull/10944) - 2026-12-03
+* [Pull Request] [fix(network): scope relayed discovery endpoints before dialing](https://github.com/ChainSafe/lodestar/pull/10955) - 2026-12-03
+* [Review] [Review on: fix: return `not_found` when deleting keys without slashing protection history](https://github.com/ChainSafe/lodestar/pull/10931#pullrequestreview-6179282669) - 2026-12-03
+* [Pull Request] [fix(sync): retry when all eligible peers have failed a range batch](https://github.com/ChainSafe/lodestar/pull/10951) - 2026-12-03
+* [Pull Request] [fix(sync): enforce the blob schedule on blocks received by range](https://github.com/ChainSafe/lodestar/pull/10948) - 2026-12-03
+* [Review] [Review on: fix: advertise custody update slot as `earliest_available_slot`](https://github.com/ChainSafe/lodestar/pull/10916#pullrequestreview-6179259094) - 2026-12-03
+* [Pull Request] [fix(sync): retry partial range downloads based on received data](https://github.com/ChainSafe/lodestar/pull/10949) - 2026-12-03
+* [Review] [Review on: perf: check new validators' deposit signatures in parallel](https://github.com/ChainSafe/lodestar/pull/10633#pullrequestreview-6179116419) - 2026-12-03
+* [Pull Request] [fix(sync): verify the target after a partial terminal batch](https://github.com/ChainSafe/lodestar/pull/10950) - 2026-12-03
+* [Pull Request] [fix(network): score gossip topics across scheduled fork boundaries](https://github.com/ChainSafe/lodestar/pull/10947) - 2026-12-03
+* [Review] [Review on: fix: serve data columns by range in column index order](https://github.com/ChainSafe/lodestar/pull/10895#pullrequestreview-6176349323) - 2026-12-03
+* [Pull Request] [chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904) - 2026-12-02
+* [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6160428190) - 2026-12-02
+* [Pull Request] [fix: update fork choice callers for state transition diagnostics](https://github.com/ChainSafe/lodestar/pull/10941) - 2026-12-03
+* [Review] [Review on: fix: update fork choice callers for state transition diagnostics](https://github.com/ChainSafe/lodestar/pull/10942#pullrequestreview-6176801202) - 2026-12-03
+* [Review] [Review on: fix: count only slashable validators in attester slashing block rewards](https://github.com/ChainSafe/lodestar/pull/10903#pullrequestreview-6176322074) - 2026-12-03
+* [Review] [Review on: test: run ssz-specs v0.2.0 conformance fixtures](https://github.com/ChainSafe/lodestar/pull/10845#pullrequestreview-6175367210) - 2026-12-03
+* [Commit] [fix: report native state transition error details (#10872)](https://github.com/ChainSafe/lodestar/commit/75ec65526aa2c08b4c89e6ed998dd5ee388aac59) - 2026-12-03
+* [Commit] [fix: drop unused allocator parameter in process_block bench (#10905)](https://github.com/ChainSafe/lodestar/commit/8a7b42b48d6ec11d75a7297007fe5c3fb6cbf9da) - 2026-12-02
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01
