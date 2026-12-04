@@ -192,6 +192,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Assert support_discount <= maximum_support in FCR](https://github.com/ethereum/consensus-specs/pull/5788#pullrequestreview-5709765684) - 2026-10-30
 * [Review] [Review on: Add support of pending parent node to the discount in FCR](https://github.com/ethereum/consensus-specs/pull/5789#pullrequestreview-5751955155) - 2026-11-03
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6092704625) - 2026-11-27
+
+[sigp/discv5](https://github.com/sigp/discv5)
+* [Issue] [`find_node_designated_peer` returns only the first NODES packet of a multi-packet response](https://github.com/sigp/discv5/issues/322) - 2026-12-04
 ## Q3 2026
 
 

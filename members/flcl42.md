@@ -175,6 +175,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Commit] [fix(light-client): lift log query caps and clarify future ranges (#16513)](https://github.com/NethermindEth/nethermind/commit/e134a9c678fb2661e71bc0a44705e7249fb5a926) - 2026-12-03
 * [Commit] [fix(light-client): support longer verified log queries (#16555)](https://github.com/NethermindEth/nethermind/commit/8fd3d4744cb86f97d2b880c7a552ce4aa18bc57a) - 2026-12-03
 * [Commit] [feat(light-client): resolve safe to finalized (#16512)](https://github.com/NethermindEth/nethermind/commit/d278d6aded5d3c1471ef5e3b7f80457350860ac0) - 2026-12-03
+* [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/16633#pullrequestreview-6185314096) - 2026-12-04
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 

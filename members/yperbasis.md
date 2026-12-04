@@ -671,6 +671,13 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [execmodule: reset the local head after catch-up rejects a block (#26176)](https://github.com/erigontech/erigon/commit/0219255c1792b0abe3f7ef88cbe86bd0513339aa) - 2026-12-03
 * [Commit] [execution, kvcache: preserve account removals in state notifications (#26175)](https://github.com/erigontech/erigon/commit/b94192693cc682917ac686d874f04b49a1dfd5ff) - 2026-12-03
 * [Commit] [execution/stagedsync: discard failed unwind requests in Sync.Run (#26174)](https://github.com/erigontech/erigon/commit/47ec0f3a0d0e340aadc2e3c2cf66103a4d6eac84) - 2026-12-03
+* [Pull Request] [execution: cover EIP-7906 keyed nonce traces for Bogota devnet-3](https://github.com/erigontech/erigon/pull/27324) - 2026-12-04
+* [Review] [Review on: txpool: retry deferred SetCode and blob inputs before applying sender penalties](https://github.com/erigontech/erigon/pull/27079#pullrequestreview-6186443176) - 2026-12-04
+* [Review] [Review on: cl, execution: validate blob gas used in headers and payloads](https://github.com/erigontech/erigon/pull/27204#pullrequestreview-6186329355) - 2026-12-04
+* [Pull Request] [execution, txpool: implement SETCODEFROM (EIP-8298) for Bogotá devnet 2](https://github.com/erigontech/erigon/pull/26570) - 2026-12-04
+* [Review] [Review on: build(deps): bump dompurify from 3.4.17 to 3.5.1 in /docs/site](https://github.com/erigontech/erigon/pull/27302#pullrequestreview-6186451122) - 2026-12-04
+* [Commit] [execution, txpool: implement SETCODEFROM (EIP-8298) for Bogotá devnet 2 (#26570)](https://github.com/erigontech/erigon/commit/59cedaff78e954c724888eab7a65d59a17f27c02) - 2026-12-04
+* [Commit] [kvcache: test that code-only notifications preserve account data (#27291)](https://github.com/erigontech/erigon/commit/1032038d6fae292312cbcb10d703cbdf555eb778) - 2026-12-04
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

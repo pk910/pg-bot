@@ -193,6 +193,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: Refuse pool submissions and plugin RPC calls that arrive before the plugin has started](https://github.com/besu-eth/besu/pull/12051#pullrequestreview-6112561750) - 2026-11-30
 * [Commit] [EIP-8070: Serve and fetch the cells of a blob transaction (#11876)](https://github.com/besu-eth/besu/commit/0975f5f6cff7e141b77ebd936a923c2ea7604f77) - 2026-12-01
 * [Pull Request] [ci: remove the fast checks, every run of CI runs every suite](https://github.com/besu-eth/besu/pull/12157) - 2026-12-03
+* [Commit] [ci: remove the fast checks, every run of CI runs every suite (#12157)](https://github.com/besu-eth/besu/commit/af52a508c6dbaa6863d972f386b0a974d29d59f0) - 2026-12-04
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

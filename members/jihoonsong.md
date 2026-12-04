@@ -50,6 +50,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Extend Gloas optimistic sync in Heze](https://github.com/ethereum/consensus-specs/pull/5852#pullrequestreview-6013578173) - 2026-11-22
 * [Review] [Review on: Ignore execution payload bids a proposer cannot select](https://github.com/ethereum/consensus-specs/pull/5803#pullrequestreview-6077619745) - 2026-11-26
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6127440411) - 2026-12-01
+* [Pull Request] [Remove EIP-7805 from Heze](https://github.com/ethereum/consensus-specs/pull/5927) - 2026-12-04
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 
@@ -57,6 +58,8 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Commit] [Type-3 transactions SHOULD NOT be included, rather than MUST NOT (#957)](https://github.com/ethereum/execution-apis/commit/f82b7e37fa1640915df4bfc6f918144c4d6e353e) - 2026-10-26
 * [Pull Request] [feat(engine): support FOCIL and Frames interaction](https://github.com/ethereum/execution-apis/pull/960) - 2026-10-27
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5829260846) - 2026-11-09
+* [Pull Request] [Remove EIP-7805 from Bogota](https://github.com/ethereum/execution-apis/pull/1059) - 2026-12-04
+* [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-6187141099) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470) - 2026-10-09
 

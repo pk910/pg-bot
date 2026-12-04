@@ -115,6 +115,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [[inert] APPROVE and TXPARAM (EIP-8141, EIP-8250)](https://github.com/besu-eth/besu/pull/12150) - 2026-12-03
 * [Pull Request] [[inert] FRAMEDATALOAD, FRAMEDATACOPY, FRAMEPARAM, SIGPARAM and SIGDATACOPY (EIP-8141)](https://github.com/besu-eth/besu/pull/12149) - 2026-12-03
 * [Pull Request] [[neutral] EVM frame transaction context and keyed nonces (EIP-8141, EIP-8250)](https://github.com/besu-eth/besu/pull/12148) - 2026-12-03
+* [Pull Request] [[behaviour change: type 0x06 decodes on every fork; Bogota, FutureEips and ExperimentalEips import blocks with frame transactions] Decode frame transactions and support them in block building (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12166) - 2026-12-03
+* [Pull Request] [[behaviour change: Bogota, FutureEips and ExperimentalEips execute frame transactions built in-process; 0x06 still does not decode] Frame transaction processing and Bogota activation (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12165) - 2026-12-03
+* [Pull Request] [[neutral] Frame transaction validity rules (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12164) - 2026-12-03
+* [Pull Request] [[neutral] Frame transaction codec, signature validator, receipts and JSON-RPC rendering (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12163) - 2026-12-03
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
