@@ -207,6 +207,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: bump go-eth2-client to v0.1.12 for heze blocks](https://github.com/ethpandaops/assertoor/pull/252#pullrequestreview-6085972467) - 2026-11-27
 * [Commit] [Merge pull request #253 from lodekeeper/fix/load-payload-after-import](https://github.com/ethpandaops/assertoor/commit/ec8f4472cac1189a45924e8fa4b699ea1e49ac9a) - 2026-11-27
 * [Commit] [Merge pull request #252 from lodekeeper/bump-go-eth2-client-heze](https://github.com/ethpandaops/assertoor/commit/19617a2d837170bc4abe2ff0e4c86340723a730d) - 2026-11-27
+* [Commit] [feat: add beacon API error check playbook](https://github.com/ethpandaops/assertoor/commit/939b0a4b6b4c6a17f07206dd17a821a33095a84d) - 2026-12-04
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(tests): check tx gas limit against floor-inclusive block gas used](https://github.com/ethereum/execution-specs/pull/3832) - 2026-10-15
 * [Commit] [feat(tests): check tx gas limit against floor-inclusive block gas used (#3832)](https://github.com/ethereum/execution-specs/commit/172160ee6e05f635b1bbcbd0ef03ebf5d9ccffad) - 2026-10-15

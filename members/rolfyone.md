@@ -349,6 +349,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Load ERC-8519 PQ keystores from --validator-keys](https://github.com/Consensys-Incorporated/teku/pull/11873#pullrequestreview-6180570642) - 2026-12-03
 * [Pull Request] [Update lean-pq to 0.19.2](https://github.com/Consensys-Incorporated/teku/pull/11872) - 2026-12-03
 * [Commit] [Make OtlpTelemetryEventsTest deterministic (#11864)](https://github.com/Consensys-Incorporated/teku/commit/7ebd3225f26697b1f1eca85ddfae0fd20fa6f402) - 2026-12-03
+* [Pull Request] [Parse execution payload bids by consensus version](https://github.com/Consensys-Incorporated/teku/pull/11887) - 2026-12-04
+* [Pull Request] [Use PQ block and envelope schemas in block contents and envelope POST](https://github.com/Consensys-Incorporated/teku/pull/11886) - 2026-12-04
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Issue] [heze-devnet-2 on master raised an error](https://github.com/ethpandaops/dora/issues/900) - 2026-10-13
 

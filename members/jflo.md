@@ -119,6 +119,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [[behaviour change: Bogota, FutureEips and ExperimentalEips execute frame transactions built in-process; 0x06 still does not decode] Frame transaction processing and Bogota activation (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12165) - 2026-12-03
 * [Pull Request] [[neutral] Frame transaction validity rules (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12164) - 2026-12-03
 * [Pull Request] [[neutral] Frame transaction codec, signature validator, receipts and JSON-RPC rendering (EIP-8141) — EIP-8141 only](https://github.com/besu-eth/besu/pull/12163) - 2026-12-03
+* [Pull Request] [EIP-8298: Defer SETCODEFROM writes and adopt only from own code](https://github.com/besu-eth/besu/pull/12180) - 2026-12-04
+* [Issue] [EIP-8298: deferred SETCODEFROM and own-code check for bogota-devnet-3](https://github.com/besu-eth/besu/issues/12181) - 2026-12-04
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
@@ -132,6 +134,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.2.0](https://github.com/besu-eth/besu-native/pull/329#pullrequestreview-5891886446) - 2026-11-13
 * [Issue] [Remove the unused constantine module](https://github.com/besu-eth/besu-native/issues/330) - 2026-12-02
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Review] [Review on: Update EIP-8141: raise MAX_VERIFY_GAS to 300_000](https://github.com/ethereum/EIPs/pull/12644#pullrequestreview-6191510121) - 2026-12-04
 ## Q3 2026
 
 
