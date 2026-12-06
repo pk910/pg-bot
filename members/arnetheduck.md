@@ -60,6 +60,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [blocks: move validation out of `processBlock`](https://github.com/status-im/nimbus-eth1/pull/5229) - 2026-11-27
 * [Commit] [execution: cleanups (#5226)](https://github.com/status-im/nimbus-eth1/commit/f0e8fa6e071aaed5d4a2e2a4585804ee3a6946ed) - 2026-11-27
 * [Pull Request] [eth: use allocation-free `Header.extraData`](https://github.com/status-im/nimbus-eth1/pull/5230) - 2026-11-29
+* [Review] [Review on: MPT rlp encoding helper templates](https://github.com/status-im/nimbus-eth1/pull/4145#pullrequestreview-6206219012) - 2026-12-05
+* [Commit] [eth: use allocation-free `Header.extraData` (#5230)](https://github.com/status-im/nimbus-eth1/commit/78517c0eebc4cd4f26cb6a11f2d120b734922296) - 2026-12-05
+* [Commit] [blocks: move validation out of `processBlock` (#5229)](https://github.com/status-im/nimbus-eth1/commit/e5e473d4b7f41b476053de2470e68385da40ffff) - 2026-12-05
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22
@@ -68,6 +71,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [mdbook: bump](https://github.com/status-im/nimbus-eth2/pull/9407) - 2026-10-28
 * [Pull Request] [fix invalid log lines resulting from nested log calls](https://github.com/status-im/nimbus-eth2/pull/9399) - 2026-10-28
 * [Pull Request] [docs: refresh architectural docs](https://github.com/status-im/nimbus-eth2/pull/9441) - 2026-11-13
+* [Pull Request] [eth: use allocation-free `Header.extraData`](https://github.com/status-im/nimbus-eth2/pull/9493) - 2026-12-05
 ## Q3 2026
 
 

@@ -54,6 +54,8 @@ Team: Erigon
 * [Pull Request] [execution, rpc: per-phase construction + delete SetTxContext [retire IBS 3/4]](https://github.com/erigontech/erigon/pull/27351) - 2026-12-04
 * [Pull Request] [rpc: apply state overrides through one declarative base reader [retire IBS 2/4]](https://github.com/erigontech/erigon/pull/27350) - 2026-12-04
 * [Pull Request] [execution: rename the TransactionState receiver ibs -> ts [retire IBS 4/4]](https://github.com/erigontech/erigon/pull/27354) - 2026-12-04
+* [Pull Request] [p2p, common/pool: pool the rlpx ReadMsg copy buffer](https://github.com/erigontech/erigon/pull/27378) - 2026-12-05
+* [Commit] [execution, rpc: construct per-tx state instead of a reused IBS [retire IBS 1/4] (#27349)](https://github.com/erigontech/erigon/commit/e57e96738ee713c92aba44eb83458300729c27e1) - 2026-12-05
 ## Q3 2026
 
 

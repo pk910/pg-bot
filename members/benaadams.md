@@ -717,6 +717,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6189679708) - 2026-12-04
 * [Commit] [perf(evm): copy CREATE initcode directly into its execution buffer (#16651)](https://github.com/NethermindEth/nethermind/commit/7f868247be9f2284992a017705f336fb7a89e4a9) - 2026-12-04
 * [Commit] [perf(evm): reduce storage lookups for SLOAD and SSTORE (#16634)](https://github.com/NethermindEth/nethermind/commit/43d8341fc48d1119cf3affd4a3125e8156f1743b) - 2026-12-04
+* [Pull Request] [perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681) - 2026-12-06
+* [Review] [Review on: perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681#pullrequestreview-6207675898) - 2026-12-06
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

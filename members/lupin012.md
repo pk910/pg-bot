@@ -329,6 +329,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [[r3.9] rpc/jsonrpc: hash a block's txns in one batch for eth_getBlockReceipts](https://github.com/erigontech/erigon/pull/27344) - 2026-12-04
 * [Commit] [execution/protocol/misc: keep base fee delta product at full precision (#27231)](https://github.com/erigontech/erigon/commit/ceabe55e8708a130eadbc22e5ecd0806c5bd36bc) - 2026-12-04
 * [Commit] [execution/tracing/tracers/js: check tracer properties in order and name the failing one (#27206)](https://github.com/erigontech/erigon/commit/9967b7f78ce41b81c8588e3489180cc5debf24cd) - 2026-12-04
+* [Pull Request] [rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27379) - 2026-12-05
+* [Commit] [rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections (#27314)](https://github.com/erigontech/erigon/commit/603a6b0a7a60a8c8aa63de99447bd31ebecf75c2) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

@@ -429,6 +429,24 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Update EIP-8282: Use the EIP-8037 system call gas limit](https://github.com/ethereum/EIPs/pull/12796) - 2026-12-03
 * [Pull Request] [Update EIP-7997: Say short calldata halts out of gas](https://github.com/ethereum/EIPs/pull/12795) - 2026-12-03
 * [Pull Request] [Update EIP-7805: Check bid IL bits on the bid's parent branch](https://github.com/ethereum/EIPs/pull/12806) - 2026-12-04
+* [Pull Request] [Update EIP-8530: specify the key migration hash](https://github.com/ethereum/EIPs/pull/12829) - 2026-12-06
+* [Pull Request] [Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/pull/12815) - 2026-12-05
+* [Pull Request] [Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823) - 2026-12-05
+* [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6207322280) - 2026-12-06
+* [Pull Request] [Update EIP-8272: place the recent root verifier frame after the proof frames](https://github.com/ethereum/EIPs/pull/12822) - 2026-12-05
+* [Review] [Review on: Update EIP-8272: place the recent root verifier frame after the proof frames](https://github.com/ethereum/EIPs/pull/12822#pullrequestreview-6207322207) - 2026-12-06
+* [Pull Request] [Update EIP-8250: reject keyed transactions without the nonce manager code](https://github.com/ethereum/EIPs/pull/12814) - 2026-12-05
+* [Review] [Review on: Update EIP-8250: reject keyed transactions without the nonce manager code](https://github.com/ethereum/EIPs/pull/12814#pullrequestreview-6207321699) - 2026-12-06
+* [Pull Request] [Update EIP-8141: halt APPROVE in a static context outside VERIFY frames](https://github.com/ethereum/EIPs/pull/12827) - 2026-12-05
+* [Pull Request] [Update EIP-8141: specify leanSPHINCS by its leanVM crate](https://github.com/ethereum/EIPs/pull/12826) - 2026-12-05
+* [Pull Request] [Update EIP-8530: accept a signature at any leaf](https://github.com/ethereum/EIPs/pull/12825) - 2026-12-05
+* [Pull Request] [Update EIP-8253: list only pre-execution system calls](https://github.com/ethereum/EIPs/pull/12824) - 2026-12-05
+* [Pull Request] [Update EIP-8141: use the defined APPROVE_NONE constant](https://github.com/ethereum/EIPs/pull/12821) - 2026-12-05
+* [Pull Request] [Update EIP-8141: fix the data efficiency tables](https://github.com/ethereum/EIPs/pull/12820) - 2026-12-05
+* [Pull Request] [Update EIP-8141: treat SETCODEFROM code as mutable in the CALL trace rule](https://github.com/ethereum/EIPs/pull/12819) - 2026-12-05
+* [Pull Request] [Update EIP-8530: state that registrations in the last pre-fork payload are dropped](https://github.com/ethereum/EIPs/pull/12818) - 2026-12-05
+* [Pull Request] [Update EIP-8530: top up with a legacy deposit only on matching credentials](https://github.com/ethereum/EIPs/pull/12817) - 2026-12-05
+* [Pull Request] [Update EIP-8530: use the leanXMSS sizes of one tree of height 32](https://github.com/ethereum/EIPs/pull/12816) - 2026-12-05
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -480,6 +498,26 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Specify the ssz_snappy encoding of a zero-length payload](https://github.com/ethereum/consensus-specs/pull/5925) - 2026-12-04
 * [Pull Request] [State the static validator set assumption of the FCR](https://github.com/ethereum/consensus-specs/pull/5929) - 2026-12-04
 * [Issue] [Gloas fast confirmation: say which node's optimistic status is_one_confirmed reads](https://github.com/ethereum/consensus-specs/issues/5930) - 2026-12-04
+* [Pull Request] [Top up with a legacy deposit only on matching withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5937) - 2026-12-05
+* [Pull Request] [Remove the proof of possession TODO and legacy key filter from the PQ fork](https://github.com/ethereum/consensus-specs/pull/5940) - 2026-12-05
+* [Review] [Review on: Remove the proof of possession TODO and legacy key filter from the PQ fork](https://github.com/ethereum/consensus-specs/pull/5940#pullrequestreview-6207823197) - 2026-12-06
+* [Pull Request] [Let a validator update the second half of its PQ registration](https://github.com/ethereum/consensus-specs/pull/5956) - 2026-12-06
+* [Pull Request] [Reserve leaf 0 for the PQ registration proof of possession](https://github.com/ethereum/consensus-specs/pull/5941) - 2026-12-05
+* [Pull Request] [State that no VRF proof is valid from slot 2**VRF_TREE_DEPTH](https://github.com/ethereum/consensus-specs/pull/5955) - 2026-12-06
+* [Pull Request] [Say which node's status is_one_confirmed reads in Gloas](https://github.com/ethereum/consensus-specs/pull/5954) - 2026-12-05
+* [Pull Request] [Model the leanVM claim set in the STARK stand-in](https://github.com/ethereum/consensus-specs/pull/5953) - 2026-12-05
+* [Pull Request] [Add a STARK restate operation for slashing evidence](https://github.com/ethereum/consensus-specs/pull/5943) - 2026-12-05
+* [Pull Request] [Bound the XMSS leaf index by the key's leaves](https://github.com/ethereum/consensus-specs/pull/5951) - 2026-12-05
+* [Pull Request] [Use the PQ XMSS verification API in EIP-8453](https://github.com/ethereum/consensus-specs/pull/5950) - 2026-12-05
+* [Pull Request] [Shuffle the candidates of each aggregator pick](https://github.com/ethereum/consensus-specs/pull/5949) - 2026-12-05
+* [Pull Request] [Require a post-fork weak subjectivity checkpoint across the PQ fork](https://github.com/ethereum/consensus-specs/pull/5948) - 2026-12-05
+* [Pull Request] [Reject PQ registration requests from a post-fork parent](https://github.com/ethereum/consensus-specs/pull/5945) - 2026-12-05
+* [Pull Request] [State that BLS equivocations are unslashable after the PQ fork](https://github.com/ethereum/consensus-specs/pull/5947) - 2026-12-05
+* [Pull Request] [Say that preregistration expiry uses the latest bid's epoch](https://github.com/ethereum/consensus-specs/pull/5946) - 2026-12-05
+* [Pull Request] [Process preregistrations before deposits in the parent payload](https://github.com/ethereum/consensus-specs/pull/5942) - 2026-12-05
+* [Pull Request] [Validate gossip at the PQ fork on a state that went through the upgrade](https://github.com/ethereum/consensus-specs/pull/5939) - 2026-12-05
+* [Pull Request] [Document that registrations in the last pre-fork payload are dropped](https://github.com/ethereum/consensus-specs/pull/5938) - 2026-12-05
+* [Pull Request] [Update leanXMSS to py-lean-pq 0.21.0](https://github.com/ethereum/consensus-specs/pull/5936) - 2026-12-05
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6](https://github.com/ethereum/execution-apis/pull/1007) - 2026-11-21
 * [Pull Request] [Engine: fix the case of inclusionListTransactions in bogota.md](https://github.com/ethereum/execution-apis/pull/1006) - 2026-11-21
@@ -550,6 +588,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [debug: fix the callTracer examples of trace.yaml](https://github.com/ethereum/execution-apis/pull/1058) - 2026-12-04
 * [Pull Request] [debug: drop the logs of every failed callTracer frame](https://github.com/ethereum/execution-apis/pull/1057) - 2026-12-04
 * [Pull Request] [eth: reject getStorageValues requests without storage keys](https://github.com/ethereum/execution-apis/pull/1056) - 2026-12-04
+* [Commit] [schemas: require the address, data and topics of a log (#1044)](https://github.com/ethereum/execution-apis/commit/cac0df188c0165e50311c0e2c43fd36508564384) - 2026-12-05
+* [Commit] [schemas: swap the to and from defaults of an eth_simulateV1 call (#1043)](https://github.com/ethereum/execution-apis/commit/766a7945dd92e60a2d96cca0a13070893cf8a1a6) - 2026-12-05
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -566,6 +606,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Negative refund counter after an authorization destroys an empty account with storage](https://github.com/ethereum/execution-specs/issues/4095) - 2026-11-28
 * [Issue] [Six Amsterdam docstrings and comments disagree with the code or the EIPs](https://github.com/ethereum/execution-specs/issues/4102) - 2026-11-29
 * [Commit] [docs(spec-specs): describe the header gas used under EIP-8037 (#4099)](https://github.com/ethereum/execution-specs/commit/6d91dc40b592c16a8e8bb4944f4407222f8f04de) - 2026-11-30
+* [Pull Request] [fix(spec-specs,test-exceptions,test-client-clis,tests): reject EIP-8250 keyed transactions without the nonce manager code](https://github.com/ethereum/execution-specs/pull/4130) - 2026-12-05
+* [Review] [Review on: fix(spec-specs,test-exceptions,test-client-clis,tests): reject EIP-8250 keyed transactions without the nonce manager code](https://github.com/ethereum/execution-specs/pull/4130#pullrequestreview-6205873950) - 2026-12-05
+* [Pull Request] [fix(ci): rename evmone references to `main`](https://github.com/ethereum/execution-specs/pull/4131) - 2026-12-05
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -586,6 +629,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: execution/engineapi: return null from engine_getBlobsV2 and V3 while syncing](https://github.com/erigontech/erigon/pull/27269#pullrequestreview-6188184030) - 2026-12-04
 * [Commit] [rpc/jsonrpc: return empty arrays for an empty fee history (#27235)](https://github.com/erigontech/erigon/commit/bc09e0d909d7901b95711365c5432ac1bef13e1c) - 2026-12-04
 * [Pull Request] [rpc/gasprice: take eth_feeHistory reward percentiles of the receipt gas](https://github.com/erigontech/erigon/pull/27339) - 2026-12-04
+* [Pull Request] [execution/protocol: require the nonce manager code for keyed frame transactions](https://github.com/erigontech/erigon/pull/27384) - 2026-12-05
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -605,6 +649,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [beacon/light: verify sync committee signatures under the signature slot fork (#36288)](https://github.com/ethereum/go-ethereum/commit/91bc0a9482cbab7c2f05696eb73dd4b9a0fea5b1) - 2026-12-05
 * [Commit] [eth/catalyst: return null from engine_getBlobs V2-V4 while syncing (#36294)](https://github.com/ethereum/go-ethereum/commit/3addfb1b5b0475c2a8af14bbb88bdb9f860382c8) - 2026-12-04
 * [Commit] [eth/catalyst: reject payload attributes v4 without a target gas limit (#36257)](https://github.com/ethereum/go-ethereum/commit/8a9c73ab0844dce3f9e268b023e5e95fbe9101d6) - 2026-12-04
+* [Pull Request] [core: reject keyed frame transactions without the nonce manager code](https://github.com/ethereum/go-ethereum/pull/36329) - 2026-12-05
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
@@ -621,12 +666,16 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix(tracing): decode callTracer revert reasons from the revert data (#16638)](https://github.com/NethermindEth/nethermind/commit/ffd458fd761cf2c17dd5bb5690f3cff99fb25b6d) - 2026-12-04
 * [Commit] [fix(simulate): use a zero blob base fee without validation (#16603)](https://github.com/NethermindEth/nethermind/commit/729cb1cc784b6af17214134be8d1760e19532c33) - 2026-12-04
 * [Commit] [Skip CALLCODE value in eth_simulateV1 transfer logs (#16602)](https://github.com/NethermindEth/nethermind/commit/12f05f5ced6b4fc7a1294d56112bf2c2895bea45) - 2026-12-04
+* [Pull Request] [Use mode 3 for EIP-8141 PROOF frames and 4 for ASSERT](https://github.com/NethermindEth/nethermind/pull/16677) - 2026-12-05
+* [Pull Request] [Reject keyed frame transactions without the nonce manager code](https://github.com/NethermindEth/nethermind/pull/16676) - 2026-12-05
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
 * [Pull Request] [Return false for a block proof whose epoch or slot is out of range](https://github.com/status-im/nimbus-eth1/pull/5254) - 2026-12-03
 * [Commit] [Return false for a block proof whose epoch or slot is out of range (#5254)](https://github.com/status-im/nimbus-eth1/commit/a48ab3509ce428724ccd5f9c28d689b1eef01e92) - 2026-12-04
 * [Pull Request] [aristo: reject a proof with a missing node instead of reading absence](https://github.com/status-im/nimbus-eth1/pull/5262) - 2026-12-04
+* [Pull Request] [Reject keyed frame transactions without the nonce manager code](https://github.com/status-im/nimbus-eth1/pull/5264) - 2026-12-05
+* [Commit] [aristo: reject a proof with a missing node instead of reading absence (#5262)](https://github.com/status-im/nimbus-eth1/commit/180bf7ec2c2ea43cebe46f3b6a5cc4e5a88b5edd) - 2026-12-05
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -654,6 +703,12 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix: apply the `slot=0` filter of block headers with a parent root (#10969)](https://github.com/ChainSafe/lodestar/commit/cb75242aef9f4834ef9a9e7fbd2a8d91e90cba0a) - 2026-12-04
 * [Commit] [fix: era file name at the capella fork boundary (#10909)](https://github.com/ChainSafe/lodestar/commit/8d892176dcaec66668f717bef64fc856ef7e0c2a) - 2026-12-03
 * [Pull Request] [fix: keep slashed validators in fast confirmation weights after checkpoint state eviction](https://github.com/ChainSafe/lodestar/pull/10989) - 2026-12-04
+* [Review] [Review on: feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005#pullrequestreview-6207596287) - 2026-12-06
+* [Pull Request] [fix(pq): do not create validators with BLS withdrawal credentials](https://github.com/ChainSafe/lodestar/pull/11008) - 2026-12-06
+* [Pull Request] [fix(pq): process preregistrations before deposits in the parent payload](https://github.com/ChainSafe/lodestar/pull/11007) - 2026-12-06
+* [Pull Request] [fix(pq): top up only with matching credentials on a legacy deposit](https://github.com/ChainSafe/lodestar/pull/11006) - 2026-12-06
+* [Pull Request] [fix(pq): match a builder exit by its leanXMSS key in bid gossip](https://github.com/ChainSafe/lodestar/pull/11001) - 2026-12-05
+* [Review] [Review on: fix(pq): match a builder exit by its leanXMSS key in bid gossip](https://github.com/ChainSafe/lodestar/pull/11001#pullrequestreview-6206258237) - 2026-12-05
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [PTC duties at the Gloas fork epoch: dependent_root and availability](https://github.com/grandinetech/grandine/issues/1065) - 2026-11-22
 
@@ -679,6 +734,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Report the whole slashing reward of the proposer in block rewards](https://github.com/grandinetech/grandine/pull/1096) - 2026-12-02
 * [Issue] [Slasher pruning deletes the wrong rows: delete_range over little-endian epoch keys](https://github.com/grandinetech/grandine/issues/1109) - 2026-12-03
 * [Pull Request] [Pack previous-epoch attestations until the end of the next epoch](https://github.com/grandinetech/grandine/pull/1110) - 2026-12-04
+* [Pull Request] [Do not create PQ validators with BLS withdrawal credentials](https://github.com/grandinetech/grandine/pull/1115) - 2026-12-06
+* [Pull Request] [Process preregistrations before deposits in the parent payload](https://github.com/grandinetech/grandine/pull/1114) - 2026-12-06
+* [Pull Request] [Do not let a legacy deposit top up another depositor's validator or builder](https://github.com/grandinetech/grandine/pull/1113) - 2026-12-06
+* [Issue] [Slashing-protection export drops XMSS leaf records](https://github.com/grandinetech/grandine/issues/1112) - 2026-12-05
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -725,6 +784,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Count parent support by payload status in the Gloas FCR discount](https://github.com/status-im/nimbus-eth2/pull/9552) - 2026-12-04
 * [Pull Request] [Compute the exact committee weight in the fast confirmation rule](https://github.com/status-im/nimbus-eth2/pull/9551) - 2026-12-04
 * [Pull Request] [Drop the period-after committee from sync subnets at a period start](https://github.com/status-im/nimbus-eth2/pull/9548) - 2026-12-04
+* [Pull Request] [pq: create no validator with BLS withdrawal credentials](https://github.com/status-im/nimbus-eth2/pull/9556) - 2026-12-06
+* [Pull Request] [pq: process preregistrations before deposits](https://github.com/status-im/nimbus-eth2/pull/9555) - 2026-12-06
+* [Pull Request] [pq: legacy deposits top up only matching validators and builders](https://github.com/status-im/nimbus-eth2/pull/9554) - 2026-12-05
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25
@@ -755,6 +817,20 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Effective-balance list cache is not cleared when a validator is slashed](https://github.com/Consensys-Incorporated/teku/issues/11877) - 2026-12-04
 * [Issue] [GET /eth/v1/beacon/headers ignores parent_root and returns an empty list](https://github.com/Consensys-Incorporated/teku/issues/11875) - 2026-12-04
 * [Commit] [Size the attester slashing seen set for the largest slashing (#11857)](https://github.com/Consensys-Incorporated/teku/commit/abafb8e4baee2efdcb5844a71e0c460ee4131da0) - 2026-12-04
+* [Pull Request] [Let a validator update the second half of its PQ registration](https://github.com/Consensys-Incorporated/teku/pull/11903) - 2026-12-06
+* [Pull Request] [Skip new PQ validators with BLS withdrawal credentials](https://github.com/Consensys-Incorporated/teku/pull/11901) - 2026-12-06
+* [Pull Request] [Process preregistrations before deposits in the parent payload](https://github.com/Consensys-Incorporated/teku/pull/11899) - 2026-12-06
+* [Pull Request] [Top up with a legacy deposit only on matching withdrawal credentials](https://github.com/Consensys-Incorporated/teku/pull/11898) - 2026-12-06
+* [Pull Request] [Apply slashing protection to PQ blocks and attestations](https://github.com/Consensys-Incorporated/teku/pull/11895) - 2026-12-05
+* [Review] [Review on: Apply slashing protection to PQ blocks and attestations](https://github.com/Consensys-Incorporated/teku/pull/11895#pullrequestreview-6206793496) - 2026-12-05
+* [Pull Request] [Advance a pre-fork attestation state through the PQ upgrade](https://github.com/Consensys-Incorporated/teku/pull/11892) - 2026-12-05
+* [Review] [Review on: Advance a pre-fork attestation state through the PQ upgrade](https://github.com/Consensys-Incorporated/teku/pull/11892#pullrequestreview-6206235674) - 2026-12-05
+* [Issue] [PQ: a validator cannot update only the second half of its PQ registration](https://github.com/Consensys-Incorporated/teku/issues/11902) - 2026-12-06
+* [Issue] [PQ: a deposit with BLS withdrawal credentials still creates a new validator](https://github.com/Consensys-Incorporated/teku/issues/11900) - 2026-12-06
+* [Issue] [PQ: a deposit in the same payload voids a preregistration](https://github.com/Consensys-Incorporated/teku/issues/11897) - 2026-12-05
+* [Issue] [PQ: a legacy deposit tops up a validator or builder registered by someone else](https://github.com/Consensys-Incorporated/teku/issues/11896) - 2026-12-05
+* [Issue] [PQ attestations bypass slashing protection](https://github.com/Consensys-Incorporated/teku/issues/11894) - 2026-12-05
+* [Issue] [PQ: fork-epoch attestations throw ClassCastException while the head is before the fork](https://github.com/Consensys-Incorporated/teku/issues/11891) - 2026-12-05
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Checkpoint sync stores empty data column sidecars for a Fulu anchor given an empty blob list](https://github.com/sigp/lighthouse/issues/10660) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/sigp/lighthouse/issues/10663) - 2026-11-25
@@ -772,6 +848,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Serve light client updates for consecutive periods only](https://github.com/sigp/lighthouse/pull/10725) - 2026-12-02
 * [Pull Request] [Read Gloas fork epoch PTCs from the attested block's state](https://github.com/sigp/lighthouse/pull/10753) - 2026-12-04
 * [Pull Request] [Only return a child of parent_root from the headers endpoint](https://github.com/sigp/lighthouse/pull/10747) - 2026-12-04
+* [Pull Request] [Verify PQ builder bid signatures on gossip](https://github.com/sigp/lighthouse/pull/10760) - 2026-12-06
+* [Pull Request] [Do not create PQ validators with BLS withdrawal credentials](https://github.com/sigp/lighthouse/pull/10759) - 2026-12-06
+* [Pull Request] [Process preregistrations before deposits in the parent payload](https://github.com/sigp/lighthouse/pull/10758) - 2026-12-06
+* [Pull Request] [Discard legacy deposits that name other credentials](https://github.com/sigp/lighthouse/pull/10757) - 2026-12-06
+* [Pull Request] [Verify PQ attester slashing proofs with the node's prover backend](https://github.com/sigp/lighthouse/pull/10756) - 2026-12-05
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/OffchainLabs/prysm/issues/17935) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/OffchainLabs/prysm/issues/17934) - 2026-11-25
@@ -823,6 +904,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Register next-period sync subnets relative to the current epoch](https://github.com/OffchainLabs/prysm/pull/17995) - 2026-12-04
 * [Issue] [Committees endpoint answers epochs beyond the state's shuffling lookahead](https://github.com/OffchainLabs/prysm/issues/17996) - 2026-12-04
 * [Issue] [Sync committee duties register next-period subnets one period too far](https://github.com/OffchainLabs/prysm/issues/17994) - 2026-12-04
+* [Pull Request] [Skip new PQ validators with BLS withdrawal credentials](https://github.com/OffchainLabs/prysm/pull/18008) - 2026-12-06
+* [Pull Request] [Discard legacy deposits that would top up another owner's validator or builder](https://github.com/OffchainLabs/prysm/pull/18006) - 2026-12-05
+* [Issue] [PQ: a deposit with BLS (0x00) withdrawal credentials creates a new validator](https://github.com/OffchainLabs/prysm/issues/18007) - 2026-12-06
+* [Issue] [PQ: a legacy deposit tops up a validator or builder that someone else registered for its derived XMSS key](https://github.com/OffchainLabs/prysm/issues/18005) - 2026-12-05
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -852,6 +937,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Return null latestValidHash on a versioned hashes mismatch (#12132)](https://github.com/besu-eth/besu/commit/2fca168e33f4bcbc1e21c703b29a425f68e5f041) - 2026-12-04
 * [Pull Request] [Read the eth_simulateV1 difficulty override as a hex quantity](https://github.com/besu-eth/besu/pull/12178) - 2026-12-04
 * [Pull Request] [Require the proof of the start key in a range proof](https://github.com/besu-eth/besu/pull/12182) - 2026-12-04
+* [Pull Request] [Reject keyed frame transactions without the nonce manager code](https://github.com/besu-eth/besu/pull/12188) - 2026-12-05
+* [Commit] [Return null from block getters for an unresolved safe or finalized tag (#12138)](https://github.com/besu-eth/besu/commit/d45c2ebb9d283708ea28916795c0d5f4731e6e04) - 2026-12-06
+* [Commit] [Count an unnumbered eth_simulateV1 block once in the block limit (#12135)](https://github.com/besu-eth/besu/commit/0aac9d987e537e55a2cabc910cfe3fbe9ec87fac) - 2026-12-06
+* [Commit] [Keep NEIGHBORS packets within 1280 bytes (#12147)](https://github.com/besu-eth/besu/commit/23c9179968c74603d4e8c50bbf431ff96347c7ea) - 2026-12-06
+* [Commit] [Reject a difficulty override after the merge in eth_simulateV1 (#12137)](https://github.com/besu-eth/besu/commit/0fe2f389e40ca953b8ab227fd9335f17a8a5e889) - 2026-12-06
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
@@ -865,6 +955,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix(engine): return null from engine_getBlobsV2 while syncing (#28947)](https://github.com/paradigmxyz/reth/commit/fee6657c111b86d0da5ff0c29fc6cb51ec6cf79f) - 2026-12-03
 * [Commit] [fix(engine): reject V3 payloads from Prague on with -38005 (#28946)](https://github.com/paradigmxyz/reth/commit/e81b6c7612743f4d596727cd572d2c7b0c319d39) - 2026-12-03
 * [Pull Request] [fix(chainspec): give the first London block the initial base fee](https://github.com/paradigmxyz/reth/pull/28997) - 2026-12-04
+* [Commit] [fix(chainspec): give the first London block the initial base fee (#28997)](https://github.com/paradigmxyz/reth/commit/b25b79de93674c99d8dc3a423e3da016ec8ec182) - 2026-12-05
 [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
 * [Pull Request] [devp2p: reject RLPx messages above 16 MiB uncompressed](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4463) - 2026-12-02
 * [Pull Request] [e2store: reject an entry whose data ends before its length](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4465) - 2026-12-03

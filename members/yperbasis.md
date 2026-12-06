@@ -681,6 +681,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: execution/commitment/v3: hash a record's long leaves in one SumMany256 call](https://github.com/erigontech/erigon/pull/27307#pullrequestreview-6189141696) - 2026-12-04
 * [Commit] [txpool: update EIP-8151 for Bogota devnet-3 (#27286)](https://github.com/erigontech/erigon/commit/46f7185138015f817ddc9f54a17a302bdaae27f8) - 2026-12-04
 * [Commit] [stagedsync: simplify bad-block return and test unwind retry after rollback (#27292)](https://github.com/erigontech/erigon/commit/08469e5aa43c0f05d34f2e37a7e331b0a1274094) - 2026-12-04
+* [Commit] [common/mmap, db: avoid flushing snapshot scratch files on Windows (#27341)](https://github.com/erigontech/erigon/commit/c39315fc179a1f5adb78e8573ee863891b2dbc4c) - 2026-12-05
+* [Commit] [execution: cover EIP-7906 keyed nonce traces for Bogota devnet-3 (#27324)](https://github.com/erigontech/erigon/commit/528ba780e574121d718ab789e3d2eadb6b7d8a6c) - 2026-12-05
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

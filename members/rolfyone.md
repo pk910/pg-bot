@@ -351,6 +351,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Make OtlpTelemetryEventsTest deterministic (#11864)](https://github.com/Consensys-Incorporated/teku/commit/7ebd3225f26697b1f1eca85ddfae0fd20fa6f402) - 2026-12-03
 * [Pull Request] [Parse execution payload bids by consensus version](https://github.com/Consensys-Incorporated/teku/pull/11887) - 2026-12-04
 * [Pull Request] [Use PQ block and envelope schemas in block contents and envelope POST](https://github.com/Consensys-Incorporated/teku/pull/11886) - 2026-12-04
+* [Pull Request] [Return leanVM's freed proving memory to the OS](https://github.com/Consensys-Incorporated/teku/pull/11904) - 2026-12-06
+* [Pull Request] [Move PQ and CL telemetry to eth.telemetry/0.6](https://github.com/Consensys-Incorporated/teku/pull/11893) - 2026-12-05
+* [Review] [Review on: Move PQ and CL telemetry to eth.telemetry/0.6](https://github.com/Consensys-Incorporated/teku/pull/11893#pullrequestreview-6206015793) - 2026-12-05
+* [Pull Request] [Return PQ block contents from v4 block production with the payload](https://github.com/Consensys-Incorporated/teku/pull/11890) - 2026-12-05
+* [Pull Request] [Accept correctly signed PQ blocks that skip gossip validation](https://github.com/Consensys-Incorporated/teku/pull/11889) - 2026-12-05
+* [Pull Request] [Move PQ and CL telemetry to eth.telemetry/0.6](https://github.com/Consensys-Incorporated/teku/pull/11888) - 2026-12-05
+* [Review] [Review on: Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883#pullrequestreview-6202226794) - 2026-12-05
+* [Review] [Review on: Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799#pullrequestreview-6201364765) - 2026-12-05
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Issue] [heze-devnet-2 on master raised an error](https://github.com/ethpandaops/dora/issues/900) - 2026-10-13
 
