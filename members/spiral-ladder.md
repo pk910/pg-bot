@@ -162,6 +162,14 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [test(ssz): share BitList and BitVector tree view tests](https://github.com/ChainSafe/lodestar/pull/11009) - 2026-12-06
 * [Review] [Review on: test(sim): abort tracker event streams before stopping nodes](https://github.com/ChainSafe/lodestar/pull/11004#pullrequestreview-6207479340) - 2026-12-06
 * [Pull Request] [test(ssz): consolidate chunked_leaf list tests](https://github.com/ChainSafe/lodestar/pull/11010) - 2026-12-06
+* [Pull Request] [perf(discv5): track admission sources in an array hash map](https://github.com/ChainSafe/lodestar/pull/11050) - 2026-12-08
+* [Review] [Review on: perf(discv5): track admission sources in an array hash map](https://github.com/ChainSafe/lodestar/pull/11050#pullrequestreview-6236985272) - 2026-12-08
+* [Pull Request] [refactor(discv5): encode messages into the caller's buffer](https://github.com/ChainSafe/lodestar/pull/11051) - 2026-12-08
+* [Review] [Review on: refactor(discv5): encode messages into the caller's buffer](https://github.com/ChainSafe/lodestar/pull/11051#pullrequestreview-6236312021) - 2026-12-08
+* [Pull Request] [refactor(discv5): number calls with one counter instead of one per slot](https://github.com/ChainSafe/lodestar/pull/11053) - 2026-12-08
+* [Review] [Review on: docs(fork-choice): trim native fork choice comments to AGENTS.md](https://github.com/ChainSafe/lodestar/pull/11043#pullrequestreview-6234110454) - 2026-12-08
+* [Review] [Review on: docs(fork-choice): rewrite native fork choice comments for readability](https://github.com/ChainSafe/lodestar/pull/11037#pullrequestreview-6221707190) - 2026-12-07
+* [Commit] [ci: cache fetched Zig packages separately from build output (#11027)](https://github.com/ChainSafe/lodestar/commit/d7644eea1e7cd59c90da57a5a60409f45763836e) - 2026-12-07
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

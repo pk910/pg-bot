@@ -63,6 +63,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [[3/5] Bonsai archive ongoing sync: trailing trie-node archiver](https://github.com/besu-eth/besu/pull/12009) - 2026-11-19
 * [Review] [Review on: Sync with SNAP when SNAP2 starts before Amsterdam](https://github.com/besu-eth/besu/pull/11983#pullrequestreview-6033419574) - 2026-11-24
 * [Review] [Review on: Sync with SNAP when SNAP2 starts before Amsterdam](https://github.com/besu-eth/besu/pull/11983#pullrequestreview-6034500196) - 2026-11-24
+* [Pull Request] [Add IBFT2 to QBFT migration acceptance test](https://github.com/besu-eth/besu/pull/12216) - 2026-12-08
+* [Review] [Review on: Publish the new chain head only once its block is stored](https://github.com/besu-eth/besu/pull/11896#pullrequestreview-6233937681) - 2026-12-08
 ## Q3 2026
 
 

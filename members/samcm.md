@@ -305,6 +305,19 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1107 from ethpandaops/ci/skip-mirror-for-master-names](https://github.com/ethpandaops/xatu/commit/47b8e7f3a9eac95d05ffa1f4cfe9027a292ccf75) - 2026-12-07
 * [Commit] [Merge pull request #1103 from ethpandaops/ingest/kafka-linger-consumoor-period](https://github.com/ethpandaops/xatu/commit/f524916a24ab30481fd9d42529664896f7d22982) - 2026-12-07
 * [Commit] [Merge pull request #1102 from ethpandaops/relay-monitor/payload-dedup-startup-retry](https://github.com/ethpandaops/xatu/commit/9dcfdd0f2a6952983a1e627d81fc4872a78b1bd4) - 2026-12-07
+* [Pull Request] [pq-devnet-2: ingest sampled PTC and attestation timing profiles](https://github.com/ethpandaops/xatu/pull/1133) - 2026-12-08
+* [Pull Request] [fix(discovery): keep execution dial slots full and retry only full peers](https://github.com/ethpandaops/xatu/pull/1132) - 2026-12-08
+* [Pull Request] [Revert devnet-only Heze and frame transaction support from master](https://github.com/ethpandaops/xatu/pull/1131) - 2026-12-08
+* [Pull Request] [feat: Heze (consensus-specs 02c6914d) blocks, envelopes, states and PQ registration requests](https://github.com/ethpandaops/xatu/pull/1129) - 2026-12-07
+* [Pull Request] [cannon: price blob-carrying frame transactions with the blob base fee](https://github.com/ethpandaops/xatu/pull/1128) - 2026-12-07
+* [Pull Request] [cannon: price blob-carrying frame transactions with the blob base fee](https://github.com/ethpandaops/xatu/pull/1127) - 2026-12-07
+* [Pull Request] [frametx: decode EIP-8141 frame transactions (7188434f) in the cannon and mimicry](https://github.com/ethpandaops/xatu/pull/1126) - 2026-12-07
+* [Pull Request] [frametx: EIP-8141 at 7188434f prices no nonce as data](https://github.com/ethpandaops/xatu/pull/1125) - 2026-12-07
+* [Commit] [Merge pull request #1132 from ethpandaops/fix/discovery-breadth](https://github.com/ethpandaops/xatu/commit/76117faf976fe78aafd4f706cbea93eb04ab6d23) - 2026-12-08
+* [Commit] [Merge pull request #1131 from ethpandaops/revert/devnet-code-off-master](https://github.com/ethpandaops/xatu/commit/ea50bccf313284ad8d99788431f0a1f7f5323f3b) - 2026-12-08
+* [Commit] [Merge pull request #1129 from ethpandaops/feat/heze-hegota-devnet-0](https://github.com/ethpandaops/xatu/commit/801fa31175137c575a9da8bbb764013eb6903e05) - 2026-12-08
+* [Commit] [Merge pull request #1128 from ethpandaops/feat/frametx-blob-gas-price-master](https://github.com/ethpandaops/xatu/commit/ce33e4385389f00048bc477945531116ec4772d9) - 2026-12-07
+* [Commit] [Merge pull request #1126 from ethpandaops/feat/frametx-master](https://github.com/ethpandaops/xatu/commit/a033706e25bab44d0b8e80587563a8fb63400ec5) - 2026-12-07
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -623,6 +636,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(payloads): open newest first with a Newest/Slowest toggle; denser table](https://github.com/ethpandaops/lab/pull/578) - 2026-12-06
 * [Commit] [fix(validators): weekly charts end at the week in progress and name each week's days (#577)](https://github.com/ethpandaops/lab/commit/ca8846a1a404a946cd9878ce5cf5f95eb580384d) - 2026-12-06
 * [Commit] [feat(payloads): open newest first with a Newest/Slowest toggle; denser table (#578)](https://github.com/ethpandaops/lab/commit/1ede3c42e0b8ac79cc31c66ad0e42b90e8babd1c) - 2026-12-06
+* [Pull Request] [feat(sidebar): list Post-quantum first under Ethereum](https://github.com/ethpandaops/lab/pull/581) - 2026-12-08
+* [Pull Request] [feat(validators): consolidations page and post-quantum readiness](https://github.com/ethpandaops/lab/pull/580) - 2026-12-08
+* [Pull Request] [fix(timings): count versions seen yesterday as current in daily rows](https://github.com/ethpandaops/lab/pull/579) - 2026-12-08
+* [Commit] [feat(sidebar): list Post-quantum first under Ethereum (#581)](https://github.com/ethpandaops/lab/commit/26b0edf2656fa64384b8571154465b55e64e5b9d) - 2026-12-08
+* [Commit] [feat(validators): consolidations page and post-quantum readiness (#580)](https://github.com/ethpandaops/lab/commit/ec4433a97e6ffd878f76563792f35a2a14c6c4dd) - 2026-12-08
+* [Commit] [fix(timings): count versions seen yesterday as current in daily rows (#579)](https://github.com/ethpandaops/lab/commit/cb276478a597c82cf6cf0debaf74d1a06e32be79) - 2026-12-08
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

@@ -15,6 +15,9 @@ Github: [@anacrolix](https://github.com/anacrolix)
 * [Pull Request] [go.mod: bump anacrolix/torrent to v1.63.0](https://github.com/erigontech/erigon/pull/26433) - 2026-11-17
 * [Pull Request] [go.mod: require Go 1.27](https://github.com/erigontech/erigon/pull/27361) - 2026-12-05
 * [Commit] [go.mod: require Go 1.27 (#27361)](https://github.com/erigontech/erigon/commit/6f7027b5229fa48c3bd1be376d8e48a35ba5f0f4) - 2026-12-05
+* [Pull Request] [db/downloader: create metainfo in one place with 16 MiB pieces](https://github.com/erigontech/erigon/pull/27518) - 2026-12-07
+* [Review] [Review on: db/downloader: create metainfo in one place with 16 MiB pieces](https://github.com/erigontech/erigon/pull/27518#pullrequestreview-6236590202) - 2026-12-08
+* [Review] [Review on: db/downloader: generate hybrid v1+v2 snapshot torrents](https://github.com/erigontech/erigon/pull/27293#pullrequestreview-6235456646) - 2026-12-08
 ## Q3 2026
 
 

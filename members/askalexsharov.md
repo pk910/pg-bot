@@ -1779,6 +1779,37 @@ Team: Erigon
 * [Commit] [cl, p2p, rpc: compare uint64 indices and counts without narrowing to int (#27389)](https://github.com/erigontech/erigon/commit/20e4e19602fd2808cec896acc47896e561152e4a) - 2026-12-06
 * [Commit] [execution/vm, execution/state: repeated calls skip the JUMPDEST cache lookup and the full read path (#27395)](https://github.com/erigontech/erigon/commit/68ad6051206b7b05895859a038445a939c47d975) - 2026-12-06
 * [Commit] [execution/state: publish a tx's balance and nonce from its finalized write set (#27394)](https://github.com/erigontech/erigon/commit/efd111e960425522eacbabd6c5b73b4ef2105694) - 2026-12-06
+* [Review] [Review on: execution/exec, execution/vm: warm pending txs with their own gas](https://github.com/erigontech/erigon/pull/27501#pullrequestreview-6236869177) - 2026-12-08
+* [Pull Request] [execution/tests: blocktest CLI runs like a node's newPayload](https://github.com/erigontech/erigon/pull/27469) - 2026-12-08
+* [Review] [Review on: execution/tests: blocktest CLI runs like a node's newPayload](https://github.com/erigontech/erigon/pull/27469#pullrequestreview-6218340051) - 2026-12-07
+* [Review] [Review on: rpc/jsonrpc: reject out of range bytes in debug_accountRange start](https://github.com/erigontech/erigon/pull/27521#pullrequestreview-6234857293) - 2026-12-08
+* [Review] [Review on: db/downloader: create metainfo in one place with 16 MiB pieces](https://github.com/erigontech/erigon/pull/27518#pullrequestreview-6235951690) - 2026-12-08
+* [Review] [Review on: db/downloader: generate hybrid v1+v2 snapshot torrents](https://github.com/erigontech/erigon/pull/27293#pullrequestreview-6235932140) - 2026-12-08
+* [Review] [Review on: go.mod: bump anacrolix/torrent to master (v1.64.0)](https://github.com/erigontech/erigon/pull/27072#pullrequestreview-6235934208) - 2026-12-08
+* [Review] [Review on: cl/phase1/forkchoice: reuse beacon-state copy buffers for checkpoint builds and gossip validation](https://github.com/erigontech/erigon/pull/27167#pullrequestreview-6232972521) - 2026-12-08
+* [Review] [Review on: rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27379#pullrequestreview-6232634478) - 2026-12-08
+* [Review] [Review on: p2p: pool the rlpx ReadMsg copy buffer](https://github.com/erigontech/erigon/pull/27378#pullrequestreview-6232896202) - 2026-12-08
+* [Review] [Review on: debug.Dockerfile, docs: name Go 1.27, as go.mod requires](https://github.com/erigontech/erigon/pull/27525#pullrequestreview-6234510297) - 2026-12-08
+* [Pull Request] [p2p: bind TCP before UDP in listenWithUDPTaken](https://github.com/erigontech/erigon/pull/27532) - 2026-12-08
+* [Pull Request] [execution/vm: mark every CALL target, keep the memo's off flag inside](https://github.com/erigontech/erigon/pull/27520) - 2026-12-08
+* [Review] [Review on: execution/vm: mark every CALL target, keep the memo's off flag inside](https://github.com/erigontech/erigon/pull/27520#pullrequestreview-6234805599) - 2026-12-08
+* [Review] [Review on: txnprovider/txpool: refresh only queued senders admitted since the last block](https://github.com/erigontech/erigon/pull/27509#pullrequestreview-6234817374) - 2026-12-08
+* [Pull Request] [execution/chain/spec: build the chain genesis on first use, not at init](https://github.com/erigontech/erigon/pull/27530) - 2026-12-08
+* [Review] [Review on: cl/phase1/forkchoice: run the missing slot starts under the head-selection lock and use that slot](https://github.com/erigontech/erigon/pull/27481#pullrequestreview-6232781161) - 2026-12-08
+* [Pull Request] [common/crypto/kzg, execution/commitment/v2/branchcache: two test follow-ups](https://github.com/erigontech/erigon/pull/27529) - 2026-12-08
+* [Pull Request] [common/crypto/kzg, execution/commitment/v2/branchcache, db/datastruct/btindex: cut CPU of three slow tests](https://github.com/erigontech/erigon/pull/27522) - 2026-12-08
+* [Review] [Review on: common/crypto/kzg, execution/commitment/v2/branchcache, db/datastruct/btindex: cut CPU of three slow tests](https://github.com/erigontech/erigon/pull/27522#pullrequestreview-6235206870) - 2026-12-08
+* [Review] [Review on: cl/beacon/builder: check both bounds of the relay header deadline in the test](https://github.com/erigontech/erigon/pull/27482#pullrequestreview-6232780880) - 2026-12-08
+* [Review] [Review on: cl/phase1/stages: test that DownloadHistoricalBlocks saves the finalized state](https://github.com/erigontech/erigon/pull/27511#pullrequestreview-6234514144) - 2026-12-08
+* [Review] [Review on: cl/phase1/forkchoice: cut race-test RAM of the concurrent replay test](https://github.com/erigontech/erigon/pull/27435#pullrequestreview-6218226741) - 2026-12-07
+* [Commit] [execution/tests: blocktest CLI runs like a node's newPayload (#27469)](https://github.com/erigontech/erigon/commit/d6f715efcd9ee5cdd4d6acf2ac7ab08bc6b5f73d) - 2026-12-08
+* [Commit] [execution/vm: mark every CALL target, keep the memo's off flag inside (#27520)](https://github.com/erigontech/erigon/commit/6775201dd33aa84805f52838462e22b3c49dbb86) - 2026-12-08
+* [Commit] [common/crypto/kzg, execution/commitment/v2/branchcache, db/datastruct/btindex: cut CPU of three slow tests (#27522)](https://github.com/erigontech/erigon/commit/2cfc4e2a6a5ee3133902c48a2a34b53a61ce12ea) - 2026-12-08
+* [Commit] [cl/phase1/forkchoice: cut race-test RAM of the concurrent replay test (#27435)](https://github.com/erigontech/erigon/commit/68c3544a6a9c0b19d596b723f0c905b0f5da226b) - 2026-12-08
+* [Commit] [execution/vm, execution/state: reuse callee lookups on a repeated CALL (#27405)](https://github.com/erigontech/erigon/commit/35c173d6aed4fe61128c16563c13b1a14be4bb98) - 2026-12-08
+* [Commit] [rpc: eth_getCode and eth_call write the result straight to the stream (#27472)](https://github.com/erigontech/erigon/commit/9724814db7f075670e91a87bdb4660b4d44fed38) - 2026-12-08
+* [Commit] [execution/state: cut race-test RAM of the VersionMap complexity tests (#27436)](https://github.com/erigontech/erigon/commit/7d54b5b44ae6f9e927300603d2a5e51b0ec35d43) - 2026-12-07
+* [Commit] [execution/stagedsync: worker yields its P after it publishes a result (#27475)](https://github.com/erigontech/erigon/commit/7102c1296296951987b7dc675a39ed5b935943db) - 2026-12-07
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26

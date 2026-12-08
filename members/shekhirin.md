@@ -60,6 +60,7 @@ Team: Reth
 * [Commit] [perf(bench): compile out trace logs in benchmark builds (#28810)](https://github.com/paradigmxyz/reth/commit/0ed05620f1177df30cff7ff9969a0a74047167ce) - 2026-11-27
 * [Pull Request] [fix(trie): collect root hidden descendants during recovery](https://github.com/paradigmxyz/reth/pull/28874) - 2026-11-30
 * [Review] [Review on: feat(trie): support extension-only reveals](https://github.com/paradigmxyz/reth/pull/28671#pullrequestreview-6189229283) - 2026-12-04
+* [Pull Request] [fix(concurrency): use selected sync primitives in workload crates](https://github.com/paradigmxyz/reth/pull/29052) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [docs: remove Alexey Shekhirin](https://github.com/protocolguild/documentation/pull/562) - 2026-10-06
 * [Review] [Review on: docs: remove Matthias Seitz](https://github.com/protocolguild/documentation/pull/561#pullrequestreview-5432547831) - 2026-10-06

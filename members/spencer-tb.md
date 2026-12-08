@@ -218,6 +218,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: simulators/ethereum/eels: add consume-wirex simulator](https://github.com/ethereum/hive/pull/1640#pullrequestreview-5667076576) - 2026-10-27
 * [Commit] [clients: add EIP-8253 zero-nonce storage accounts to execution layer client mappers (#1641)](https://github.com/ethereum/hive/commit/1a66c6d90c486b428de99fe0c1daee71c3965603) - 2026-10-27
 * [Pull Request] [clients/erigon: bump Go builder image to 1.26.8](https://github.com/ethereum/hive/pull/1645) - 2026-10-29
+* [Commit] [clients/erigon: bump Go builder image to 1.26.8 (#1645)](https://github.com/ethereum/hive/commit/fcf3484528038efe5013ac1affb9a44f12dd7265) - 2026-12-07
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [chore(hive): regenerate no_sim_build.diff for hive's simulator build configs](https://github.com/paradigmxyz/reth/pull/28020) - 2026-10-19
 * [Pull Request] [chore(hive): run the eels simulators from the published execution-specs images](https://github.com/paradigmxyz/reth/pull/28021) - 2026-10-19

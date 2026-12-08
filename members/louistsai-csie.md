@@ -126,6 +126,10 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: feat(test-benchmark): make the GT benchmark results unpredictable](https://github.com/ethereum/execution-specs/pull/4067#pullrequestreview-6215669251) - 2026-12-07
 * [Review] [Review on: 🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121#pullrequestreview-6215314361) - 2026-12-07
 * [Review] [Review on: fix(ci): rename evmone references to `main`](https://github.com/ethereum/execution-specs/pull/4131#pullrequestreview-6215274515) - 2026-12-07
+* [Review] [Review on: fix(tests): make a skipped write visible in the SLOTNUM gas test](https://github.com/ethereum/execution-specs/pull/4138#pullrequestreview-6223815729) - 2026-12-07
+* [Review] [Review on: feat(test-benchmark): add EIP-8141 frame transaction benchmarks](https://github.com/ethereum/execution-specs/pull/4056#pullrequestreview-6218940860) - 2026-12-07
+* [Review] [Review on: feat(test-benchmark): make the GT benchmark results unpredictable](https://github.com/ethereum/execution-specs/pull/4067#pullrequestreview-6218640929) - 2026-12-07
+* [Pull Request] [refactor(test-vm,test-specs,test-benchmark): follow up on iterable attack blocks](https://github.com/ethereum/execution-specs/pull/4135) - 2026-12-07
 ## Q3 2026
 
 
