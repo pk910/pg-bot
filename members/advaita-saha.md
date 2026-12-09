@@ -39,6 +39,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/pulls?q=a
 * [Pull Request] [minor improvements](https://github.com/status-im/nimbus-eth1/pull/5223) - 2026-11-25
 * [Commit] [minor improvements (#5223)](https://github.com/status-im/nimbus-eth1/commit/77e888667747f69b0fe3b82a3f4576c21f1ce167) - 2026-11-25
 * [Review] [Review on: Keep the RIPEMD160 touch when a failed call is rolled back](https://github.com/status-im/nimbus-eth1/pull/5244#pullrequestreview-6137867575) - 2026-12-01
+* [Pull Request] [nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272) - 2026-12-08
 ## Q3 2026
 
 

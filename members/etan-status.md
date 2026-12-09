@@ -106,6 +106,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Use ssz's JSON handling for bit fields in REST](https://github.com/status-im/nimbus-eth2/pull/9544) - 2026-12-04
 * [Pull Request] [Don't request status roots at or before our finality](https://github.com/status-im/nimbus-eth2/pull/9534) - 2026-12-03
 * [Pull Request] [Collect LC data backfill for finalized epochs](https://github.com/status-im/nimbus-eth2/pull/9553) - 2026-12-05
+* [Pull Request] [Avoid light client data copies](https://github.com/status-im/nimbus-eth2/pull/9581) - 2026-12-08
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -175,6 +176,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Issue] [REST engine draft drops expected_blob_versioned_hashes: no commitment check](https://github.com/ethereum/execution-apis/issues/959) - 2026-10-27
 * [Review] [Review on: engine: specify bit ordering for the 16-byte custody and cell bitarrays](https://github.com/ethereum/execution-apis/pull/856#pullrequestreview-6011766852) - 2026-11-22
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Review] [Review on: feat(spec-specs,test-types,tests): EIP-8141 - SSZ frame transactions](https://github.com/ethereum/execution-specs/pull/4145#pullrequestreview-6249515933) - 2026-12-08
 ## Q3 2026
 
 

@@ -645,6 +645,11 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: Reject keyed frame transactions without the nonce manager code](https://github.com/NethermindEth/nethermind/pull/16676#pullrequestreview-6224621976) - 2026-12-07
 * [Review] [Review on: fix: stabilize Native_cache_preserves_hashes_at_each_capacity](https://github.com/NethermindEth/nethermind/pull/16736#pullrequestreview-6224594381) - 2026-12-07
 * [Review] [Review on: Route the genesis bogotaTime label to the bogota-devnet fork](https://github.com/NethermindEth/nethermind/pull/16730#pullrequestreview-6224604210) - 2026-12-07
+* [Pull Request] [perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs](https://github.com/NethermindEth/nethermind/pull/16766) - 2026-12-08
+* [Review] [Review on: feat(rpc): add a hook for millisecond block timestamps](https://github.com/NethermindEth/nethermind/pull/16749#pullrequestreview-6239245148) - 2026-12-08
+* [Review] [Review on: perf(network): reject p2p messages by id and size before decompressing](https://github.com/NethermindEth/nethermind/pull/16747#pullrequestreview-6237329494) - 2026-12-08
+* [Review] [Review on: fix(snap): keep the repeat-offender guard when several peers fail in turn](https://github.com/NethermindEth/nethermind/pull/16761#pullrequestreview-6244072583) - 2026-12-08
+* [Commit] [perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs (#16766)](https://github.com/NethermindEth/nethermind/commit/1d7075bbc65cb4024be5ffa09d89a2d938d38f0a) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

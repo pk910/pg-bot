@@ -20,6 +20,10 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [Update EIP-5069: Update EIP Coordinators' responsibilities](https://github.com/ethereum/EIPs/pull/12565) - 2026-10-21
 * [Review] [Review on: Add EIP: Versioned Opcodes for Gas Repricing](https://github.com/ethereum/EIPs/pull/12638#pullrequestreview-5845077040) - 2026-11-10
 
+* [Review] [Review on: Add EIP: Remove P256VERIFY Precompile](https://github.com/ethereum/EIPs/pull/12811#pullrequestreview-6245228092) - 2026-12-08
+* [Review] [Review on: Add EIP: Precompiles for SLH-DSA Verification](https://github.com/ethereum/EIPs/pull/12812#pullrequestreview-6245012716) - 2026-12-08
+* [Review] [Review on: Update EIP-1930: Move to Draft](https://github.com/ethereum/EIPs/pull/12791#pullrequestreview-6244674220) - 2026-12-08
+* [Review] [Review on: Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/pull/12808#pullrequestreview-6244224035) - 2026-12-08
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(specs,tests): Implement EIP-8141 - Frame Transactions (#3047)](https://github.com/ethereum/execution-specs/commit/f02dc362012fe814da6dc73a458d08304cb0de1b) - 2026-11-24
 ## Q3 2026
