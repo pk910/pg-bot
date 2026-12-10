@@ -62,6 +62,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Pull Request] [Improve QBFT sustained single-transfer throughput (txpool, block selection, and gossip)](https://github.com/besu-eth/besu/pull/12049) - 2026-11-25
 * [Review] [Review on: Decode a large payload's transactions in parallel](https://github.com/besu-eth/besu/pull/11924#pullrequestreview-6228456009) - 2026-12-07
 * [Review] [Review on: Warm only the upper-level SST files that fit in the RocksDB table cache](https://github.com/besu-eth/besu/pull/12089#pullrequestreview-6226118657) - 2026-12-07
+* [Review] [Review on: Stop EVM execution on cancellation with a near-zero-cost kill switch](https://github.com/besu-eth/besu/pull/12040#pullrequestreview-6260364889) - 2026-12-09
+* [Pull Request] [Cut trie commit, trie node load and FCU persist overheads](https://github.com/besu-eth/besu/pull/12248) - 2026-12-09
+* [Pull Request] [fix(p2p): skip discv5 node records without an IP address when building peers](https://github.com/besu-eth/besu/pull/12244) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

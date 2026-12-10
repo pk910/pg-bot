@@ -1613,6 +1613,15 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): compress both SSZ Merkle blocks in one native call (#16725)](https://github.com/NethermindEth/nethermind/commit/4fa72e730136ea60ac36b8de42cf74add154c849) - 2026-12-08
 * [Commit] [perf(state): precompute low storage slot keys in zkVM guests (#16717)](https://github.com/NethermindEth/nethermind/commit/164cfca05e9dd2ace6f24c1c146217fd7d44452b) - 2026-12-08
 * [Commit] [perf(trie): reduce indexed leaf and ZisK child hash work (#16709)](https://github.com/NethermindEth/nethermind/commit/42d6f5e0819fc65e3de7ae2d9d5fb7f9a9cf3f99) - 2026-12-08
+* [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6260063586) - 2026-12-09
+* [Review] [Review on: fix(core): respect set semantics and custom comparers in LinkedHashSet](https://github.com/NethermindEth/nethermind/pull/16748#pullrequestreview-6259566680) - 2026-12-09
+* [Review] [Review on: fix(rpc): apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/NethermindEth/nethermind/pull/16701#pullrequestreview-6259763103) - 2026-12-09
+* [Review] [Review on: chore(analyzers): enable CA2012 for production code](https://github.com/NethermindEth/nethermind/pull/16695#pullrequestreview-6259681559) - 2026-12-09
+* [Review] [Review on: fix(core): handle long.MinValue in SizeToString](https://github.com/NethermindEth/nethermind/pull/16666#pullrequestreview-6259623588) - 2026-12-09
+* [Review] [Review on: fix(evm): enforce delegation and EIP-8298 mutability checks on non-sender prefix frame targets](https://github.com/NethermindEth/nethermind/pull/16665#pullrequestreview-6259777024) - 2026-12-09
+* [Review] [Review on: fix(trie,snap): slice pooled compact-path buffers and bound malformed GetTrieNodes paths](https://github.com/NethermindEth/nethermind/pull/16664#pullrequestreview-6260361835) - 2026-12-09
+* [Review] [Review on: Snap sync: accept an account range proof of absence](https://github.com/NethermindEth/nethermind/pull/16630#pullrequestreview-6260202210) - 2026-12-09
+* [Review] [Review on: fix: stabilize forkChoiceUpdatedV1_waits_for_the_commit_of_a_block_answered_valid_before_it](https://github.com/NethermindEth/nethermind/pull/16609#pullrequestreview-6260364482) - 2026-12-09
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

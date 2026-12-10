@@ -650,6 +650,18 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(network): reject p2p messages by id and size before decompressing](https://github.com/NethermindEth/nethermind/pull/16747#pullrequestreview-6237329494) - 2026-12-08
 * [Review] [Review on: fix(snap): keep the repeat-offender guard when several peers fail in turn](https://github.com/NethermindEth/nethermind/pull/16761#pullrequestreview-6244072583) - 2026-12-08
 * [Commit] [perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs (#16766)](https://github.com/NethermindEth/nethermind/commit/1d7075bbc65cb4024be5ffa09d89a2d938d38f0a) - 2026-12-09
+* [Review] [Review on: chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782#pullrequestreview-6266433980) - 2026-12-09
+* [Review] [Review on: fix(beaconchain): own discv5 resources before publishing pending attnets](https://github.com/NethermindEth/nethermind/pull/16815#pullrequestreview-6278748921) - 2026-12-10
+* [Review] [Review on: feat(beaconchain): accept SSZ request bodies on the beacon API](https://github.com/NethermindEth/nethermind/pull/16816#pullrequestreview-6277039502) - 2026-12-10
+* [Review] [Review on: feat(monitoring): expose thread pool metrics as detailed metrics](https://github.com/NethermindEth/nethermind/pull/16814#pullrequestreview-6276996053) - 2026-12-10
+* [Review] [Review on: feat(rpc): let the call processor decorator opt into each call-family method](https://github.com/NethermindEth/nethermind/pull/16788#pullrequestreview-6276619928) - 2026-12-10
+* [Review] [Review on: fix(rpc): reject a priority fee above the fee cap in eth_simulateV1 as geth does](https://github.com/NethermindEth/nethermind/pull/16787#pullrequestreview-6276590126) - 2026-12-10
+* [Review] [Review on: fix(deps): pin Microsoft.Bcl.Cryptography to 11.0.1 (GHSA-jhxf-6qff-p2jg)](https://github.com/NethermindEth/nethermind/pull/16818#pullrequestreview-6276582665) - 2026-12-10
+* [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6275667457) - 2026-12-10
+* [Review] [Review on: fix: resolve resources next to the executable when started through a link](https://github.com/NethermindEth/nethermind/pull/16811#pullrequestreview-6275761719) - 2026-12-10
+* [Review] [Review on: feat(eip8483): sync #16667 into hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16773#pullrequestreview-6260843930) - 2026-12-09
+* [Review] [Review on: fix(trie,snap): slice pooled compact-path buffers and bound malformed GetTrieNodes paths](https://github.com/NethermindEth/nethermind/pull/16664#pullrequestreview-6260052331) - 2026-12-09
+* [Review] [Review on: Snap sync: accept an account range proof of absence](https://github.com/NethermindEth/nethermind/pull/16630#pullrequestreview-6265481745) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

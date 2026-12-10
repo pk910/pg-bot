@@ -378,6 +378,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Persist fork choice votes](https://github.com/Consensys-Incorporated/teku/pull/11938) - 2026-12-08
 * [Pull Request] [Start new XMSS leaf records after anything an earlier record could have signed](https://github.com/Consensys-Incorporated/teku/pull/11937) - 2026-12-08
 * [Review] [Review on: Start new XMSS leaf records after anything an earlier record could have signed](https://github.com/Consensys-Incorporated/teku/pull/11937#pullrequestreview-6249882251) - 2026-12-08
+* [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6271674556) - 2026-12-10
+* [Review] [Review on: Fix LevelDB iterator tracking races](https://github.com/Consensys-Incorporated/teku/pull/11945#pullrequestreview-6271294926) - 2026-12-09
+* [Commit] [Apply released pending attestations to fork choice in batches (#11761)](https://github.com/Consensys-Incorporated/teku/commit/d41be81a0c2c72fe34777aa67e05834d934f95ee) - 2026-12-09
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Issue] [heze-devnet-2 on master raised an error](https://github.com/ethpandaops/dora/issues/900) - 2026-10-13
 
