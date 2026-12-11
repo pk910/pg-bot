@@ -180,6 +180,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Pull Request] [Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930) - 2026-12-08
 * [Review] [Review on: Improve peer scoring in multipeer sync](https://github.com/Consensys-Incorporated/teku/pull/11920#pullrequestreview-6272845404) - 2026-12-10
 * [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6272841756) - 2026-12-10
+* [Pull Request] [Shed only the frames of peers when the Waggle tracker is behind](https://github.com/Consensys-Incorporated/teku/pull/11953) - 2026-12-11
+* [Pull Request] [Update discovery to 26.12.0](https://github.com/Consensys-Incorporated/teku/pull/11952) - 2026-12-11
+* [Pull Request] [Do not serialize the chunks of an aggregate to compute its request timeout](https://github.com/Consensys-Incorporated/teku/pull/11951) - 2026-12-11
+* [Review] [Review on: Resolve votes for pre-Gloas blocks to the base node](https://github.com/Consensys-Incorporated/teku/pull/11803#pullrequestreview-6290863586) - 2026-12-11
+* [Commit] [Update discovery to 26.12.0 (#11952)](https://github.com/Consensys-Incorporated/teku/commit/3f6c335ff981145a8c285ff28508b5d83b8ddf38) - 2026-12-11
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -232,6 +237,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Exempt dependency bots from the CLA check (#249)](https://github.com/Consensys-Incorporated/discovery/commit/7bd6ff15b2830c76cc4f74fbbd91bb2130f8fce5) - 2026-10-21
 
 * [Review] [Review on: docker: run the geth interop image as non-root](https://github.com/Consensys-Incorporated/discovery/pull/252#pullrequestreview-6249980393) - 2026-12-08
+* [Review] [Review on: feat: record session lifecycle, and add hook overload for findNode](https://github.com/Consensys-Incorporated/discovery/pull/255#pullrequestreview-6292726557) - 2026-12-11
+* [Review] [Review on: Suppress ReferenceComparison note on intentional identity check](https://github.com/Consensys-Incorporated/discovery/pull/254#pullrequestreview-6290813660) - 2026-12-11
+* [Review] [Review on: Update Gradle wrapper to 9.9.3](https://github.com/Consensys-Incorporated/discovery/pull/253#pullrequestreview-6290807849) - 2026-12-11
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Upgrade snappy-java to 1.1.10.12](https://github.com/besu-eth/besu/pull/12083) - 2026-11-29
 * [Commit] [Upgrade snappy-java to 1.1.10.12 (#12083)](https://github.com/besu-eth/besu/commit/5d9da9402a94dcfbd74723ff58c9b375181229fb) - 2026-11-30

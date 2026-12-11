@@ -20,6 +20,7 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Pull Request] [Update EIP-8131: count content by encoded size, cover frames](https://github.com/ethereum/EIPs/pull/12503) - 2026-10-14
 * [Review] [Review on: Update EIP-8198: derive base fee responsiveness from slot timing](https://github.com/ethereum/EIPs/pull/12552#pullrequestreview-5589444618) - 2026-10-20
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6043634913) - 2026-11-24
+* [Review] [Review on: Update EIP-8141: price all frame bytes and blob hashes at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6285169481) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: new(tests): precompile boundary warmth and 7702 authority SELFDESTRUCT](https://github.com/ethereum/execution-specs/pull/3676#pullrequestreview-5380765838) - 2026-10-01
 * [Pull Request] [fix(test-specs): keep a failing block's fixture to one defect](https://github.com/ethereum/execution-specs/pull/3698) - 2026-10-02
@@ -114,6 +115,11 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Issue] [feat(test-fill): check the t8n's transactions root and tx hashes against the framework's](https://github.com/ethereum/execution-specs/issues/4147) - 2026-12-08
 * [Review] [Review on: fix(spec-specs): import the delegation constants inside EIP-8151's ecrecover](https://github.com/ethereum/execution-specs/pull/4158#pullrequestreview-6273142110) - 2026-12-10
 * [Pull Request] [feat(spec-specs,test-forks,test-vm,tests): EIP-7851 per EIPs PR 12853](https://github.com/ethereum/execution-specs/pull/4161) - 2026-12-10
+* [Pull Request] [feat(tests): test warmth discarded by failed EIP-8141 frames](https://github.com/ethereum/execution-specs/pull/4169) - 2026-12-11
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): EIP-8141 - price every encoded frame byte at the floor](https://github.com/ethereum/execution-specs/pull/4167) - 2026-12-10
+* [Pull Request] [feat(tests): pin EIP-8151 ecrecover gas use and frame warmth](https://github.com/ethereum/execution-specs/pull/4168) - 2026-12-10
+* [Review] [Review on: feat(spec-specs,test-forks,test-vm,tests): EIP-7851 per EIPs PR 12853](https://github.com/ethereum/execution-specs/pull/4161#pullrequestreview-6291795607) - 2026-12-11
+* [Commit] [feat(spec-specs,test-forks,test-types,tests): EIP-8141 - price every encoded frame byte at the floor (#4167)](https://github.com/ethereum/execution-specs/commit/8e378e1ca4ec01ce0fa6fb423bd2c6f843ca51d9) - 2026-12-11
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 

@@ -137,6 +137,7 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(test-types,test-specs): expect the receipt of the sender's proof frame](https://github.com/ethereum/execution-specs/pull/4139#pullrequestreview-6262108482) - 2026-12-09
 * [Review] [Review on: fix(test-benchmark): use constant offsets in CALLDATACOPY from-call benchmark](https://github.com/ethereum/execution-specs/pull/4155#pullrequestreview-6260821952) - 2026-12-09
 * [Review] [Review on: fix(test-benchmark): use constant offsets in copy benchmarks](https://github.com/ethereum/execution-specs/pull/4153#pullrequestreview-6260315732) - 2026-12-09
+* [Pull Request] [feat(test-benchmark): benchmark ECRECOVER on keyless signers stepped by s](https://github.com/ethereum/execution-specs/pull/4165) - 2026-12-10
 ## Q3 2026
 
 

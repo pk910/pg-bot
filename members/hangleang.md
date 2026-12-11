@@ -62,6 +62,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Pull Request] [Unset fork slot payload availability in `upgrade_to_gloas`](https://github.com/grandinetech/grandine/pull/1050) - 2026-11-16
 * [Issue] [Prototype PQ for devnet-0](https://github.com/grandinetech/grandine/issues/1059) - 2026-11-19
 * [Review] [Review on: Skip gossip attester slashings fork choice already applied](https://github.com/grandinetech/grandine/pull/1119#pullrequestreview-6279087091) - 2026-12-10
+* [Review] [Review on: Verify gossip attester slashings off the validator loop](https://github.com/grandinetech/grandine/pull/1117#pullrequestreview-6296417573) - 2026-12-11
+* [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280574109) - 2026-12-10
 ## Q3 2026
 
 

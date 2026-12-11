@@ -83,6 +83,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Refresh the cached validator indices on every lookup](https://github.com/Consensys-Incorporated/teku/pull/11922#pullrequestreview-6259797921) - 2026-12-09
 * [Commit] [Fail envelope verification for an unknown builder index (#11942)](https://github.com/Consensys-Incorporated/teku/commit/cb8da0e4b3ed46f0080000be58f02d1f737afa52) - 2026-12-09
 * [Commit] [Refresh the cached validator indices on every lookup (#11922)](https://github.com/Consensys-Incorporated/teku/commit/16e912697581bd30ecbfd78e1a7a55a7e4fa46ca) - 2026-12-09
+* [Pull Request] [Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958) - 2026-12-11
+* [Pull Request] [Correct the comment on Gloas payload validation](https://github.com/Consensys-Incorporated/teku/pull/11947) - 2026-12-10
+* [Review] [Review on: Validate Gloas EMPTY nodes when their BASE is validated](https://github.com/Consensys-Incorporated/teku/pull/11948#pullrequestreview-6283823400) - 2026-12-10
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

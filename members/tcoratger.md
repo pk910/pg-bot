@@ -790,6 +790,12 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Version Gloas gossip events by the fork of their slot](https://github.com/grandinetech/grandine/pull/1123) - 2026-12-07
 * [Pull Request] [Report pre-Gloas heads as full in `head_v2` events](https://github.com/grandinetech/grandine/pull/1122) - 2026-12-07
 * [Review] [Review on: Skip gossip attester slashings fork choice already applied](https://github.com/grandinetech/grandine/pull/1119#pullrequestreview-6278135481) - 2026-12-10
+* [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280644395) - 2026-12-10
+* [Pull Request] [Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/pull/1095) - 2026-12-10
+* [Commit] [Refuse the zero fee recipient in the keymanager API](https://github.com/grandinetech/grandine/commit/51e86ee4ddf00caefdd67c2c0550035b5d336ba9) - 2026-12-10
+* [Commit] [Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/commit/bdf0c98b60bc7c98399838b8f7c36d16c45c5daf) - 2026-12-10
+* [Commit] [Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/commit/3276d36f6be64361197d3bc192b7632944231eeb) - 2026-12-10
+* [Commit] [Leave out voluntary exits of validators slashed in the same block](https://github.com/grandinetech/grandine/commit/0ac756f0841eb5f87b8f62389b515859f3178d73) - 2026-12-10
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 

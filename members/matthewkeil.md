@@ -36,6 +36,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Attestation publish fails with NoPeersSubscribedToTopic after restart: peer manager subnet coverage (metadata attnets) diverges from gossipsub topic membership](https://github.com/ChainSafe/lodestar/issues/10476) - 2026-10-26
 * [Commit] [Merge branch 'stable' into unstable](https://github.com/ChainSafe/lodestar/commit/53c3aab4e95e98f58685a3476fc3a038c424629f) - 2026-11-17
 * [Commit] [chore: v1.51.0 release (#10472)](https://github.com/ChainSafe/lodestar/commit/7923280c2e664e2fb81344921aaf41cb751957c7) - 2026-11-17
+* [Issue] [Analysis and Review of Nazar's Peer Management Design in lodestar-z](https://github.com/ChainSafe/lodestar/issues/11123) - 2026-12-11
 ## Q3 2026
 
 

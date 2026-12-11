@@ -34,6 +34,7 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Update EIP-8450: BLS-authorized key changes, builders, crypto interface](https://github.com/ethereum/EIPs/pull/12592#pullrequestreview-5712564925) - 2026-10-30
 * [Commit] [Update EIP-8450: BLS-authorized key changes, builders, crypto interface](https://github.com/ethereum/EIPs/commit/c1ff0a992ef65c0321b098a890b6d1c44b3fdb93) - 2026-10-30
 * [Commit] [Update EIP-8450: Address post-merge review](https://github.com/ethereum/EIPs/commit/e51d38a636dddbc9d823dd3ba66357fb61e85db6) - 2026-11-05
+* [Commit] [Add EIP: Post-quantum-ready deposit contract](https://github.com/ethereum/EIPs/commit/3f9cc33cc3e4841f1f2a309387568750fd919af0) - 2026-12-11
 ## Q3 2026
 
 
