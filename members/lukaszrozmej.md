@@ -1674,6 +1674,10 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [fix(debug)!: count debug_traceCall limit in opcode steps (#16177)](https://github.com/NethermindEth/nethermind/commit/07a6f48bfb5a77346d2b4616342c34bc454de4e2) - 2026-12-10
 * [Commit] [fix(tracing): name opcode 0x44 PREVRANDAO in struct logs after the merge (#16178)](https://github.com/NethermindEth/nethermind/commit/b603ea93d5812f71ef5de133a62eced6a577c0d1) - 2026-12-10
 * [Commit] [fix(snap): keep the repeat-offender guard when several peers fail in turn (#16761)](https://github.com/NethermindEth/nethermind/commit/7165861f805260f9b124acf1c0e76c7d3b1b3dd3) - 2026-12-10
+* [Pull Request] [perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868) - 2026-12-11
+* [Review] [Review on: perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868#pullrequestreview-6310148713) - 2026-12-12
+* [Pull Request] [perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869) - 2026-12-11
+* [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6308777648) - 2026-12-12
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

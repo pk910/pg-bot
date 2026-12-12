@@ -796,6 +796,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/commit/bdf0c98b60bc7c98399838b8f7c36d16c45c5daf) - 2026-12-10
 * [Commit] [Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/commit/3276d36f6be64361197d3bc192b7632944231eeb) - 2026-12-10
 * [Commit] [Leave out voluntary exits of validators slashed in the same block](https://github.com/grandinetech/grandine/commit/0ac756f0841eb5f87b8f62389b515859f3178d73) - 2026-12-10
+* [Review] [Review on: Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/pull/1100#pullrequestreview-6298791728) - 2026-12-11
+* [Commit] [Check the genesis block root during back-sync](https://github.com/grandinetech/grandine/commit/a1901b7edc7d651dbf55f946f099b262d4814e56) - 2026-12-11
+* [Commit] [Reject gossip blocks that do not descend from the finalized checkpoint](https://github.com/grandinetech/grandine/commit/bdd9ddfdcac1bf951145ecf932f65ba87461fd68) - 2026-12-11
+* [Commit] [Ignore a gossip block when the proposer already has one in the slot](https://github.com/grandinetech/grandine/commit/2974422f477bac1144d797fbb68579edb390bed1) - 2026-12-11
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -853,6 +857,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Return no slashing protection data for keys that failed to be deleted](https://github.com/status-im/nimbus-eth2/pull/9522#pullrequestreview-6222441205) - 2026-12-07
 * [Review] [Review on: Return 204 when deleting an unset fee recipient, gas limit or graffiti](https://github.com/status-im/nimbus-eth2/pull/9525#pullrequestreview-6218544808) - 2026-12-07
 * [Review] [Review on: Refuse the zero fee recipient in the keymanager API](https://github.com/status-im/nimbus-eth2/pull/9523#pullrequestreview-6218544452) - 2026-12-07
+* [Review] [Review on: Count only verified columns as seen in data column gossip](https://github.com/status-im/nimbus-eth2/pull/9509#pullrequestreview-6310686302) - 2026-12-12
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25

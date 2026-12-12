@@ -206,6 +206,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [feat(monitoring): expose thread pool metrics as detailed metrics (#16814)](https://github.com/NethermindEth/nethermind/commit/9359fadcede41aeb730590d8b0b4984aa434119a) - 2026-12-11
 * [Commit] [fix(beaconchain): own discv5 resources before publishing pending attnets (#16815)](https://github.com/NethermindEth/nethermind/commit/5e7b7f26a78dc9b33f2dcb12a8c73d0b862ab3d6) - 2026-12-10
 * [Commit] [fix(deps): pin Microsoft.Bcl.Cryptography to 11.0.1 (GHSA-jhxf-6qff-p2jg) (#16818)](https://github.com/NethermindEth/nethermind/commit/167b641fb469d55589d2830b1e15e1a94a9d7e75) - 2026-12-10
+* [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6308386587) - 2026-12-11
+* [Pull Request] [refactor(beaconchain): make BeaconFork a class carrying per-fork values](https://github.com/NethermindEth/nethermind/pull/16758) - 2026-12-11
+* [Commit] [refactor(beaconchain): make BeaconFork a class carrying per-fork values (#16758)](https://github.com/NethermindEth/nethermind/commit/2b88ba0e3aa0e12426b509dc781313cd1ef2c108) - 2026-12-11
 ## Q3 2026
 
 

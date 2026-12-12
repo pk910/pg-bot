@@ -92,6 +92,12 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-8141: price all frame bytes and blob hashes at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6285235489) - 2026-12-10
 * [Commit] [Update EIP-8141: price all frame bytes and blob hashes at the floor](https://github.com/ethereum/EIPs/commit/4ac9c0fd0002975c199cfdecc49f9c025d036bd6) - 2026-12-10
 * [Commit] [Update EIP-7851: set-delegate in the default code](https://github.com/ethereum/EIPs/commit/3e077bf4a72708a04cf0afeb98eabf66eeabe190) - 2026-12-10
+* [Pull Request] [Update EIP-8141: price the default transaction like other types](https://github.com/ethereum/EIPs/pull/12919) - 2026-12-12
+* [Review] [Review on: Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/pull/12910#pullrequestreview-6311009514) - 2026-12-12
+* [Pull Request] [Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/pull/12912) - 2026-12-11
+* [Review] [Review on: Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/pull/12912#pullrequestreview-6304359431) - 2026-12-11
+* [Pull Request] [Update EIP-8483: add consolidation target and sweep threshold fields](https://github.com/ethereum/EIPs/pull/12911) - 2026-12-11
+* [Commit] [Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/commit/2a8d5a46622e01fe04eb602965c33fdd1cc6d57f) - 2026-12-11
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01
@@ -127,6 +133,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504) - 2026-12-02
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6164584464) - 2026-12-03
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6311754263) - 2026-12-12
 ## Q3 2026
 
 

@@ -1072,11 +1072,16 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(bench): ignore padding before folded profile counts (#16438)](https://github.com/NethermindEth/nethermind/commit/c193253758ea1b0694b5ce26e5ca0fd3d792f4f5) - 2026-12-10
 * [Commit] [fix(tools): count only emitted PGO histograms (#16436)](https://github.com/NethermindEth/nethermind/commit/77e142e095a420d2c03632dd523263c86cb6b8d6) - 2026-12-10
 * [Commit] [fix(ci): reject version bumps without a declared prefix (#16439)](https://github.com/NethermindEth/nethermind/commit/8617955cfce87675b73fc684919e0efd494ac405) - 2026-12-10
+* [Commit] [fix(merge): consume the parent removal wait in MergeBlockDownloader (#16859)](https://github.com/NethermindEth/nethermind/commit/2bdae41b0ac68985e4784d9e45460ff9da321b2f) - 2026-12-11
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7954: note transaction pool size limit](https://github.com/ethereum/EIPs/pull/12900) - 2026-12-10
+
+[ethpandaops/dora](https://github.com/ethpandaops/dora)
+* [Pull Request] [hoodi: name Nethermind compounding validators by withdrawal address](https://github.com/ethpandaops/dora/pull/969) - 2026-12-11
+* [Commit] [hoodi: name Nethermind compounding validators by withdrawal address (#969)](https://github.com/ethpandaops/dora/commit/0239889fa9608d6f50524e2ba7f418226f6aa8bb) - 2026-12-11
 ## Q3 2026
 
 

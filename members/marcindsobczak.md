@@ -685,6 +685,8 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(rpc): skip EIP-2935 write under a mismatched number override](https://github.com/NethermindEth/nethermind/pull/16791#pullrequestreview-6280958408) - 2026-12-10
 * [Review] [Review on: fix(beaconchain): count a node a few missed slots behind as synced](https://github.com/NethermindEth/nethermind/pull/16570#pullrequestreview-6284647375) - 2026-12-10
 * [Commit] [test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts (#16822)](https://github.com/NethermindEth/nethermind/commit/c9fc6e4dbefd76abe2a8a321c4abfa023bac4cbf) - 2026-12-11
+* [Review] [Review on: hegota-devnet-0: move the EIP-8483 validator registration predeploy to sys-asm fa4dbd6](https://github.com/NethermindEth/nethermind/pull/16850#pullrequestreview-6306016782) - 2026-12-11
+* [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6300156326) - 2026-12-11
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 
