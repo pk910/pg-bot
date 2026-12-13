@@ -243,6 +243,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Issue] [Audit fatal exit paths that can block a worker needed by shutdown hooks](https://github.com/Consensys-Incorporated/teku/issues/11962) - 2026-12-11
 * [Issue] [Escalate OOM errors caught by the storage update retry loop](https://github.com/Consensys-Incorporated/teku/issues/11961) - 2026-12-11
 * [Commit] [Stop the node on terminal async storage update failures (#11960)](https://github.com/Consensys-Incorporated/teku/commit/dab62cc9011281ff1ec4b689d379a65efcdb8af1) - 2026-12-11
+* [Pull Request] [Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965) - 2026-12-12
+* [Issue] [Evaluate rolling retention for state diff archive nodes](https://github.com/Consensys-Incorporated/teku/issues/11966) - 2026-12-12
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

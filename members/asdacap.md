@@ -209,6 +209,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6308386587) - 2026-12-11
 * [Pull Request] [refactor(beaconchain): make BeaconFork a class carrying per-fork values](https://github.com/NethermindEth/nethermind/pull/16758) - 2026-12-11
 * [Commit] [refactor(beaconchain): make BeaconFork a class carrying per-fork values (#16758)](https://github.com/NethermindEth/nethermind/commit/2b88ba0e3aa0e12426b509dc781313cd1ef2c108) - 2026-12-11
+* [Review] [Review on: fix(sync): verify unresolved snap children before stitching boundaries](https://github.com/NethermindEth/nethermind/pull/16912#pullrequestreview-6316940380) - 2026-12-13
 ## Q3 2026
 
 

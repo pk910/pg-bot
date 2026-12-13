@@ -334,6 +334,11 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Review] [Review on: verification: BN254, point evaluation and P256VERIFY input handling and gas](https://github.com/NethermindEth/nethermind/pull/16865#pullrequestreview-6307893987) - 2026-12-11
 * [Pull Request] [verification: prove the trie nibble helpers against EthLib](https://github.com/NethermindEth/nethermind/pull/16866) - 2026-12-11
 * [Pull Request] [verification: prove ECRecover input handling against EthLib](https://github.com/NethermindEth/nethermind/pull/16862) - 2026-12-11
+* [Pull Request] [fix(network): reject nested lists where byte strings are required](https://github.com/NethermindEth/nethermind/pull/16932) - 2026-12-12
+* [Pull Request] [fix(network): dispose snap requests whose decoding fails](https://github.com/NethermindEth/nethermind/pull/16929) - 2026-12-12
+* [Pull Request] [fix(network): reject receipts replies without a payload and check the old bloom header](https://github.com/NethermindEth/nethermind/pull/16930) - 2026-12-12
+* [Pull Request] [fix(network): validate eth/68 NewPooledTransactionHashes at decode](https://github.com/NethermindEth/nethermind/pull/16931) - 2026-12-12
+* [Pull Request] [fix(network): decode the GetBlockHeaders start block canonically](https://github.com/NethermindEth/nethermind/pull/16928) - 2026-12-12
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05
