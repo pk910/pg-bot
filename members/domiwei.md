@@ -661,6 +661,19 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/cltypes/solid, cl/phase1/core/state/raw, cl/transition: write epoch rewards to the balances one chunk at a time (#27754)](https://github.com/erigontech/erigon/commit/9d16f7791e0fb6bb55fdee2fb38616d7ad2fc330) - 2026-12-12
 * [Review] [Review on: cl/phase1/forkchoice: store latest messages in 40-byte compact entries](https://github.com/erigontech/erigon/pull/27755#pullrequestreview-6315397899) - 2026-12-12
 * [Commit] [cl/phase1/forkchoice: store latest messages in 40-byte compact entries (#27755)](https://github.com/erigontech/erigon/commit/7e0a73464e34963277ac6fc1feffb7344bd1c1f3) - 2026-12-12
+* [Review] [Review on: cl/clparams, cmd/caplin: add the EIP8483 and PQ forks and refuse to start on them](https://github.com/erigontech/erigon/pull/27652#pullrequestreview-6321636283) - 2026-12-13
+* [Pull Request] [cl/merkle_tree: size layers to the leaf limit and track dirty leaves in a bitset](https://github.com/erigontech/erigon/pull/27818) - 2026-12-14
+* [Pull Request] [cl/phase1/network/gossip, cl/phase1/network/services, cl/p2p: give deferred sidecar relays their own queue and a deadline](https://github.com/erigontech/erigon/pull/27804) - 2026-12-13
+* [Review] [Review on: cl/phase1/network/gossip, cl/phase1/network/services, cl/p2p: give deferred sidecar relays their own queue and a deadline](https://github.com/erigontech/erigon/pull/27804#pullrequestreview-6321539238) - 2026-12-13
+* [Pull Request] [cl/phase1/forkchoice, cl/beacon/handler: keep raw randao mixes in the API cache](https://github.com/erigontech/erigon/pull/27819) - 2026-12-14
+* [Pull Request] [cl/phase1/core/state, cl/transition, cl/beacon/handler: compact the pubkey index and memoize sync-committee indices](https://github.com/erigontech/erigon/pull/27820) - 2026-12-14
+* [Review] [Review on: cl, execution: preserve forkchoice header rejections across cleanup](https://github.com/erigontech/erigon/pull/27753#pullrequestreview-6321615987) - 2026-12-13
+* [Pull Request] [cl/utils/bls: compare the full key in the public-key cache](https://github.com/erigontech/erigon/pull/27805) - 2026-12-13
+* [Review] [Review on: cl/beacon/handler: cap items in pool JSON batches and set a 32 MiB default body limit](https://github.com/erigontech/erigon/pull/27693#pullrequestreview-6321588493) - 2026-12-13
+* [Commit] [cl/phase1/network/gossip, cl/phase1/network/services, cl/p2p: give deferred sidecar relays their own queue and a deadline (#27804)](https://github.com/erigontech/erigon/commit/16db69095c1ee5ae9f57b2ee9d87dadcbc644efd) - 2026-12-14
+* [Commit] [cl/cltypes/solid: make TestUint64ListCopyToSharesValues robust to runtime allocations (#27808)](https://github.com/erigontech/erigon/commit/228f497c66f52ddbdea0c501441f62b58335da17) - 2026-12-14
+* [Commit] [cl/clparams, cl/das, cl/persistence/blob_storage, cl/phase1/stages, cmd/caplin: advertise stored columns as earliest_available_slot from startup (#27685)](https://github.com/erigontech/erigon/commit/f998f87f7495788f30a3226bf60576e7ccea9120) - 2026-12-13
+* [Commit] [cl/phase1/stages: check a child's proposer signature before fetching its parent's envelope (#27722)](https://github.com/erigontech/erigon/commit/dc2e58c41e07e78b7fed94cd6fbc1fb446c93002) - 2026-12-13
 ## Q3 2026
 
 

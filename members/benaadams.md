@@ -820,6 +820,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(aura): recalculate finality on a sibling branch](https://github.com/NethermindEth/nethermind/pull/16923#pullrequestreview-6314693318) - 2026-12-12
 * [Review] [Review on: fix(producer): select complete blob nonce chains within the block limit](https://github.com/NethermindEth/nethermind/pull/16913#pullrequestreview-6314450000) - 2026-12-12
 * [Review] [Review on: fix(xdc): align vote, timeout and seal signature checks with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16858#pullrequestreview-6317974715) - 2026-12-13
+* [Review] [Review on: perf(rpc): bind authenticated engine payloads during envelope parsing](https://github.com/NethermindEth/nethermind/pull/16941#pullrequestreview-6320320906) - 2026-12-13
+* [Review] [Review on: perf(flat): reuse the account key and known miss during promotion](https://github.com/NethermindEth/nethermind/pull/16944#pullrequestreview-6320320904) - 2026-12-13
+* [Review] [Review on: perf(consensus): reuse account values when checking replay preconditions](https://github.com/NethermindEth/nethermind/pull/16945#pullrequestreview-6320320893) - 2026-12-13
+* [Review] [Review on: perf(rpc): key state-override code by its JSON hex text](https://github.com/NethermindEth/nethermind/pull/16860#pullrequestreview-6320079168) - 2026-12-13
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

@@ -82,6 +82,7 @@ Team: Geth
 * [Review] [Review on: internal/traceapi: add Parity trace RPC namespace](https://github.com/ethereum/go-ethereum/pull/35791#pullrequestreview-5672616024) - 2026-10-27
 * [Pull Request] [rpc: cancel in-flight calls when a websocket connection closes](https://github.com/ethereum/go-ethereum/pull/36026) - 2026-10-27
 * [Pull Request] [hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378) - 2026-12-11
+* [Review] [Review on: hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378#pullrequestreview-6323793275) - 2026-12-14
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/pull/2260) - 2026-10-05
 * [Commit] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/commit/04a85746fad0f2d694d73126c476ceaf80fc05fd) - 2026-10-05
