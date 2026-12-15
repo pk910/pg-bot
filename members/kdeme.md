@@ -245,6 +245,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [snap: accept ByteCodes replies that skip unavailable codes (#5312)](https://github.com/status-im/nimbus-eth1/commit/6bd89437ac119eaf3ca1717e31a1afdf74721857) - 2026-12-11
 * [Commit] [txpool: skip the expiry pass of a full pool until a tx can have expired (#5303)](https://github.com/status-im/nimbus-eth1/commit/d5b4a1ce951301bba37d095e064ef035370ac278) - 2026-12-11
 * [Pull Request] [EIP-8141: verify leanSPHINCS signatures](https://github.com/status-im/nimbus-eth1/pull/5318) - 2026-12-13
+* [Pull Request] [EIP-8141: bump nim-eth to bound the frame tx lists when decoding](https://github.com/status-im/nimbus-eth1/pull/5329) - 2026-12-15
+* [Pull Request] [EIP-8141: check the blob sidecar of frame transactions](https://github.com/status-im/nimbus-eth1/pull/5327) - 2026-12-15
+* [Pull Request] [EIP-8141: cap the priority fee before it wraps at 2^256](https://github.com/status-im/nimbus-eth1/pull/5326) - 2026-12-14
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

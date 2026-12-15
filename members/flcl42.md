@@ -179,6 +179,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Pull Request] [chore(deps): update libp2p to 1.2.3](https://github.com/NethermindEth/nethermind/pull/16968) - 2026-12-14
 * [Review] [Review on: chore(deps): update libp2p to 1.2.3](https://github.com/NethermindEth/nethermind/pull/16968#pullrequestreview-6328456321) - 2026-12-14
 * [Pull Request] [Topic discovery](https://github.com/NethermindEth/nethermind/pull/16948) - 2026-12-13
+* [Commit] [chore(deps): update libp2p to 1.2.3 (#16968)](https://github.com/NethermindEth/nethermind/commit/4418dbd6b36ea44f51987885342dc5f932a938bc) - 2026-12-15
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 

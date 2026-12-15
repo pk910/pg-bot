@@ -409,6 +409,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6299887596) - 2026-12-11
 * [Commit] [Make deep chain reorgs linear, bounded in memory and committed in chunks (#11586)](https://github.com/besu-eth/besu/commit/49b3d0069bec2b70a41fdd8e4779a80ffc16224e) - 2026-12-11
 * [Commit] [Roll the head world state in batches and move deep fork choices in the background (#11585)](https://github.com/besu-eth/besu/commit/496038671e33a76adeeb791ebeba9eb5a322ed59) - 2026-12-11
+* [Pull Request] [Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

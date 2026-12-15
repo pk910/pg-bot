@@ -1932,6 +1932,13 @@ Team: Erigon
 * [Review] [Review on: [r3.9] execution/tracing: stream the flatCallTracer result frame by frame](https://github.com/erigontech/erigon/pull/27813#pullrequestreview-6324699348) - 2026-12-14
 * [Review] [Review on: rpc/jsonrpc: use the chain block time for the default simulated block time](https://github.com/erigontech/erigon/pull/27787#pullrequestreview-6325561942) - 2026-12-14
 * [Review] [Review on: execution/execmodule: drop unreachable panic and duplicate comment in fork point walk](https://github.com/erigontech/erigon/pull/27786#pullrequestreview-6325567396) - 2026-12-14
+* [Pull Request] [execution/state: a code read filled after a lower tx removed the code keeps its record without bytes](https://github.com/erigontech/erigon/pull/27881) - 2026-12-15
+* [Commit] [execution/vm: run SLOTNUM on the cold fast path (#27721)](https://github.com/erigontech/erigon/commit/08c79d1714fcb2c93159d216482b58b1e63cc0a2) - 2026-12-14
+* [Commit] [common/crypto, execution/types, cl/merkle_tree, rpc: use less RAM in race tests (#27834)](https://github.com/erigontech/erigon/commit/890fee6aa480c0fc08965420b0bf4275b34b22f7) - 2026-12-14
+* [Commit] [rpc/jsonrpc: TestEthConfig builds one chain per genesis file (#27821)](https://github.com/erigontech/erigon/commit/aaa557a32a19a21d8523c69fa8865e1fe28f58f7) - 2026-12-14
+* [Commit] [cl/beacon/handler: use less memory for large JSON request bodies (#27822)](https://github.com/erigontech/erigon/commit/11a5bf6e9b2bb20d69970097ad2670a206a177f0) - 2026-12-14
+* [Commit] [cl/sentinel: read the custody group count from the PeerDAS state in Identity (#27823)](https://github.com/erigontech/erigon/commit/389857803b94a2f39c0b04460e084a64de3fb526) - 2026-12-14
+* [Commit] [ci: run recorded RPC tests with the gas cap they were recorded with (#27792)](https://github.com/erigontech/erigon/commit/d52d247a80ab279a6830b13550975103f930a45f) - 2026-12-14
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26
@@ -1940,6 +1947,7 @@ Team: Erigon
 * [Pull Request] [integration: erigon_getLatestLogs returns block-level logIndex, as eth_getLogs](https://github.com/erigontech/rpc-tests/pull/650) - 2026-11-04
 * [Commit] [integration: erigon_getLatestLogs returns block-level logIndex, as eth_getLogs (#650)](https://github.com/erigontech/rpc-tests/commit/97f8dd7fd3574dcb2c0391d5f31ac3236c24185f) - 2026-11-04
 
+* [Pull Request] [integration: debug_traceCall tests without gas expect the 200M default gas cap](https://github.com/erigontech/rpc-tests/pull/679) - 2026-12-15
 [ethereum/evmone](https://github.com/ethereum/evmone)
 * [Pull Request] [crypto: Force inlining of the span mul() and addmul() helpers](https://github.com/ipsilon/evmone/pull/1915) - 2026-12-10
 * [Issue] [evm: Osaka calls reach depth 1025 with uncapped gas and abort the process](https://github.com/ipsilon/evmone/issues/1916) - 2026-12-10
