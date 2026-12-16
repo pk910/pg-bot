@@ -220,6 +220,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6354863585) - 2026-12-15
 * [Pull Request] [switch Jenkins to version-2-4](https://github.com/status-im/nimbus-eth2/pull/9625) - 2026-12-14
 * [Pull Request] [update to Nim 2.4.4](https://github.com/status-im/nimbus-eth2/pull/9623) - 2026-12-14
+* [Pull Request] [double the make all/build binaries GitHub Actions CI step speed](https://github.com/status-im/nimbus-eth2/pull/9632) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

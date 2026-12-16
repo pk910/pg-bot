@@ -114,6 +114,8 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Commit] [Use jemalloc on linux (#5274)](https://github.com/status-im/nimbus-eth1/commit/7379542fc4a48f232f58a1aae45e9ffb4adf3678) - 2026-12-09
 * [Pull Request] [Store Aristo vertex keys in sibling order](https://github.com/status-im/nimbus-eth1/pull/5311) - 2026-12-11
 * [Review] [Review on: Parallel storage root computation](https://github.com/status-im/nimbus-eth1/pull/5224#pullrequestreview-6344190673) - 2026-12-15
+* [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/5332) - 2026-12-15
+* [Commit] [Bump nim-eth (#5332)](https://github.com/status-im/nimbus-eth1/commit/2b547367e18aa24dbde8eeec3b1e08bb59fc445b) - 2026-12-16
 ## Q3 2026
 
 

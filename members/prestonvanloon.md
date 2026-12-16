@@ -91,6 +91,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Pull Request] [Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025) - 2026-12-07
 * [Commit] [Update changelog for v7.4.0 (#18025)](https://github.com/OffchainLabs/prysm/commit/ed32c1809ee1c84d9c36aea75cfb79b5e2c593ec) - 2026-12-07
 * [Pull Request] [Update changelog for v7.4.1](https://github.com/OffchainLabs/prysm/pull/18060) - 2026-12-14
+* [Review] [Review on: updating blst](https://github.com/OffchainLabs/prysm/pull/18072#pullrequestreview-6356413412) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

@@ -97,6 +97,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6337441075) - 2026-12-14
 * [Commit] [11751 use clock timing (#11868)](https://github.com/Consensys-Incorporated/teku/commit/5631c44b89fff92b746d2f040a24dae45fc97d41) - 2026-12-14
 * [Commit] [add fork aware attester slashing event decoding (#11885)](https://github.com/Consensys-Incorporated/teku/commit/4426610560010db598dbaa1df683a56d85a4e277) - 2026-12-14
+* [Issue] [Hegota devnet 1](https://github.com/Consensys-Incorporated/teku/issues/11998) - 2026-12-16
 ## Q3 2026
 
 

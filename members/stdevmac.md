@@ -1088,6 +1088,8 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(consensus): bound authority header timestamps against the local clock](https://github.com/NethermindEth/nethermind/pull/16918#pullrequestreview-6336238140) - 2026-12-14
 * [Review] [Review on: perf(state): index journaled storage cells by address on demand](https://github.com/NethermindEth/nethermind/pull/16908#pullrequestreview-6336131714) - 2026-12-14
 * [Commit] [fix(beacon-api): abort a state response cut off at the deadline even when the handler returns (#16961)](https://github.com/NethermindEth/nethermind/commit/66b8196298ed07c0ef45ba5150d2107ef6c40b9b) - 2026-12-15
+* [Review] [Review on: refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013#pullrequestreview-6365049562) - 2026-12-16
+* [Review] [Review on: perf(runner): raise the thread-pool worker minimum at startup](https://github.com/NethermindEth/nethermind/pull/17005#pullrequestreview-6365022793) - 2026-12-16
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

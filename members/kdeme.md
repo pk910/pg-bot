@@ -248,6 +248,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [EIP-8141: bump nim-eth to bound the frame tx lists when decoding](https://github.com/status-im/nimbus-eth1/pull/5329) - 2026-12-15
 * [Pull Request] [EIP-8141: check the blob sidecar of frame transactions](https://github.com/status-im/nimbus-eth1/pull/5327) - 2026-12-15
 * [Pull Request] [EIP-8141: cap the priority fee before it wraps at 2^256](https://github.com/status-im/nimbus-eth1/pull/5326) - 2026-12-14
+* [Commit] [eth: bound tx gossip work and memory (#5280)](https://github.com/status-im/nimbus-eth1/commit/2b8a01bfa014e845890dff8c790eaf76c76a2308) - 2026-12-16
+* [Commit] [rlpx: pending inbound limit + throttle per IP (#5239)](https://github.com/status-im/nimbus-eth1/commit/4fadb95c5d5eddaa340725659a0362ebb3dcc836) - 2026-12-16
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22
