@@ -55,6 +55,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Use clock-based attester slashing verification views](https://github.com/ethereum/consensus-specs/pull/5973#pullrequestreview-6260652443) - 2026-12-09
 * [Review] [Review on: Wire protocol spec move to network-specs repository](https://github.com/ethereum/consensus-specs/pull/6000#pullrequestreview-6354103081) - 2026-12-15
 * [Review] [Review on: Clarify `eth1_data` and `deposits` for Fulu proposers](https://github.com/ethereum/consensus-specs/pull/6011#pullrequestreview-6368627986) - 2026-12-16
+* [Review] [Review on: Add `always_bls` to invalid signature tests](https://github.com/ethereum/consensus-specs/pull/6012#pullrequestreview-6369363247) - 2026-12-16
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 

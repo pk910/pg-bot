@@ -250,6 +250,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [EIP-8141: cap the priority fee before it wraps at 2^256](https://github.com/status-im/nimbus-eth1/pull/5326) - 2026-12-14
 * [Commit] [eth: bound tx gossip work and memory (#5280)](https://github.com/status-im/nimbus-eth1/commit/2b8a01bfa014e845890dff8c790eaf76c76a2308) - 2026-12-16
 * [Commit] [rlpx: pending inbound limit + throttle per IP (#5239)](https://github.com/status-im/nimbus-eth1/commit/4fadb95c5d5eddaa340725659a0362ebb3dcc836) - 2026-12-16
+* [Pull Request] [fc: set the head after RLP imports and pending fork choice updates](https://github.com/status-im/nimbus-eth1/pull/5343) - 2026-12-16
+* [Pull Request] [eth: drop tx gossip undecoded while syncing](https://github.com/status-im/nimbus-eth1/pull/5337) - 2026-12-16
+* [Pull Request] [Hegota fix frame receipt rpc](https://github.com/status-im/nimbus-eth1/pull/5339) - 2026-12-16
+* [Issue] [txpool: evict on a full pool instead of rejecting new txs](https://github.com/status-im/nimbus-eth1/issues/5341) - 2026-12-16
+* [Issue] [eth: announced tx is lost when its first announcer doesn't deliver it](https://github.com/status-im/nimbus-eth1/issues/5340) - 2026-12-16
+* [Commit] [eth: drop tx gossip undecoded while syncing (#5337)](https://github.com/status-im/nimbus-eth1/commit/5399fd35d8d3d4421502f852d752af8847af3aec) - 2026-12-16
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

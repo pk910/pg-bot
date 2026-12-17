@@ -1954,6 +1954,12 @@ Team: Erigon
 * [Review] [Review on: docs: remove ChangeLog.md](https://github.com/erigontech/erigon/pull/27826#pullrequestreview-6363562040) - 2026-12-16
 * [Review] [Review on: [r3.9] rpc/jsonrpc: hash a block's txns in one batch for ots_getBlockTransactions](https://github.com/erigontech/erigon/pull/27923#pullrequestreview-6363233931) - 2026-12-16
 * [Commit] [cl/phase1/network/services: fix a flaky payload attestation batch test (#27933)](https://github.com/erigontech/erigon/commit/6a2a17ef185fb9df4b6509bacf42639f348c6657) - 2026-12-16
+* [Pull Request] [execution: batch-read the flat trie levels of a prefetch chunk](https://github.com/erigontech/erigon/pull/27969) - 2026-12-17
+* [Review] [Review on: cl/phase1/network/services: ignore covered aggregates](https://github.com/erigontech/erigon/pull/27901#pullrequestreview-6371327291) - 2026-12-16
+* [Review] [Review on: cl: gate sync committee and light client networking by fork](https://github.com/erigontech/erigon/pull/27912#pullrequestreview-6371244694) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: claim aggregates, exits and BLS changes](https://github.com/erigontech/erigon/pull/27887#pullrequestreview-6371323574) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: check a seen aggregator before epoch checks](https://github.com/erigontech/erigon/pull/27899#pullrequestreview-6371335141) - 2026-12-16
+* [Issue] [_simulate streaming](https://github.com/erigontech/erigon/issues/27970) - 2026-12-17
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26

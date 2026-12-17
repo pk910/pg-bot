@@ -98,6 +98,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Commit] [11751 use clock timing (#11868)](https://github.com/Consensys-Incorporated/teku/commit/5631c44b89fff92b746d2f040a24dae45fc97d41) - 2026-12-14
 * [Commit] [add fork aware attester slashing event decoding (#11885)](https://github.com/Consensys-Incorporated/teku/commit/4426610560010db598dbaa1df683a56d85a4e277) - 2026-12-14
 * [Issue] [Hegota devnet 1](https://github.com/Consensys-Incorporated/teku/issues/11998) - 2026-12-16
+* [Pull Request] [Fix Fulu sidecar verification when the proposer key is unavailable](https://github.com/Consensys-Incorporated/teku/pull/12000) - 2026-12-16
+* [Pull Request] [Account for evicted parent payments in builder bid validation](https://github.com/Consensys-Incorporated/teku/pull/12003) - 2026-12-16
+* [Commit] [Fix Fulu sidecar verification when the proposer key is unavailable (#12000)](https://github.com/Consensys-Incorporated/teku/commit/2370ab15dd120a4bbfeb09e3393b9f39171539d8) - 2026-12-16
 ## Q3 2026
 
 
