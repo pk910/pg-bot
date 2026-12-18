@@ -163,6 +163,11 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Pull Request] [Honor Gloas proposer preferences](https://github.com/grandinetech/grandine/pull/1146) - 2026-12-16
 * [Commit] [Honor Gloas proposer preferences](https://github.com/grandinetech/grandine/commit/6cb3c798320dbbf016fe1274dc94ccef6de4b9da) - 2026-12-16
 * [Commit] [Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/commit/459aa9c0a722325b1408958b98ebd29c077ec4fb) - 2026-12-16
+* [Pull Request] [Pin ZisK toolchain for CI tests](https://github.com/grandinetech/grandine/pull/1156) - 2026-12-17
+* [Review] [Review on: Ignore full votes for pre-Gloas blocks](https://github.com/grandinetech/grandine/pull/1154#pullrequestreview-6392673948) - 2026-12-17
+* [Pull Request] [Deprecate `--force-checkpoint-sync`](https://github.com/grandinetech/grandine/pull/1155) - 2026-12-17
+* [Review] [Review on: Limit gossip blocks waiting for validation, per peer and in total](https://github.com/grandinetech/grandine/pull/1150#pullrequestreview-6392119081) - 2026-12-17
+* [Commit] [Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/commit/3cc313b4ea65578b4790562593db6395666e3069) - 2026-12-17
 ## Q3 2026
 
 

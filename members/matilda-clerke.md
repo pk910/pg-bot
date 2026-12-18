@@ -39,6 +39,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Commit] [Improve ForkChoiceUtil.getAncestors (#11918)](https://github.com/Consensys-Incorporated/teku/commit/64e58a5c63640a649f46c9b8b0f1914caecf7a5b) - 2026-12-08
 * [Pull Request] [Penalise peer for block with invalid signature](https://github.com/Consensys-Incorporated/teku/pull/11995) - 2026-12-16
 * [Review] [Review on: Penalise peer for block with invalid signature](https://github.com/Consensys-Incorporated/teku/pull/11995#pullrequestreview-6364733679) - 2026-12-16
+* [Commit] [Penalise peer for block with invalid signature (#11995)](https://github.com/Consensys-Incorporated/teku/commit/ae60b9f58f31248caaa27fbb32eebf890b1185dc) - 2026-12-17
 ## Q3 2026
 
 

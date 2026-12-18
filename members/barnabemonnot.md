@@ -20,6 +20,8 @@ Team: Robust Incentives Group (RIG)
 * [Review] [Review on: Update EIP-8483: add consolidation target and sweep threshold fields](https://github.com/ethereum/EIPs/pull/12911#pullrequestreview-6336284008) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Add EIP-8198 to Heze with slot duration fixes](https://github.com/ethereum/consensus-specs/pull/5743#pullrequestreview-5642592961) - 2026-10-25
+* [Pull Request] [Lock balances of validators without an execution address in Izar](https://github.com/ethereum/consensus-specs/pull/6019) - 2026-12-17
+* [Commit] [Lock balances of validators without an execution address in Izar (#6019)](https://github.com/ethereum/consensus-specs/commit/68c2a88552dd9ecd7f7e5150cbae07d52818fc8f) - 2026-12-17
 ## Q3 2026
 
 

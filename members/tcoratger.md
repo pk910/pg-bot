@@ -1040,6 +1040,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Compute block rewards on the parent's post-state (#17967)](https://github.com/OffchainLabs/prysm/commit/500a96304fb65f5e6e9be32502d50d35311cc6bd) - 2026-12-08
 * [Commit] [Update keystorev4 so keystore passwords keep combining marks (#17969)](https://github.com/OffchainLabs/prysm/commit/867bef4dd1acac35ee6ca8b8add66af4ee4b58e4) - 2026-12-08
 * [Commit] [Register next-period sync subnets relative to the current epoch (#17995)](https://github.com/OffchainLabs/prysm/commit/7fc7f060ed190262cccc6b05a897f1fbd6f5cc08) - 2026-12-14
+* [Commit] [Read the FFG equivocation score from the pulled-up head state (#18019)](https://github.com/OffchainLabs/prysm/commit/32ffa4d79c8cb8c7465a61ba9a815cf867aa9e2b) - 2026-12-17
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
