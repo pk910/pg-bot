@@ -430,6 +430,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(config): keep a placeholder value that reads as null as a string (#79)](https://github.com/ethpandaops/tracoor/commit/08ea92d4db7717877e5af83f5decaf5cb54e8a81) - 2026-11-27
 * [Commit] [feat(config): expand ${VAR} placeholders in config values (#78)](https://github.com/ethpandaops/tracoor/commit/0ba8b2c840ca55c96501dc2b3db2f139ca52aed2) - 2026-11-27
 * [Pull Request] [fix(agent): fetch beacon blocks by the root of each block event](https://github.com/ethpandaops/tracoor/pull/82) - 2026-12-18
+* [Commit] [fix(agent): fetch beacon blocks by the root of each block event (#82)](https://github.com/ethpandaops/tracoor/commit/8c6e26bb7426800f05ba8a752449bafd6858ea96) - 2026-12-18
 [ethpandaops/lab](https://github.com/ethpandaops/lab)
 * [Pull Request] [feat(slots): proposer client card on the slot page](https://github.com/ethpandaops/lab/pull/450) - 2026-10-20
 * [Pull Request] [feat(ethereum): proposer clients page from block graffiti](https://github.com/ethpandaops/lab/pull/449) - 2026-10-19

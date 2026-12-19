@@ -183,6 +183,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Pull Request] [fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore](https://github.com/NethermindEth/nethermind/pull/17028) - 2026-12-16
 * [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6365093147) - 2026-12-16
 * [Commit] [fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore (#17028)](https://github.com/NethermindEth/nethermind/commit/88f53a68c6a6825662a5fa9f60091d501d221d80) - 2026-12-17
+* [Review] [Review on: fix(rpc): apply trace_call state overrides after block system calls](https://github.com/NethermindEth/nethermind/pull/16937#pullrequestreview-6408625743) - 2026-12-18
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 
