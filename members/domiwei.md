@@ -745,6 +745,12 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid (#27908)](https://github.com/erigontech/erigon/commit/9c34bd7e78d30f5520b5badef2af9d6dc6b890e1) - 2026-12-18
 * [Commit] [execution/state, cl: fix four tests that fail at random on slow runners (#28004)](https://github.com/erigontech/erigon/commit/9e577a269e49a8ca1f0b8cf69e4e7fa6b0a4c166) - 2026-12-18
 * [Commit] [cl/cltypes/solid: cache element roots of the PQ registration lists (#27718)](https://github.com/erigontech/erigon/commit/14c5bfec5057e3a87890fb91da747ed5e2345d6e) - 2026-12-18
+* [Pull Request] [[r3.9] cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported](https://github.com/erigontech/erigon/pull/28094) - 2026-12-19
+* [Commit] [cl, common: align Heze PQ registrations with consensus-specs v1.7.0 (#28071)](https://github.com/erigontech/erigon/commit/a67edf11ea478d88d6871771271b9b4767998d85) - 2026-12-19
+* [Commit] [cl/beacon/handler: share the route in the envelope header-check test (#28069)](https://github.com/erigontech/erigon/commit/b4449ab1c2cb013df7b8c126958f2bb8752c0ad1) - 2026-12-19
+* [Commit] [cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported (#28037)](https://github.com/erigontech/erigon/commit/986173ebf513b28512171965e7276d29967377f4) - 2026-12-19
+* [Commit] [cl: address review notes on #28004, #27908 and #27797 (#28050)](https://github.com/erigontech/erigon/commit/b93766e7618657634e857f0235b90362561232d7) - 2026-12-19
+* [Commit] [cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity (#28052)](https://github.com/erigontech/erigon/commit/212a99d7e58d7e9259299c14dbf9726420d52fae) - 2026-12-19
 ## Q3 2026
 
 

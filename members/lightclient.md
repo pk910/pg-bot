@@ -72,6 +72,9 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946#pullrequestreview-6397619776) - 2026-12-17
 * [Pull Request] [Add EIP: P-384 and P-521 verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12955) - 2026-12-17
 * [Review] [Review on: Add EIP: P-384 and P-521 verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12955#pullrequestreview-6396386817) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: transaction hash without proofs](https://github.com/ethereum/EIPs/pull/12882#pullrequestreview-6426515712) - 2026-12-19
+* [Pull Request] [Update EIP-8141: restrict public propagation to self-paying senders](https://github.com/ethereum/EIPs/pull/12991) - 2026-12-19
+* [Review] [Review on: Update EIP-8141: price the default transaction like other types](https://github.com/ethereum/EIPs/pull/12919#pullrequestreview-6425383163) - 2026-12-19
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

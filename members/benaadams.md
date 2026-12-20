@@ -869,6 +869,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(history): attach the inline changeset capture only to blocks its policy captures](https://github.com/NethermindEth/nethermind/pull/17029#pullrequestreview-6377395962) - 2026-12-16
 * [Review] [Review on: fix(xdc): unblock reward-body hold under history pruning and refresh mainnet pivot](https://github.com/NethermindEth/nethermind/pull/17024#pullrequestreview-6377390274) - 2026-12-16
 * [Review] [Review on: ci: use the public Chiado checkpoint endpoint for sync tests](https://github.com/NethermindEth/nethermind/pull/17002#pullrequestreview-6377371814) - 2026-12-16
+* [Review] [Review on: perf(evm): defer fixed-gas checks to the next charging opcode](https://github.com/NethermindEth/nethermind/pull/17044#pullrequestreview-6422630824) - 2026-12-19
+* [Review] [Review on: perf(zkevm): resolve tagged dispatch entries in their own handlers; inline the slot hash and dictionary lookup](https://github.com/NethermindEth/nethermind/pull/17085#pullrequestreview-6422631193) - 2026-12-19
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 
