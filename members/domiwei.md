@@ -751,6 +751,14 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported (#28037)](https://github.com/erigontech/erigon/commit/986173ebf513b28512171965e7276d29967377f4) - 2026-12-19
 * [Commit] [cl: address review notes on #28004, #27908 and #27797 (#28050)](https://github.com/erigontech/erigon/commit/b93766e7618657634e857f0235b90362561232d7) - 2026-12-19
 * [Commit] [cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity (#28052)](https://github.com/erigontech/erigon/commit/212a99d7e58d7e9259299c14dbf9726420d52fae) - 2026-12-19
+* [Pull Request] [execution, cl: align EIP-8483 with hegota-devnet-1](https://github.com/erigontech/erigon/pull/28129) - 2026-12-20
+* [Pull Request] [cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139) - 2026-12-20
+* [Review] [Review on: cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139#pullrequestreview-6431129599) - 2026-12-20
+* [Review] [Review on: cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28009#pullrequestreview-6431965405) - 2026-12-20
+* [Review] [Review on: cl/phase1/network/services: reject out of range committee index before ignoring aggregates](https://github.com/erigontech/erigon/pull/28103#pullrequestreview-6431960418) - 2026-12-20
+* [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6431956628) - 2026-12-20
+* [Review] [Review on: cl/beacon/handler: fix misleading proposer preferences request errors](https://github.com/erigontech/erigon/pull/28106#pullrequestreview-6431954272) - 2026-12-20
+* [Review] [Review on: cl/sentinel/handlers: do not punish a peer for a rejected batch charge](https://github.com/erigontech/erigon/pull/28101#pullrequestreview-6431948980) - 2026-12-20
 ## Q3 2026
 
 

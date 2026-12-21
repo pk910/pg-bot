@@ -500,6 +500,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Report EIP-8037 gas fields in debug_trace* callTracer and opcode tracer](https://github.com/besu-eth/besu/pull/12201#pullrequestreview-6404283665) - 2026-12-18
 * [Commit] [Compute the blob base fee in eth_simulateV1 without validation (#12331)](https://github.com/besu-eth/besu/commit/645cbad6471f39da6e381836c6175d920865e5cb) - 2026-12-18
 * [Commit] [Reject an empty blockStateCalls in eth_simulateV1 (#12332)](https://github.com/besu-eth/besu/commit/202526beaa73199fe1b2ee5446434261f21cf4bd) - 2026-12-18
+* [Review] [Review on: Follow the e2store record header and skip unknown types in Era1Reader](https://github.com/besu-eth/besu/pull/12142#pullrequestreview-6434140930) - 2026-12-21
+* [Review] [Review on: Enable NullAway for ethereum/trie](https://github.com/besu-eth/besu/pull/12255#pullrequestreview-6434110112) - 2026-12-21
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01
