@@ -201,6 +201,13 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(validators): request type cards pick what the execution requests page shows (#624)](https://github.com/ethpandaops/lab/commit/93ea0242034089e64d909e11487f12f0cadc8311) - 2026-12-18
 * [Commit] [feat(entities): operator pages (#622)](https://github.com/ethpandaops/lab/commit/2e89620762e95f470662ae097d14a71b33adaf71) - 2026-12-18
 * [Commit] [feat(entities): compact entity header, Stakalytics credit in the page footer (#621)](https://github.com/ethpandaops/lab/commit/c6f5e2611d520b9abb6222d3dde8a3f3745633f2) - 2026-12-18
+* [Pull Request] [fix(staking): hold Restaking's totals while the daily table stops short of today](https://github.com/ethpandaops/lab/pull/630) - 2026-12-22
+* [Pull Request] [feat(consensus): slot-0 timing and approximate by-client cards on Epoch Boundary](https://github.com/ethpandaops/lab/pull/629) - 2026-12-21
+* [Review] [Review on: feat(consensus): slot-0 timing and approximate by-client cards on Epoch Boundary](https://github.com/ethpandaops/lab/pull/629#pullrequestreview-6439354981) - 2026-12-21
+* [Pull Request] [feat(consensus): Epoch Boundary page](https://github.com/ethpandaops/lab/pull/626) - 2026-12-21
+* [Review] [Review on: feat(consensus): Epoch Boundary page](https://github.com/ethpandaops/lab/pull/626#pullrequestreview-6435798104) - 2026-12-21
+* [Commit] [feat(consensus): slot-0 timing and approximate by-client cards on Epoch Boundary (#629)](https://github.com/ethpandaops/lab/commit/bd020cf6bf04fd22ab02a2a6d88307ded39ee151) - 2026-12-21
+* [Commit] [feat(consensus): Epoch Boundary page (#626)](https://github.com/ethpandaops/lab/commit/efad910861eb00e81a29d32d10910669b29d8b14) - 2026-12-21
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

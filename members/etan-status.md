@@ -108,6 +108,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Collect LC data backfill for finalized epochs](https://github.com/status-im/nimbus-eth2/pull/9553) - 2026-12-05
 * [Pull Request] [Avoid light client data copies](https://github.com/status-im/nimbus-eth2/pull/9581) - 2026-12-08
 * [Pull Request] [Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608) - 2026-12-11
+* [Pull Request] [Fix size of the header read from baked-in genesis states](https://github.com/status-im/nimbus-eth2/pull/9675) - 2026-12-21
+* [Pull Request] [Build deposit proofs in tests with `build_proof`](https://github.com/status-im/nimbus-eth2/pull/9672) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -193,6 +195,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Use stew supportsSharedMem (#5087)](https://github.com/status-im/nimbus-eth1/commit/c4b427bc804c4838d359f3caa19f1ee3e5a6b967) - 2026-10-26
 * [Commit] [Fill opcode table holes via enumFields (#5085)](https://github.com/status-im/nimbus-eth1/commit/d4003f5cade378bff7ea70f667a8de9859a8cfca) - 2026-10-26
 
+* [Pull Request] [Fix size of the header read from baked-in genesis states](https://github.com/status-im/nimbus-eth1/pull/5382) - 2026-12-21
+* [Commit] [Fix size of the header read from baked-in genesis states (#5382)](https://github.com/status-im/nimbus-eth1/commit/9f01bc756b8d4d43dbf69ee291d77ad27f23e930) - 2026-12-22
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Issue] [REST engine draft drops expected_blob_versioned_hashes: no commitment check](https://github.com/ethereum/execution-apis/issues/959) - 2026-10-27
 * [Review] [Review on: engine: specify bit ordering for the 16-byte custody and cell bitarrays](https://github.com/ethereum/execution-apis/pull/856#pullrequestreview-6011766852) - 2026-11-22

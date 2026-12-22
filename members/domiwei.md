@@ -759,6 +759,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6431956628) - 2026-12-20
 * [Review] [Review on: cl/beacon/handler: fix misleading proposer preferences request errors](https://github.com/erigontech/erigon/pull/28106#pullrequestreview-6431954272) - 2026-12-20
 * [Review] [Review on: cl/sentinel/handlers: do not punish a peer for a rejected batch charge](https://github.com/erigontech/erigon/pull/28101#pullrequestreview-6431948980) - 2026-12-20
+* [Commit] [go.mod: fix pubsub race that drops subscriptions sent on a new inbound stream (#28173)](https://github.com/erigontech/erigon/commit/87e083d33a7ebdf5c6dfdbb7131aed5c5ceafda7) - 2026-12-21
+* [Commit] [cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch (#27987)](https://github.com/erigontech/erigon/commit/cfd502c301c46d9452d05b491c5be9311284c1b7) - 2026-12-21
 ## Q3 2026
 
 
