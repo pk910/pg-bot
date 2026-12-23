@@ -58,6 +58,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AGa
 * [Review] [Review on: Restore the brace that the main merge dropped in TransactionBroadcasterTest](https://github.com/besu-eth/besu/pull/12344#pullrequestreview-6406576327) - 2026-12-18
 * [Review] [Review on: Compute the blob base fee in eth_simulateV1 without validation](https://github.com/besu-eth/besu/pull/12331#pullrequestreview-6404254747) - 2026-12-18
 * [Review] [Review on: Reject an empty blockStateCalls in eth_simulateV1](https://github.com/besu-eth/besu/pull/12332#pullrequestreview-6404234403) - 2026-12-18
+* [Review] [Review on: Fix flaky PeerDiscoveryAgentV4Test.neighborsPacketLimited](https://github.com/besu-eth/besu/pull/12386#pullrequestreview-6470974039) - 2026-12-23
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a shared 7702 delegation marker](https://github.com/ethereum/execution-specs/pull/3737) - 2026-10-07
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a same-tx CREATE of a pre-state code hash](https://github.com/ethereum/execution-specs/pull/3741) - 2026-10-08

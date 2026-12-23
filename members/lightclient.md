@@ -86,6 +86,13 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: check nonce overflow in APPROVE](https://github.com/ethereum/EIPs/pull/12864#pullrequestreview-6435133534) - 2026-12-21
 * [Review] [Review on: Update EIP-8141: update the gas constraints in EIP-8141](https://github.com/ethereum/EIPs/pull/12999#pullrequestreview-6434972337) - 2026-12-21
 * [Commit] [Update EIP-8141: restrict public propagation to self-paying senders (#12991)](https://github.com/ethereum/EIPs/commit/992090a66ce687fc95d1cc4755745247205da8e3) - 2026-12-21
+* [Review] [Review on: Add EIP: leanSPHINCS Hash-Based Signature Scheme](https://github.com/ethereum/EIPs/pull/13011#pullrequestreview-6471480518) - 2026-12-23
+* [Review] [Review on: Add EIP: Native Authenticator EOAs and Delegation](https://github.com/ethereum/EIPs/pull/13002#pullrequestreview-6471480159) - 2026-12-23
+* [Review] [Review on: Add EIP: PQ Light Client Verification](https://github.com/ethereum/EIPs/pull/13007#pullrequestreview-6471480886) - 2026-12-23
+* [Review] [Review on: Add EIP: System Contract For Default Frame Transaction Account Delegation](https://github.com/ethereum/EIPs/pull/12993#pullrequestreview-6471479801) - 2026-12-23
+* [Review] [Review on: Add EIP: leanSPHINCS Protocol Verifier](https://github.com/ethereum/EIPs/pull/13013#pullrequestreview-6470628891) - 2026-12-22
+* [Review] [Review on: Add EIP: Minimal Ethereum Keystore](https://github.com/ethereum/EIPs/pull/13015#pullrequestreview-6470528497) - 2026-12-22
+* [Review] [Review on: Update EIP-8141: add forward compatibility section](https://github.com/ethereum/EIPs/pull/12984#pullrequestreview-6462158696) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 
@@ -114,6 +121,8 @@ Team: Geth
 * [Review] [Review on: hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378#pullrequestreview-6323793275) - 2026-12-14
 * [Pull Request] [core/txpool/framepool: add the frame transaction pool](https://github.com/ethereum/go-ethereum/pull/36447) - 2026-12-17
 * [Pull Request] [core, eth, tests: implement EIP-8141 frame transactions](https://github.com/ethereum/go-ethereum/pull/36446) - 2026-12-17
+* [Pull Request] [hegota-devnet-1 tracker](https://github.com/ethereum/go-ethereum/pull/36493) - 2026-12-22
+* [Pull Request] [core/txpool/framepool: add the frame transaction pool](https://github.com/ethereum/go-ethereum/pull/36495) - 2026-12-22
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/pull/2260) - 2026-10-05
 * [Commit] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/commit/04a85746fad0f2d694d73126c476ceaf80fc05fd) - 2026-10-05

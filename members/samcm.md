@@ -362,6 +362,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1183) - 2026-12-17
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1184) - 2026-12-17
 * [Pull Request] [Accept proposer duty keys of any length](https://github.com/ethpandaops/xatu/pull/1187) - 2026-12-19
+* [Pull Request] [Merge master into release/orb-devnet-0](https://github.com/ethpandaops/xatu/pull/1188) - 2026-12-22
+* [Pull Request] [Merge master into release/hegota-devnet-0](https://github.com/ethpandaops/xatu/pull/1189) - 2026-12-22
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -380,6 +382,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [ansible, sops: remove mattevans](https://github.com/ethpandaops/template-devnets/pull/212) - 2026-12-22
 * [Pull Request] [run.zsh: stop restarting dora after sync_mapping](https://github.com/ethpandaops/template-devnets/pull/211) - 2026-12-22
 * [Commit] [ansible, sops: remove mattevans (#212)](https://github.com/ethpandaops/template-devnets/commit/13752b72c43a9e3006b941cf8b8a64fd866f04b1) - 2026-12-22
+* [Pull Request] [terraform: public hosts go to general-ams3-production's tunnel](https://github.com/ethpandaops/template-devnets/pull/214) - 2026-12-22
+* [Pull Request] [sops: new devnets use the new shared Argo CD keys](https://github.com/ethpandaops/template-devnets/pull/213) - 2026-12-22
+* [Commit] [sops: new devnets use the new shared Argo CD keys (#213)](https://github.com/ethpandaops/template-devnets/commit/747b651437f600905fc2b76a0c5f767400d15261) - 2026-12-22
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452308035) - 2026-10-08
 
