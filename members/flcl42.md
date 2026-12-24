@@ -193,6 +193,10 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6470034623) - 2026-12-22
 * [Review] [Review on: feat(eez): split Rollup0 sequencer and composers over compose.v1](https://github.com/NethermindEth/nethermind/pull/17081#pullrequestreview-6469532418) - 2026-12-22
 * [Review] [Review on: fix(rpc-tests): prevent overwriting previously generated test files](https://github.com/NethermindEth/nethermind/pull/16768#pullrequestreview-6467825497) - 2026-12-22
+* [Review] [Review on: feat(xdc): run the XDC archive on the flat backend](https://github.com/NethermindEth/nethermind/pull/17052#pullrequestreview-6487094960) - 2026-12-23
+* [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6478997220) - 2026-12-23
+* [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6475391855) - 2026-12-23
+* [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6473457179) - 2026-12-23
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 

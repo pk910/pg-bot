@@ -64,6 +64,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [stop testing Nim version-2-4](https://github.com/status-im/nimbus-eth1/pull/5378) - 2026-12-21
 * [Commit] [stop testing Nim version-2-4 (#5378)](https://github.com/status-im/nimbus-eth1/commit/09a289381474d019969788f20f16448b7ba7a595) - 2026-12-21
 * [Pull Request] [Revert "stop testing Nim version-2-4"](https://github.com/status-im/nimbus-eth1/pull/5387) - 2026-12-22
+* [Commit] [Revert "stop testing Nim version-2-4" (#5387)](https://github.com/status-im/nimbus-eth1/commit/02335c0720499932ac6e9d68cdcffde2a8ad4331) - 2026-12-23
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
 * [Review] [Review on: loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159#pullrequestreview-5377368273) - 2026-10-01
@@ -257,6 +258,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [don't pack disallowed slashings in Gloas/Heze](https://github.com/status-im/nimbus-eth2/pull/9681) - 2026-12-22
 * [Pull Request] [use v1.7.1 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9680) - 2026-12-22
 * [Pull Request] [avoid unnecessary epochRef lookups for proposers and PTCs](https://github.com/status-im/nimbus-eth2/pull/9678) - 2026-12-22
+* [Pull Request] [update nim-ssz-serialization to fix 32-bit compilation](https://github.com/status-im/nimbus-eth2/pull/9689) - 2026-12-23
+* [Pull Request] [use v1.7.2 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9688) - 2026-12-23
+* [Review] [Review on: clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683#pullrequestreview-6478253226) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

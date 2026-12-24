@@ -2142,6 +2142,25 @@ Team: Erigon
 * [Commit] [execution/cache: newPayload reads do not fill the state cache (#28151)](https://github.com/erigontech/erigon/commit/35a5ae50dfcd5007d2ad8d28d603d63fa6ec8d13) - 2026-12-22
 * [Commit] [txnprovider/shutter, txnprovider/txpool: fill the node sender cache from decrypted shutter txs (#28198)](https://github.com/erigontech/erigon/commit/58b6e207a362bb91fe382451008ec2dc57a53cff) - 2026-12-22
 * [Commit] [db/state: pool the children of an AggregatorRoTx (#28200)](https://github.com/erigontech/erigon/commit/1acf14225cb0acc02892e389dc182ad29a2c072b) - 2026-12-22
+* [Review] [Review on: execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304#pullrequestreview-6490598649) - 2026-12-24
+* [Review] [Review on: cl/cltypes/solid: marshal hash list and vector JSON directly](https://github.com/erigontech/erigon/pull/28291#pullrequestreview-6490538612) - 2026-12-24
+* [Review] [Review on: cl: share the JSON encoder for validators and the Beacon API](https://github.com/erigontech/erigon/pull/28293#pullrequestreview-6490537423) - 2026-12-24
+* [Review] [Review on: node/app: remove the UnmarshalText and ErrToDo stubs](https://github.com/erigontech/erigon/pull/28319#pullrequestreview-6490524379) - 2026-12-24
+* [Review] [Review on: execution/stagedsync: retry sender touches before predecessor commit](https://github.com/erigontech/erigon/pull/28302#pullrequestreview-6490522240) - 2026-12-24
+* [Review] [Review on: go.mod: move go-libp2p-pubsub to v0.20.0 and rebase the fork on upstream master](https://github.com/erigontech/erigon/pull/28255#pullrequestreview-6490479342) - 2026-12-24
+* [Review] [Review on: cl/phase1/network/services: read archive column storage only for validated Gloas sidecars](https://github.com/erigontech/erigon/pull/28312#pullrequestreview-6490475959) - 2026-12-24
+* [Review] [Review on: types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167#pullrequestreview-6473106472) - 2026-12-23
+* [Review] [Review on: [r3.9] rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28305#pullrequestreview-6489757200) - 2026-12-24
+* [Review] [Review on: cl/beacon: stream validator balance responses](https://github.com/erigontech/erigon/pull/28295#pullrequestreview-6489707392) - 2026-12-24
+* [Review] [Review on: [r3.9] docs/site, tracetest: backport npm security updates](https://github.com/erigontech/erigon/pull/28169#pullrequestreview-6489753102) - 2026-12-24
+* [Review] [Review on: cl/cltypes/solid: encode uint64 lists and vectors directly as JSON](https://github.com/erigontech/erigon/pull/28292#pullrequestreview-6489711083) - 2026-12-24
+* [Review] [Review on: cl/beacon/beaconhttp: encode Beacon response fields once](https://github.com/erigontech/erigon/pull/28294#pullrequestreview-6489709170) - 2026-12-24
+* [Review] [Review on: [r3.9] execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs](https://github.com/erigontech/erigon/pull/28306#pullrequestreview-6489697682) - 2026-12-24
+* [Review] [Review on: [r3.9] cl/phase1/network: give deferred Gloas sidecar relays their own queue and retry them when it is full](https://github.com/erigontech/erigon/pull/28313#pullrequestreview-6489695898) - 2026-12-24
+* [Review] [Review on: cl/beacon/handler: check the full Phase0 sync rewards error with JSONEq](https://github.com/erigontech/erigon/pull/28288#pullrequestreview-6489692372) - 2026-12-24
+* [Commit] [types: faster newPayload decode of a large BAL and large transactions (#28167)](https://github.com/erigontech/erigon/commit/7f2ec1bd3d6ea4bb15878bf7505868da7fc64128) - 2026-12-24
+* [Commit] [common/concurrent, db: read tx open and close write no shared counter (#28202)](https://github.com/erigontech/erigon/commit/e4a4d087d82221f6fbcb83d9d4d23865127636ad) - 2026-12-23
+* [Commit] [db/kv/mdbx: read tx limiter without a shared lock (#28153)](https://github.com/erigontech/erigon/commit/8fcd41615d03a4de5b7ea1268482248e5e447b3e) - 2026-12-23
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26

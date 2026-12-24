@@ -412,6 +412,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc: make the block parameter of eth_simulateV1 optional (#28144)](https://github.com/erigontech/erigon/commit/e40a1efd1be0ea5744ca3744c0c0fe12c1f1add0) - 2026-12-22
 * [Pull Request] [.github/workflows: show the CPU and the max RSS of the clients in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/28261) - 2026-12-22
 * [Pull Request] [rpc/rpchelper: send only the new logs inside a filter's block range](https://github.com/erigontech/erigon/pull/28260) - 2026-12-22
+* [Pull Request] [[r3.9] rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28305) - 2026-12-23
+* [Pull Request] [[r3.9] execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs](https://github.com/erigontech/erigon/pull/28306) - 2026-12-23
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -537,6 +539,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [integration: add debug_traceBlock tests](https://github.com/erigontech/rpc-tests/pull/681) - 2026-12-20
 * [Commit] [integration: add debug_traceBlock tests (#681)](https://github.com/erigontech/rpc-tests/commit/028a9bd0a4112ee4fc90a86337a975ee45d4140f) - 2026-12-20
 * [Pull Request] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682) - 2026-12-22
+* [Commit] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS (#682)](https://github.com/erigontech/rpc-tests/commit/ad1c865d0b33b1cad0bf6d93c51e934f0c6d27c2) - 2026-12-23
 ## Q3 2026
 
 
