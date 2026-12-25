@@ -1412,6 +1412,59 @@ Team: Erigon
 * [Commit] [cl/clparams, cmd: register PQ after Heze and reject unsupported schedules at startup (#27652)](https://github.com/erigontech/erigon/commit/50262c9a302251acc6e85d3ca6399cd875be2c81) - 2026-12-23
 * [Commit] [cl/persistence: fetch the execution body once per beacon block read (#28251)](https://github.com/erigontech/erigon/commit/54edc29bf35d7d2bbff564e34a0ff87e21ce2346) - 2026-12-23
 * [Commit] [cl/spectest: fail mainnet runs with no passing spec cases (#28243)](https://github.com/erigontech/erigon/commit/f22642020d41047bd0d38f6134874f39b4973d0b) - 2026-12-23
+* [Review] [Review on: cmd/evm: prefault the keccak cache before running block tests](https://github.com/erigontech/erigon/pull/28411#pullrequestreview-6503791835) - 2026-12-25
+* [Review] [Review on: execution/vm: drop the DIV power-of-two shortcut that uint256.Div has](https://github.com/erigontech/erigon/pull/28361#pullrequestreview-6503789732) - 2026-12-25
+* [Pull Request] [cl/beacon/handler: return every block of a slot from /eth/v1/beacon/headers](https://github.com/erigontech/erigon/pull/28325) - 2026-12-24
+* [Review] [Review on: cl/beacon/handler: return every block of a slot from /eth/v1/beacon/headers](https://github.com/erigontech/erigon/pull/28325#pullrequestreview-6490966079) - 2026-12-24
+* [Pull Request] [p2p/discover: hold the table lock while revalidation uses the table](https://github.com/erigontech/erigon/pull/28373) - 2026-12-24
+* [Pull Request] [p2p, p2p/discover: skip the addresses that netrestrict forbids before a hostname gets its address](https://github.com/erigontech/erigon/pull/28377) - 2026-12-24
+* [Pull Request] [p2p/discover: wait longer for the table initialization in the v4 network test](https://github.com/erigontech/erigon/pull/28390) - 2026-12-24
+* [Pull Request] [cl/beacon/handler: test each vote field and low inactivity scores in attestation rewards](https://github.com/erigontech/erigon/pull/28401) - 2026-12-24
+* [Pull Request] [db/snapshotsync/freezeblocks: unpack txn hashes with SetBytes, move a shared test helper](https://github.com/erigontech/erigon/pull/28399) - 2026-12-24
+* [Pull Request] [cmd/caplin: open the Caplin snapshot folder at start](https://github.com/erigontech/erigon/pull/28435) - 2026-12-25
+* [Review] [Review on: execution/vm: skip repeated trace-index writes in proxy call loops](https://github.com/erigontech/erigon/pull/28344#pullrequestreview-6493626334) - 2026-12-24
+* [Pull Request] [db/downloader, cmd/downloader: do not publish private Caplin files](https://github.com/erigontech/erigon/pull/28365) - 2026-12-24
+* [Review] [Review on: db/downloader, cmd/downloader: do not publish private Caplin files](https://github.com/erigontech/erigon/pull/28365#pullrequestreview-6494109979) - 2026-12-24
+* [Pull Request] [cl, cmd, node, execution: read Caplin retention from one value](https://github.com/erigontech/erigon/pull/28370) - 2026-12-24
+* [Pull Request] [cl, db, cmd/caplin: build Caplin indexes with the block salt](https://github.com/erigontech/erigon/pull/28371) - 2026-12-24
+* [Pull Request] [p2p, p2p/nat: renew port mappings before the lease ends and advertise the port that the router assigned](https://github.com/erigontech/erigon/pull/28375) - 2026-12-24
+* [Review] [Review on: p2p, p2p/nat: renew port mappings before the lease ends and advertise the port that the router assigned](https://github.com/erigontech/erigon/pull/28375#pullrequestreview-6494588868) - 2026-12-24
+* [Pull Request] [db/seg, db/state: stop PagedWriter workers on Close](https://github.com/erigontech/erigon/pull/28378) - 2026-12-24
+* [Pull Request] [db/snapshotsync, cl/antiquary: merge Caplin state segments in tiers](https://github.com/erigontech/erigon/pull/28381) - 2026-12-24
+* [Pull Request] [cl/phase1: clear stale canonical roots at slots backfill skipped](https://github.com/erigontech/erigon/pull/28383) - 2026-12-24
+* [Pull Request] [cl: do not cache the committees of a missing active validator set, answer 404 for missing history](https://github.com/erigontech/erigon/pull/28386) - 2026-12-24
+* [Pull Request] [cmd/utils, cl: add the --caplin.prune.* retention flags](https://github.com/erigontech/erigon/pull/28421) - 2026-12-24
+* [Pull Request] [cmd/utils, db/datadir: add --caplin to snapshots reset](https://github.com/erigontech/erigon/pull/28392) - 2026-12-24
+* [Pull Request] [cl/sentinel/handlers: answer ResourceUnavailable for column ranges the node does not hold](https://github.com/erigontech/erigon/pull/28393) - 2026-12-24
+* [Pull Request] [db/snapshotsync: do not dump over a caplin state segment without an index](https://github.com/erigontech/erigon/pull/28394) - 2026-12-24
+* [Review] [Review on: db/snapshotsync: do not dump over a caplin state segment without an index](https://github.com/erigontech/erigon/pull/28394#pullrequestreview-6495900492) - 2026-12-24
+* [Pull Request] [db/snapshotsync, execution/stagedsync: pass Caplin retention to the snapshot stage](https://github.com/erigontech/erigon/pull/28400) - 2026-12-24
+* [Pull Request] [cl/antiquary: freeze a pruned node's beacon blocks with --caplin.snapgen](https://github.com/erigontech/erigon/pull/28405) - 2026-12-24
+* [Review] [Review on: execution/vm: step over JUMPDEST runs, in-place SIGNEXTEND and shifts](https://github.com/erigontech/erigon/pull/28334#pullrequestreview-6492068119) - 2026-12-24
+* [Commit] [db/snapshotsync/freezeblocks: unpack txn hashes with SetBytes, move a shared test helper (#28399)](https://github.com/erigontech/erigon/commit/aceab9194b1a4193ad9a93bc7a55e63b9bab1fb8) - 2026-12-25
+* [Commit] [common/dbg: allow for the skew of runtime/metrics in TestMemUsageMatchesMemStats (#28387)](https://github.com/erigontech/erigon/commit/d7810c71172d65c4183d47bd33880b5b0309743b) - 2026-12-24
+* [Commit] [cl/persistence: read the head root of a slot once in ReadPreviousMatchingAttesters (#28376)](https://github.com/erigontech/erigon/commit/2d0b2c691332a080f014ac8d118a7d8067e2196f) - 2026-12-24
+* [Commit] [cmd/rpcdaemon/cli: share the panic on an unready remote rules engine (#28374)](https://github.com/erigontech/erigon/commit/1b4af5fd7893c1b328c41515313aa39af77e1010) - 2026-12-24
+* [Commit] [db/seg: return the error of a failed write and of a cancelled PagedWriter.Flush (#28380)](https://github.com/erigontech/erigon/commit/8dc9ca434933b78115f9c6649f68657f2ba9b13b) - 2026-12-24
+* [Commit] [rpc, node: send only txn hashes to a remote rpcdaemon for light block reads (#28340)](https://github.com/erigontech/erigon/commit/aeb5676e94a4cc2293d5f0e924e2af3f1a38570c) - 2026-12-24
+* [Commit] [cl/beacon/handler: use the finality and inactivity scores of the epoch transition in attestation rewards (#28369)](https://github.com/erigontech/erigon/commit/f63275df982cc51f6e8ce4c99a2c987af21f18b7) - 2026-12-24
+* [Commit] [execution: defer unread ETH credits in parallel execution (#27051)](https://github.com/erigontech/erigon/commit/c5f0e35b01a45e624013cd93bd1ee69a1d14e366) - 2026-12-24
+* [Commit] [execution/chain, txnprovider/txpool: read the chain config with rawdb, delete chain_db.go (#28332)](https://github.com/erigontech/erigon/commit/43fd6445ccc6795c6732347f3aaa6e303636f728) - 2026-12-24
+* [Commit] [db/kv/remotedbserver: do not skip a row when the read transaction is renewed (#28335)](https://github.com/erigontech/erigon/commit/f6ff8fc6a235763a2aef17f0611c153beec93ad1) - 2026-12-24
+* [Commit] [p2p: refresh the external IP for every NAT mode (#28328)](https://github.com/erigontech/erigon/commit/3c9f42c7f08a2fe044ca858982e41b081bc9134c) - 2026-12-24
+* [Commit] [p2p: look up the DNS name of a static peer before each dial (#28327)](https://github.com/erigontech/erigon/commit/7e1eb8a200eab1974bb512a16f555557681bd910) - 2026-12-24
+* [Commit] [cmd/rpcdaemon/cli: load the remote rules engine once per call (#28341)](https://github.com/erigontech/erigon/commit/c7e058e9d32658e781f4ef432b6607fa1286dfc6) - 2026-12-24
+* [Commit] [cl/beacon/handler: apply the Phase0 rules in the attestation rewards endpoint (#28333)](https://github.com/erigontech/erigon/commit/4f0b90675d90623e69b8cc944bf299d6b13f9de8) - 2026-12-24
+* [Commit] [p2p/discover: refresh a replacement entry when its record changes (#28321)](https://github.com/erigontech/erigon/commit/ff5c8c90628bf1df6cf24b0924b893ed086f02a3) - 2026-12-24
+* [Commit] [cl: serve the spec values in /eth/v1/config/spec (#28330)](https://github.com/erigontech/erigon/commit/f0efc0e2cd8396bae1ffcc7d754ca254b81c5708) - 2026-12-24
+* [Commit] [p2p/nat: look for the router again after a failure (#28329)](https://github.com/erigontech/erigon/commit/94a07f3cb619b619c09c5a7ba0bc142c102b8c5c) - 2026-12-24
+* [Commit] [txnprovider/txpool: stop waiting for the chain config when the context ends (#28331)](https://github.com/erigontech/erigon/commit/cfe163a9e7e9f2b85ca0d877cc466836b43f3221) - 2026-12-24
+* [Commit] [cmd/rpcdaemon: build the remote rules engine before the txpool check (#28324)](https://github.com/erigontech/erigon/commit/3d81d08f10931a73d63ef605536bd05adf08faba) - 2026-12-24
+* [Commit] [cl/cltypes/solid: marshal hash list and vector JSON directly (#28291)](https://github.com/erigontech/erigon/commit/50df535edd9537c11c1707f464770f738d990db5) - 2026-12-24
+* [Commit] [node/app: remove the UnmarshalText and ErrToDo stubs (#28319)](https://github.com/erigontech/erigon/commit/8801f8e00825f8747d5381dca60788bd1ac2fa0b) - 2026-12-24
+* [Commit] [cl: share the JSON encoder for validators and the Beacon API (#28293)](https://github.com/erigontech/erigon/commit/0d50947b825770c03dcabed4ef432e1336845dbe) - 2026-12-24
+* [Commit] [execution/stagedsync: retry sender touches before predecessor commit (#28302)](https://github.com/erigontech/erigon/commit/2763b6474b6ab446af1e9e107f51639dfa825079) - 2026-12-24
+* [Commit] [cl/beacon: stream validator balance responses (#28295)](https://github.com/erigontech/erigon/commit/5654fe877c2f6d0474f59431329b3965fa7bc55a) - 2026-12-24
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

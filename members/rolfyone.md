@@ -446,6 +446,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Enable archive state diff retention and offline pruning](https://github.com/Consensys-Incorporated/teku/pull/12064#pullrequestreview-6477797896) - 2026-12-23
 * [Review] [Review on: Delta-encode copied entries in state diff payloads](https://github.com/Consensys-Incorporated/teku/pull/12063#pullrequestreview-6477791247) - 2026-12-23
 * [Commit] [Remove eth1 data and deposits from Heze (EIP-8015) (#12065)](https://github.com/Consensys-Incorporated/teku/commit/a98c40205b46f167b107623cea3f1f6852014a7d) - 2026-12-23
+* [Review] [Review on: Gossip Gloas data columns after the execution payload envelope](https://github.com/Consensys-Incorporated/teku/pull/12045#pullrequestreview-6503096551) - 2026-12-25
+* [Pull Request] [Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch](https://github.com/Consensys-Incorporated/teku/pull/12070) - 2026-12-24
+* [Review] [Review on: Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch](https://github.com/Consensys-Incorporated/teku/pull/12070#pullrequestreview-6495434649) - 2026-12-24
+* [Pull Request] [Support Izar slashings in the attester slashing pool API](https://github.com/Consensys-Incorporated/teku/pull/12074) - 2026-12-24
+* [Commit] [Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch (#12070)](https://github.com/Consensys-Incorporated/teku/commit/a41c092eb1a268debb8564abe23b4a40a0ae05e7) - 2026-12-24
+* [Commit] [Add PQ registrations to Heze (EIP-8483) (#12067)](https://github.com/Consensys-Incorporated/teku/commit/47831013750f708b9329fe1b6ff6f4b45b0dd19a) - 2026-12-24
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Issue] [heze-devnet-2 on master raised an error](https://github.com/ethpandaops/dora/issues/900) - 2026-10-13
 

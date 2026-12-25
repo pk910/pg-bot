@@ -798,6 +798,15 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl: ban peers that serve peer-invalid execution payload envelopes (#27696)](https://github.com/erigontech/erigon/commit/c5b90f30d90d4be7f7e74752cc44ec22cbb55801) - 2026-12-23
 * [Commit] [cl/phase1/network/services: reject a gossip block with attester slashings before the other checks (EIP-8560) (#28272)](https://github.com/erigontech/erigon/commit/08e2b6597047215218aa962e819e31436d3a52c4) - 2026-12-23
 * [Commit] [cl/aggregation: check the aggregation bits after an infinite signature recovers (#28267)](https://github.com/erigontech/erigon/commit/09276db86aee5ebed3f8f4e0ff15f8a94f287f68) - 2026-12-23
+* [Pull Request] [cl: verify and assemble partial data columns](https://github.com/erigontech/erigon/pull/28408) - 2026-12-24
+* [Review] [Review on: cl: verify and assemble partial data columns](https://github.com/erigontech/erigon/pull/28408#pullrequestreview-6497349652) - 2026-12-24
+* [Review] [Review on: cl/beacon/handler: return every block of a slot from /eth/v1/beacon/headers](https://github.com/erigontech/erigon/pull/28325#pullrequestreview-6493906915) - 2026-12-24
+* [Commit] [cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts (#28307)](https://github.com/erigontech/erigon/commit/d5b858a317c4a2cf4f2949cd91ae7fbc4115d49e) - 2026-12-24
+* [Commit] [cl/phase1/network/services: accept a pre-Gloas gossip block after gossip validation and import it in the background (#26665)](https://github.com/erigontech/erigon/commit/5cdc5fe4bac23cf04032e1df5d27d9314c788188) - 2026-12-24
+* [Commit] [execution/builder: fetch transactions once even when the build starts late (#28323)](https://github.com/erigontech/erigon/commit/0159d51f31059f2bd77f4836c0f4d4db5d7a7a43) - 2026-12-24
+* [Commit] [cmd/capcli: don't count retried requests in the bad endpoint test (#28320)](https://github.com/erigontech/erigon/commit/607386ac046069e879c0cd32581684e4a042fa7f) - 2026-12-24
+* [Commit] [go.mod: move go-libp2p-pubsub to v0.20.0 and rebase the fork on upstream master (#28255)](https://github.com/erigontech/erigon/commit/5cf933766512e784e60a4fc50e4c3939a3d7934b) - 2026-12-24
+* [Commit] [cl/phase1/network/services: read archive column storage only for validated Gloas sidecars (#28312)](https://github.com/erigontech/erigon/commit/acbaadad4efc4a9b1c63982e4b9a47a5ca636cc3) - 2026-12-24
 ## Q3 2026
 
 
