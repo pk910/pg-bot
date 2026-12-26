@@ -40,6 +40,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [[leanXMSS 2/3] Add key generation, signing and tree cache support](https://github.com/sigp/lighthouse/pull/10915) - 2026-12-23
 * [Pull Request] [[leanXMSS 1/3] Add public key and signature types and verification](https://github.com/sigp/lighthouse/pull/10914) - 2026-12-23
 * [Pull Request] [Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910) - 2026-12-23
+* [Commit] [EIP-8560: temporarily disable attester slashings (#10851)](https://github.com/sigp/lighthouse/commit/355823b7ba68023fe8eb00a551f20eec128f9957) - 2026-12-25
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

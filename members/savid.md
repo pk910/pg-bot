@@ -119,6 +119,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [sentry: head redelivery follow-ups from the #1190 review (#1191)](https://github.com/ethpandaops/xatu/commit/b0875d941735670b527a06c25e9c4668a42354f7) - 2026-12-22
 * [Commit] [sentry: send a head block again until every output accepts it (#1190)](https://github.com/ethpandaops/xatu/commit/71b8ac12ba29f7a5f3826c37d6569980e45390b1) - 2026-12-22
 * [Pull Request] [relay-monitor: record the signature of validator registrations](https://github.com/ethpandaops/xatu/pull/1197) - 2026-12-25
+* [Pull Request] [cannon, s3blobstore: record a blob's SHA-256 and never replace a stored blob](https://github.com/ethpandaops/xatu/pull/1198) - 2026-12-25
+* [Commit] [cannon, s3blobstore: record a blob's SHA-256 and never replace a stored blob (#1198)](https://github.com/ethpandaops/xatu/commit/c79e29123a3c911410ef49dfbc9776602c2f5f4b) - 2026-12-25
+* [Commit] [relay-monitor: record the signature of validator registrations (#1197)](https://github.com/ethpandaops/xatu/commit/75a2a623a16384f0b9f47831c1df05935d5df7bc) - 2026-12-25
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08

@@ -201,6 +201,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6494535096) - 2026-12-24
 * [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6494536630) - 2026-12-24
 * [Commit] [Add the post-quantum signature libraries (#17159)](https://github.com/NethermindEth/nethermind/commit/0920197ec154b33446902ca083c1ddc0a480c3a0) - 2026-12-24
+* [Pull Request] [fix(light-client): identify as Nethermind-LC to peers](https://github.com/NethermindEth/nethermind/pull/17243) - 2026-12-25
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Commit] [simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building (#1610)](https://github.com/ethereum/hive/commit/ae173f1ce15aed785e6c0945c2156a95819d21bf) - 2026-10-06
 

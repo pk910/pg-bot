@@ -2192,6 +2192,34 @@ Team: Erigon
 * [Commit] [execution/vm: clear a frame's memory at reset, not at each grow (#28337)](https://github.com/erigontech/erigon/commit/c51d1559a673ee954e37e8ac83d7e5ae913cdf44) - 2026-12-24
 * [Commit] [execution/types, trie: cheaper receipts root for large receipts (#28279)](https://github.com/erigontech/erigon/commit/39081a8af30e6f98d376a5e1c00b247d02aa7c27) - 2026-12-24
 * [Commit] [exec: flush a startup batch while it executes (#28124)](https://github.com/erigontech/erigon/commit/3b42d77a485d5a155d04e4d8f1beb539dd56ed04) - 2026-12-24
+* [Pull Request] [execution/state: index transient slots in an open-addressing table](https://github.com/erigontech/erigon/pull/28500) - 2026-12-26
+* [Pull Request] [execution/tracing: legacy prestate tracer keeps the sender's code](https://github.com/erigontech/erigon/pull/28483) - 2026-12-25
+* [Review] [Review on: execution/tracing: legacy prestate tracer keeps the sender's code](https://github.com/erigontech/erigon/pull/28483#pullrequestreview-6511265496) - 2026-12-26
+* [Review] [Review on: rpc/jsonrpc: add debug_getRawTransactions](https://github.com/erigontech/erigon/pull/28434#pullrequestreview-6507624561) - 2026-12-25
+* [Pull Request] [db: growing chaindata file - to fallocate only its tail](https://github.com/erigontech/erigon/pull/28398) - 2026-12-26
+* [Review] [Review on: execution/state: return own writes before the version-map lookup](https://github.com/erigontech/erigon/pull/28433#pullrequestreview-6503974207) - 2026-12-25
+* [Review] [Review on: db/snapshotsync: keep state dumps on the file grid](https://github.com/erigontech/erigon/pull/28347#pullrequestreview-6511609439) - 2026-12-26
+* [Review] [Review on: cl/spectest: read the slot of Izar blocks and respect bls_setting in the transition runner](https://github.com/erigontech/erigon/pull/28460#pullrequestreview-6505665228) - 2026-12-25
+* [Review] [Review on: execution, common/crypto: EIP-8141 devnet-1 claims, SHAKE256 signature hash and 160-bit leanSPHINCS](https://github.com/erigontech/erigon/pull/28183#pullrequestreview-6505826964) - 2026-12-25
+* [Review] [Review on: db/integrity, cmd/utils/app: check rebuilt caplin state roots](https://github.com/erigontech/erigon/pull/28349#pullrequestreview-6505641763) - 2026-12-25
+* [Review] [Review on: cl/beacon/handler: serve proposer lookahead SSZ](https://github.com/erigontech/erigon/pull/28445#pullrequestreview-6511175501) - 2026-12-26
+* [Review] [Review on: db/snapshotsync, execution/stagedsync: pass Caplin retention to the snapshot stage](https://github.com/erigontech/erigon/pull/28400#pullrequestreview-6511181420) - 2026-12-26
+* [Pull Request] [cl/phase1/stages, rpc/jsonrpc: real clock for the HTTP envelope case, simulate limit tests in short mode](https://github.com/erigontech/erigon/pull/28492) - 2026-12-26
+* [Review] [Review on: cl/phase1/stages, rpc/jsonrpc: real clock for the HTTP envelope case, simulate limit tests in short mode](https://github.com/erigontech/erigon/pull/28492#pullrequestreview-6511805446) - 2026-12-26
+* [Review] [Review on: execution/vm: operand stack memory follows stack items, not call depth](https://github.com/erigontech/erigon/pull/28382#pullrequestreview-6504087975) - 2026-12-25
+* [Review] [Review on: cl/phase1: apply forward-sync forkchoiceUpdated verdicts in Gloas](https://github.com/erigontech/erigon/pull/28469#pullrequestreview-6507850020) - 2026-12-25
+* [Review] [Review on: p2p, p2p/nat: renew port mappings before the lease ends and advertise the port that the router assigned](https://github.com/erigontech/erigon/pull/28375#pullrequestreview-6511798185) - 2026-12-26
+* [Pull Request] [execution/vm: reuse the jumpdest analysis of an earlier nested frame](https://github.com/erigontech/erigon/pull/28493) - 2026-12-26
+* [Review] [Review on: execution/vm: reuse the jumpdest analysis of an earlier nested frame](https://github.com/erigontech/erigon/pull/28493#pullrequestreview-6511702661) - 2026-12-26
+* [Pull Request] [execution/state: journal new transient slots once per snapshot](https://github.com/erigontech/erigon/pull/28486) - 2026-12-25
+* [Review] [Review on: cmd/caplin/caplin1: test the start and restart from an Izar genesis](https://github.com/erigontech/erigon/pull/28475#pullrequestreview-6507566767) - 2026-12-25
+* [Review] [Review on: cl/phase1/core/state: make the Izar stake root cache safe for parallel readers](https://github.com/erigontech/erigon/pull/28454#pullrequestreview-6505867648) - 2026-12-25
+* [Review] [Review on: cl/persistence/genesisdb, cmd/caplin/caplin1: refuse a wrong Izar genesis](https://github.com/erigontech/erigon/pull/28452#pullrequestreview-6505627508) - 2026-12-25
+* [Review] [Review on: cl/spectest: fail mainnet runs with no passing spec cases](https://github.com/erigontech/erigon/pull/28449#pullrequestreview-6505671878) - 2026-12-25
+* [Commit] [db: growing chaindata file - to fallocate only its tail (#28398)](https://github.com/erigontech/erigon/commit/d0c626e09fe178def5ec4efa742a80336853f93e) - 2026-12-26
+* [Commit] [execution/state: return own writes before the version-map lookup (#28433)](https://github.com/erigontech/erigon/commit/64feb09a5017764aaf49763465af6b0f45d0c009) - 2026-12-26
+* [Commit] [tests: run sleep-bound tests on the synctest clock, shrink limit-test fixtures (#28484)](https://github.com/erigontech/erigon/commit/43cb5d39097535687d415d9e65fabf9bd977913b) - 2026-12-26
+* [Commit] [execution/vm: hash code for the jumpdest cache only on a second miss (#28359)](https://github.com/erigontech/erigon/commit/97aceb470198713577291b1fe0c8358e53286331) - 2026-12-25
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26
