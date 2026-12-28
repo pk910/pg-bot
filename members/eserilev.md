@@ -151,6 +151,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Commit] [Add v9.0.0 to database schema version tables](https://github.com/sigp/lighthouse/commit/b31bb4ede94963a33392ab1925f530650dd70ea0) - 2026-12-25
 * [Commit] [Release v9.0.0](https://github.com/sigp/lighthouse/commit/2bbea05c86f68a210f11f8d1d1e34758a377e065) - 2026-12-25
 * [Pull Request] [Prove the XMSS leaf counter never signs a leaf twice](https://github.com/sigp/lighthouse/pull/10947) - 2026-12-26
+* [Review] [Review on: EIP-8483 PQ pubkey state processing ](https://github.com/sigp/lighthouse/pull/10855#pullrequestreview-6525331619) - 2026-12-28
+* [Review] [Review on: Poll for payload bodies in execution engine tests](https://github.com/sigp/lighthouse/pull/10954#pullrequestreview-6524877354) - 2026-12-28
+* [Review] [Review on: Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965#pullrequestreview-6524780097) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

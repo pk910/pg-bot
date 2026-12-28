@@ -427,6 +427,13 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc/jsonrpc: read the receipts of large eth_getLogs results in parallel](https://github.com/erigontech/erigon/pull/28518) - 2026-12-26
 * [Pull Request] [rpc/jsonrpc: reject gasPrice with blobs in eth_fillTransaction](https://github.com/erigontech/erigon/pull/28547) - 2026-12-26
 * [Review] [Review on: rpc/jsonrpc: handle a missing sender in the txpool reply](https://github.com/erigontech/erigon/pull/28502#pullrequestreview-6515503320) - 2026-12-26
+* [Pull Request] [docs, cmd/rpcdaemon: align the eth, debug and trace pages with the code and execution-apis](https://github.com/erigontech/erigon/pull/28404) - 2026-12-27
+* [Review] [Review on: docs, cmd/rpcdaemon: align the eth, debug and trace pages with the code and execution-apis](https://github.com/erigontech/erigon/pull/28404#pullrequestreview-6520029501) - 2026-12-27
+* [Commit] [docs, cmd/rpcdaemon: align the eth, debug and trace pages with the code and execution-apis (#28404)](https://github.com/erigontech/erigon/commit/68afabf9f1a3ee9dd721581285f3928c99c3be5c) - 2026-12-27
+* [Commit] [github/workflows: enable the trace_ RPC tests on latest (#28595)](https://github.com/erigontech/erigon/commit/bbac0b42b75ce71d28e1f8f5f61a7381a02105c4) - 2026-12-27
+* [Commit] [.github/workflows: add the memory of the clients to the RPC perf comparison, bump rpc-tests to v2.49.0 (#28413)](https://github.com/erigontech/erigon/commit/b728284171700e72378bcc7e70546f1e78052ceb) - 2026-12-27
+* [Commit] [rpc/jsonrpc: report the real action.gas above 500M in trace_* (#28552)](https://github.com/erigontech/erigon/commit/c21f66a6895e8e154ffc7b021a0c0dda624aa418) - 2026-12-27
+* [Commit] [rpc/jsonrpc: reject gasPrice with blobs in eth_fillTransaction (#28547)](https://github.com/erigontech/erigon/commit/90ddb3738de305ef40b135ce862de179dde4bdb0) - 2026-12-27
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

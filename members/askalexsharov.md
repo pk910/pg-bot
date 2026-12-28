@@ -2236,6 +2236,29 @@ Team: Erigon
 * [Review] [Review on: cl/phase1/network: do not skip a backfill block whose body is not stored](https://github.com/erigontech/erigon/pull/28357#pullrequestreview-6514575210) - 2026-12-26
 * [Commit] [execution/tracing: legacy prestate tracer keeps the sender's code (#28483)](https://github.com/erigontech/erigon/commit/aeb21ad9917cf0a239a23df61081ad4931b0e6b5) - 2026-12-26
 * [Commit] [execution/vm: take SDIV, MULMOD and EXP speedups from a uint256 fork (#28388)](https://github.com/erigontech/erigon/commit/3a99c0e3156e96f5781dd84113f9ca7d24d0b53e) - 2026-12-26
+* [Pull Request] [tests: cut RAM of the heaviest race-run tests](https://github.com/erigontech/erigon/pull/28641) - 2026-12-28
+* [Review] [Review on: cl, db/snapshotsync: read frozen blobs first, then the blob store](https://github.com/erigontech/erigon/pull/28362#pullrequestreview-6525657574) - 2026-12-28
+* [Pull Request] [cl/persistence/state/historical_states_reader: keep per-block states only for tests that compare them](https://github.com/erigontech/erigon/pull/28640) - 2026-12-28
+* [Review] [Review on: cl/phase1/forkchoice/fork_graph: keep the marks of a bad block below the anchor](https://github.com/erigontech/erigon/pull/28569#pullrequestreview-6525651063) - 2026-12-28
+* [Review] [Review on: cl/phase1/forkchoice: keep the finalized block in the fork graph](https://github.com/erigontech/erigon/pull/28607#pullrequestreview-6525648092) - 2026-12-28
+* [Review] [Review on: cl/rpc: check the fork digest of an execution payload envelope against its slot](https://github.com/erigontech/erigon/pull/28609#pullrequestreview-6525645180) - 2026-12-28
+* [Review] [Review on: cl/phase1/stages: keep a backfilled envelope signature that cannot be verified](https://github.com/erigontech/erigon/pull/28610#pullrequestreview-6525644095) - 2026-12-28
+* [Pull Request] [execution/vm: skip the STATICCALL touch of an absent or code account](https://github.com/erigontech/erigon/pull/28639) - 2026-12-28
+* [Review] [Review on: [r3.9] p2p: pick a port with TCP and UDP in turn in listenWithUDPTaken](https://github.com/erigontech/erigon/pull/28614#pullrequestreview-6525638657) - 2026-12-28
+* [Review] [Review on: cl/rpc: check the fork digest and the root of a downloaded block](https://github.com/erigontech/erigon/pull/28618#pullrequestreview-6525636231) - 2026-12-28
+* [Review] [Review on: cl/das, cl/phase1/forkchoice: request the columns of a Gloas block before its envelope](https://github.com/erigontech/erigon/pull/28621#pullrequestreview-6525633815) - 2026-12-28
+* [Pull Request] [execution/tracing: legacy prestate tracer reads the tx accounts before the tx](https://github.com/erigontech/erigon/pull/28636) - 2026-12-28
+* [Pull Request] [execution/state, execution/stagedsync: defer contract transfer debits](https://github.com/erigontech/erigon/pull/28581) - 2026-12-27
+* [Pull Request] [execution/exec: build block 0 state without its trie root](https://github.com/erigontech/erigon/pull/28567) - 2026-12-27
+* [Review] [Review on: execution/exec: prewarm system call slots, coinbase and withdrawals](https://github.com/erigontech/erigon/pull/28523#pullrequestreview-6519881160) - 2026-12-27
+* [Pull Request] [execution/state: fast-path base reads that no lower tx wrote](https://github.com/erigontech/erigon/pull/28622) - 2026-12-27
+* [Review] [Review on: cl/sentinel: delay rate-limited requests instead of refusing them](https://github.com/erigontech/erigon/pull/28603#pullrequestreview-6522190387) - 2026-12-27
+* [Pull Request] [execution/vm: compile the cold-op switch to a jump table](https://github.com/erigontech/erigon/pull/28616) - 2026-12-27
+* [Review] [Review on: [r3.8] cmd/rpcdaemon/graphql: reject block numbers above MaxInt64](https://github.com/erigontech/erigon/pull/28617#pullrequestreview-6521943840) - 2026-12-27
+* [Commit] [execution/state: index transient slots in an open-addressing table (#28500)](https://github.com/erigontech/erigon/commit/1f21ccde81a21db2dc72ef4174bc7f8805b46cc8) - 2026-12-27
+* [Commit] [execution/state: journal new transient slots once per snapshot (#28486)](https://github.com/erigontech/erigon/commit/db9d0f685807fdaad5b9f432e0c484f427c85d12) - 2026-12-27
+* [Commit] [execution/vm: reuse the jumpdest analysis of an earlier nested frame (#28493)](https://github.com/erigontech/erigon/commit/9abc495d1fd3a167135f36dc7b3b762434520c28) - 2026-12-27
+* [Commit] [execution/vm: faster MODEXP and EXP of odd bases with large exponents (#28521)](https://github.com/erigontech/erigon/commit/0115b13ce5bd6a537ca715c8f0334af833d4af08) - 2026-12-27
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26
