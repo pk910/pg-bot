@@ -44,6 +44,9 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6457207000) - 2026-12-22
 * [Commit] [Revise the Izar fork transition (#6050)](https://github.com/ethereum/consensus-specs/commit/a2e9a12251796d8574ed1fbd95be02409147cbd0) - 2026-12-22
 * [Review] [Review on: Remove reference to nonexistent `compute_pending_deposits`](https://github.com/ethereum/consensus-specs/pull/6091#pullrequestreview-6505179963) - 2026-12-25
+* [Review] [Review on: Derive legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111#pullrequestreview-6539652199) - 2026-12-29
+* [Review] [Review on: Allow creation of 0x00 validators from pre-Heze deposits](https://github.com/ethereum/consensus-specs/pull/6107#pullrequestreview-6526486960) - 2026-12-28
+* [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6528467518) - 2026-12-28
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: fix: remove getPayload timeout and require an immediate response](https://github.com/ethereum/execution-apis/pull/958#pullrequestreview-5653413928) - 2026-10-26
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5828960336) - 2026-11-09
