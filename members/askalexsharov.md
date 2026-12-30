@@ -2291,6 +2291,32 @@ Team: Erigon
 * [Commit] [execution/vm: compile the cold-op switch to a jump table (#28616)](https://github.com/erigontech/erigon/commit/d627a44274417f32c083b917d00f2746981f1563) - 2026-12-28
 * [Commit] [execution/tracing: legacy prestate tracer reads the tx accounts before the tx (#28636)](https://github.com/erigontech/erigon/commit/b22c53a22d3e2724692f3c716696ca2fa814173b) - 2026-12-28
 * [Commit] [execution/vm: skip the STATICCALL touch of an absent or code account (#28639)](https://github.com/erigontech/erigon/commit/d579171b9334c55d3a52c10907b2a0ad215190ec) - 2026-12-28
+* [Review] [Review on: execution/tracing: legacy prestate reads delegates and new contracts](https://github.com/erigontech/erigon/pull/28738#pullrequestreview-6540791710) - 2026-12-29
+* [Review] [Review on: db/snapshotsync: build Caplin state indexes without copying payloads](https://github.com/erigontech/erigon/pull/28860#pullrequestreview-6553893680) - 2026-12-30
+* [Review] [Review on: execution/state: keep BAL field changes in index order](https://github.com/erigontech/erigon/pull/28855#pullrequestreview-6553887686) - 2026-12-30
+* [Pull Request] [db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM](https://github.com/erigontech/erigon/pull/28798) - 2026-12-29
+* [Review] [Review on: db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM](https://github.com/erigontech/erigon/pull/28798#pullrequestreview-6553649347) - 2026-12-30
+* [Review] [Review on: rpc/gasprice: keep only the lowest eligible tips per block](https://github.com/erigontech/erigon/pull/28858#pullrequestreview-6553993659) - 2026-12-30
+* [Review] [Review on: merge, misc: read deposit requests directly from receipts](https://github.com/erigontech/erigon/pull/28865#pullrequestreview-6553898569) - 2026-12-30
+* [Review] [Review on: Makefile, cl, execution: run test-bench only on benchmark packages](https://github.com/erigontech/erigon/pull/28744#pullrequestreview-6541023676) - 2026-12-29
+* [Pull Request] [execution/vm: skip the precompile cache for a rejected ecrecover input](https://github.com/erigontech/erigon/pull/28791) - 2026-12-29
+* [Pull Request] [all: drop benchmarks that never run or measure only test code](https://github.com/erigontech/erigon/pull/28746) - 2026-12-29
+* [Review] [Review on: all: drop benchmarks that never run or measure only test code](https://github.com/erigontech/erigon/pull/28746#pullrequestreview-6553629479) - 2026-12-30
+* [Review] [Review on: [r3.9] txnprovider/txpool: isolate stalled sentries and handle invalid limits and shutdown](https://github.com/erigontech/erigon/pull/28779#pullrequestreview-6553483205) - 2026-12-30
+* [Review] [Review on: cl/sentinel, cl/phase1: hide invalid held envelopes and keep them on a disk error](https://github.com/erigontech/erigon/pull/28839#pullrequestreview-6553871554) - 2026-12-30
+* [Review] [Review on: db/kv/mdbx: start duplicate ranges from the seek result](https://github.com/erigontech/erigon/pull/28856#pullrequestreview-6553836780) - 2026-12-30
+* [Pull Request] [execution/vm: read-only Run test fails in Go code, not on nil pointer](https://github.com/erigontech/erigon/pull/28748) - 2026-12-29
+* [Review] [Review on: execution/vm: read-only Run test fails in Go code, not on nil pointer](https://github.com/erigontech/erigon/pull/28748#pullrequestreview-6553512369) - 2026-12-30
+* [Review] [Review on: db/state/execctx: ignore unwind after close](https://github.com/erigontech/erigon/pull/28867#pullrequestreview-6553566155) - 2026-12-30
+* [Pull Request] [execution/tracing: legacy prestate keeps collided address, reads beneficiary](https://github.com/erigontech/erigon/pull/28885) - 2026-12-30
+* [Review] [Review on: cl/phase1, cl/transition: follow the bid and Heze deposit rules of consensus-specs v1.7.4](https://github.com/erigontech/erigon/pull/28880#pullrequestreview-6554143396) - 2026-12-30
+* [Pull Request] [db/datastruct/btindex, db/state: return read error from Cursor.Next](https://github.com/erigontech/erigon/pull/28886) - 2026-12-30
+* [Review] [Review on: [r3.9] db/snapshotsync: keep state dumps on the file grid and recover missing indexes](https://github.com/erigontech/erigon/pull/28801#pullrequestreview-6553478749) - 2026-12-30
+* [Review] [Review on: db/state: stop index scans at the result limit](https://github.com/erigontech/erigon/pull/28821#pullrequestreview-6554481414) - 2026-12-30
+* [Pull Request] [go.mod: bump otter to main, about 10% faster state-cache hits](https://github.com/erigontech/erigon/pull/28756) - 2026-12-29
+* [Commit] [execution/vm: read-only Run test fails in Go code, not on nil pointer (#28748)](https://github.com/erigontech/erigon/commit/407232b13c6dd00866debbcdb7b6aab5e8902d32) - 2026-12-30
+* [Commit] [execution/cache: newPayload reads fill the state cache again (#28688)](https://github.com/erigontech/erigon/commit/8deeeb5208bcb03bab21acfb903e3c26ca7874a7) - 2026-12-30
+* [Commit] [go.mod: bump otter to main, about 10% faster state-cache hits (#28756)](https://github.com/erigontech/erigon/commit/2011ac37721b7a72b648c7c506edb8c77d0acee2) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26

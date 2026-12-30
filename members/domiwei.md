@@ -841,6 +841,22 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [cl/phase1/stages: checkpoint sync stalls when no peer serves the Gloas anchor envelope, even if the beacon API has it](https://github.com/erigontech/erigon/issues/28683) - 2026-12-28
 * [Commit] [cl/p2p, cl/phase1/network/registry: limit envelopes before they are marked as seen (#28699)](https://github.com/erigontech/erigon/commit/82226f1f50220e9ae3512d64a735e03e81f77fb7) - 2026-12-28
 * [Commit] [cl: exchange partial data columns over gossipsub (#28645)](https://github.com/erigontech/erigon/commit/430f35e580e0872df71e918c7805b62450bd72c3) - 2026-12-28
+* [Review] [Review on: cl/phase1/forkchoice: reuse viable headers in pre-Gloas head selection](https://github.com/erigontech/erigon/pull/28852#pullrequestreview-6551551655) - 2026-12-29
+* [Review] [Review on: cl/sentinel: reuse the column pack for each block response](https://github.com/erigontech/erigon/pull/28861#pullrequestreview-6551676222) - 2026-12-29
+* [Review] [Review on: cl/beacon/handler: decode published blocks before Deneb](https://github.com/erigontech/erigon/pull/28751#pullrequestreview-6542849308) - 2026-12-29
+* [Review] [Review on: cl/persistence: extend zero balance deltas in blocks](https://github.com/erigontech/erigon/pull/28863#pullrequestreview-6551584972) - 2026-12-29
+* [Review] [Review on: cl/beacon: look up numeric validator identities by index](https://github.com/erigontech/erigon/pull/28862#pullrequestreview-6551578791) - 2026-12-29
+* [Review] [Review on: Makefile, cl, execution: run test-bench only on benchmark packages](https://github.com/erigontech/erigon/pull/28744#pullrequestreview-6543309321) - 2026-12-29
+* [Review] [Review on: all: drop benchmarks that never run or measure only test code](https://github.com/erigontech/erigon/pull/28746#pullrequestreview-6543301835) - 2026-12-29
+* [Pull Request] [cl/sentinel, cl/phase1: hide invalid held envelopes and keep them on a disk error](https://github.com/erigontech/erigon/pull/28839) - 2026-12-29
+* [Review] [Review on: execution/vm: read-only Run test fails in Go code, not on nil pointer](https://github.com/erigontech/erigon/pull/28748#pullrequestreview-6546867702) - 2026-12-29
+* [Pull Request] [cl/phase1/network/services: validate votes with the attested block's state](https://github.com/erigontech/erigon/pull/28873) - 2026-12-29
+* [Review] [Review on: cl/phase1/network/services: validate votes with the attested block's state](https://github.com/erigontech/erigon/pull/28873#pullrequestreview-6554570674) - 2026-12-30
+* [Pull Request] [cl/phase1, cl/transition: follow the bid and Heze deposit rules of consensus-specs v1.7.4](https://github.com/erigontech/erigon/pull/28880) - 2026-12-29
+* [Review] [Review on: db/snaptype, db/snapcfg: merge Caplin state segments into 100k files](https://github.com/erigontech/erigon/pull/28840#pullrequestreview-6551581276) - 2026-12-29
+* [Commit] [cl/sentinel, cl/phase1: hide invalid held envelopes and keep them on a disk error (#28839)](https://github.com/erigontech/erigon/commit/9870d9813a513e25d83fafd54fd0a3f0191c8354) - 2026-12-30
+* [Commit] [cl/phase1/network: skip the walk over stored blocks when the canonical roots are already right (#28759)](https://github.com/erigontech/erigon/commit/12e332db97ff4ae15104f284cfb2499cbb2acc01) - 2026-12-29
+* [Commit] [cl/gossip, cl/p2p, cl/phase1/network/registry: share one per-peer limiter (#28758)](https://github.com/erigontech/erigon/commit/af7ce7d53e109275e8779ac42403e87d77667317) - 2026-12-29
 ## Q3 2026
 
 

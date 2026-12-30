@@ -1659,6 +1659,81 @@ Team: Erigon
 * [Commit] [cl: test the blob data flag, the HTTP preference and the ban for an envelope digest (#28661)](https://github.com/erigontech/erigon/commit/0f8fc1f7f40a6b4e7f4c0a157345b0ad3e629a1f) - 2026-12-28
 * [Commit] [cl/sentinel: run at most two DB requests of one peer at a time for each protocol (#28629)](https://github.com/erigontech/erigon/commit/d7c2d0c1b1c3a517e09d9659e19ae03c555ff8b5) - 2026-12-28
 * [Commit] [cmd/capcli: open the test chaindata with a small map (#28665)](https://github.com/erigontech/erigon/commit/cbadcebbc106292416b8bf3a094bcfb5a50cbf37) - 2026-12-28
+* [Review] [Review on: execution/tracing: legacy prestate reads delegates and new contracts](https://github.com/erigontech/erigon/pull/28738#pullrequestreview-6547008029) - 2026-12-29
+* [Pull Request] [db/snapshotsync: build Caplin state indexes without copying payloads](https://github.com/erigontech/erigon/pull/28860) - 2026-12-29
+* [Review] [Review on: rpc/jsonrpc, rpc/jsonstream: trace blocks in parallel with the struct logger](https://github.com/erigontech/erigon/pull/28733#pullrequestreview-6555091962) - 2026-12-30
+* [Pull Request] [execution/state: keep BAL field changes in index order](https://github.com/erigontech/erigon/pull/28855) - 2026-12-29
+* [Pull Request] [cl/phase1/forkchoice: reuse viable headers in pre-Gloas head selection](https://github.com/erigontech/erigon/pull/28852) - 2026-12-29
+* [Review] [Review on: cl/phase1/forkchoice: reuse viable headers in pre-Gloas head selection](https://github.com/erigontech/erigon/pull/28852#pullrequestreview-6555088961) - 2026-12-30
+* [Review] [Review on: execution/tracing/tracers/js: report the refund before the step in log.getRefund](https://github.com/erigontech/erigon/pull/28826#pullrequestreview-6555081551) - 2026-12-30
+* [Pull Request] [cl/phase1/forkchoice: name uncut headers and child order cases](https://github.com/erigontech/erigon/pull/28895) - 2026-12-30
+* [Review] [Review on: db/rawdb, rpc/jsonrpc: re-execute receipts below the receipt cache window](https://github.com/erigontech/erigon/pull/28825#pullrequestreview-6555076698) - 2026-12-30
+* [Pull Request] [cl/sentinel: reuse the column pack for each block response](https://github.com/erigontech/erigon/pull/28861) - 2026-12-29
+* [Review] [Review on: cl/sentinel: reuse the column pack for each block response](https://github.com/erigontech/erigon/pull/28861#pullrequestreview-6555045986) - 2026-12-30
+* [Pull Request] [db/integrity: check commitment index offsets before caching](https://github.com/erigontech/erigon/pull/28866) - 2026-12-29
+* [Review] [Review on: db/integrity: check commitment index offsets before caching](https://github.com/erigontech/erigon/pull/28866#pullrequestreview-6555031510) - 2026-12-30
+* [Pull Request] [db/snapshotsync: batch Caplin state reads during dumps](https://github.com/erigontech/erigon/pull/28870) - 2026-12-29
+* [Review] [Review on: db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM](https://github.com/erigontech/erigon/pull/28798#pullrequestreview-6546873239) - 2026-12-29
+* [Pull Request] [cl: stop service workers and use a test clock for prefetch](https://github.com/erigontech/erigon/pull/28891) - 2026-12-30
+* [Pull Request] [db/state: assert on Unwind after Close](https://github.com/erigontech/erigon/pull/28892) - 2026-12-30
+* [Pull Request] [execution/stagedsync: cover fee revival and cross-block storage deletion](https://github.com/erigontech/erigon/pull/28874) - 2026-12-29
+* [Pull Request] [db/state: return B-tree cursor errors from range and prefix scans](https://github.com/erigontech/erigon/pull/28871) - 2026-12-29
+* [Pull Request] [cl/persistence: extend zero balance deltas in blocks](https://github.com/erigontech/erigon/pull/28863) - 2026-12-29
+* [Review] [Review on: cl/persistence: extend zero balance deltas in blocks](https://github.com/erigontech/erigon/pull/28863#pullrequestreview-6555017624) - 2026-12-30
+* [Pull Request] [rpc/gasprice: keep only the lowest eligible tips per block](https://github.com/erigontech/erigon/pull/28858) - 2026-12-29
+* [Pull Request] [merge, misc: read deposit requests directly from receipts](https://github.com/erigontech/erigon/pull/28865) - 2026-12-29
+* [Pull Request] [cl/beacon: look up numeric validator identities by index](https://github.com/erigontech/erigon/pull/28862) - 2026-12-29
+* [Review] [Review on: cl/beacon: look up numeric validator identities by index](https://github.com/erigontech/erigon/pull/28862#pullrequestreview-6555016099) - 2026-12-30
+* [Pull Request] [cl/beacon: cover public key identity filters and close the benchmark database](https://github.com/erigontech/erigon/pull/28890) - 2026-12-30
+* [Review] [Review on: Makefile, cl, execution: run test-bench only on benchmark packages](https://github.com/erigontech/erigon/pull/28744#pullrequestreview-6546955334) - 2026-12-29
+* [Review] [Review on: execution/vm: skip the precompile cache for a rejected ecrecover input](https://github.com/erigontech/erigon/pull/28791#pullrequestreview-6555008880) - 2026-12-30
+* [Review] [Review on: all: drop benchmarks that never run or measure only test code](https://github.com/erigontech/erigon/pull/28746#pullrequestreview-6546976765) - 2026-12-29
+* [Pull Request] [db/etl: reject truncated spill records during merge](https://github.com/erigontech/erigon/pull/28857) - 2026-12-29
+* [Pull Request] [[r3.9] execution/stagedsync: scope V3 prefetch queue reuse to each execution stage](https://github.com/erigontech/erigon/pull/28889) - 2026-12-30
+* [Pull Request] [[r3.9] txnprovider/txpool: isolate stalled sentries and handle invalid limits and shutdown](https://github.com/erigontech/erigon/pull/28779) - 2026-12-29
+* [Pull Request] [[r3.9] cl/phase1/stages: use the test clock for Gloas envelope retries](https://github.com/erigontech/erigon/pull/28888) - 2026-12-30
+* [Pull Request] [db/kv/mdbx: start duplicate ranges from the seek result](https://github.com/erigontech/erigon/pull/28856) - 2026-12-29
+* [Review] [Review on: execution/vm: read-only Run test fails in Go code, not on nil pointer](https://github.com/erigontech/erigon/pull/28748#pullrequestreview-6546982423) - 2026-12-29
+* [Pull Request] [db/state/execctx: ignore unwind after close](https://github.com/erigontech/erigon/pull/28867) - 2026-12-29
+* [Pull Request] [[r3.9] db/snapshotsync: keep state dumps on the file grid and recover missing indexes](https://github.com/erigontech/erigon/pull/28801) - 2026-12-29
+* [Pull Request] [db/state: stop index scans at the result limit](https://github.com/erigontech/erigon/pull/28821) - 2026-12-29
+* [Pull Request] [db/snaptype, db/snapcfg: merge Caplin state segments into 100k files](https://github.com/erigontech/erigon/pull/28840) - 2026-12-29
+* [Review] [Review on: go.mod: bump otter to main, about 10% faster state-cache hits](https://github.com/erigontech/erigon/pull/28756#pullrequestreview-6546947312) - 2026-12-29
+* [Issue] [grpcutil: TLS setup accepts a CA file with no certificates](https://github.com/erigontech/erigon/issues/28897) - 2026-12-30
+* [Issue] [execution/tracing: legacy prestate tracer loses the trace on a failed CALL](https://github.com/erigontech/erigon/issues/28896) - 2026-12-30
+* [Issue] [execution/tracing: JS tracers without a step callback report zero refund on fault](https://github.com/erigontech/erigon/issues/28894) - 2026-12-30
+* [Issue] [db/state: a failed B-tree read can end a storage prefix walk without an error](https://github.com/erigontech/erigon/issues/28832) - 2026-12-29
+* [Issue] [cl: three more paths lose the early receive time of a payload envelope](https://github.com/erigontech/erigon/issues/28787) - 2026-12-29
+* [Issue] [execution/tracing: prestateTracerLegacy can count a SELFDESTRUCT payment twice](https://github.com/erigontech/erigon/issues/28836) - 2026-12-29
+* [Issue] [execution/tracing: prestateTracerLegacy drops the account that caused a CREATE collision](https://github.com/erigontech/erigon/issues/28835) - 2026-12-29
+* [Issue] [cl/sentinel: by-root requests can return a stored envelope after payload invalidation](https://github.com/erigontech/erigon/issues/28834) - 2026-12-29
+* [Issue] [cl/beacon: a locally published envelope can be missing from by-root responses](https://github.com/erigontech/erigon/issues/28833) - 2026-12-29
+* [Issue] [cl/persistence/blob_storage: an incomplete pack listing can hide missing columns from recovery](https://github.com/erigontech/erigon/issues/28831) - 2026-12-29
+* [Issue] [cl/persistence/blob_storage: a lookup can restore a stale column bitmap after a pack error](https://github.com/erigontech/erigon/issues/28830) - 2026-12-29
+* [Issue] [db/snapshotsync: RemoveOverlaps can delete the last index for a live segment](https://github.com/erigontech/erigon/issues/28829) - 2026-12-29
+* [Issue] [db/snapshotsync: reclaim deletes a new segment published at the retired path](https://github.com/erigontech/erigon/issues/28827) - 2026-12-29
+* [Issue] [db/seg: PagedWriter.Add can accept a full page after an asynchronous write failure](https://github.com/erigontech/erigon/issues/28794) - 2026-12-29
+* [Issue] [db/kv/membatchwithdb: a failed exact seek can leave another row selected for deletion](https://github.com/erigontech/erigon/issues/28804) - 2026-12-29
+* [Issue] [db/snapshotsync: OpenFolder publishes a retired segment again after unlink fails](https://github.com/erigontech/erigon/issues/28824) - 2026-12-29
+* [Issue] [db/seg: a canceled Flush can return while a page write is still in progress](https://github.com/erigontech/erigon/issues/28805) - 2026-12-29
+* [Issue] [db/version: legacy v1 filenames get a separate group from v1.0](https://github.com/erigontech/erigon/issues/28813) - 2026-12-29
+* [Issue] [db/kv/membatchwithdb: DeleteCurrent after Last deletes the previously selected row](https://github.com/erigontech/erigon/issues/28806) - 2026-12-29
+* [Issue] [db/snapshotsync: reclaim removes an index still needed by a pinned retired segment](https://github.com/erigontech/erigon/issues/28793) - 2026-12-29
+* [Issue] [cl/antiquary: snapshot indexing advances past a missing beacon word](https://github.com/erigontech/erigon/issues/28797) - 2026-12-29
+* [Issue] [cl/antiquary: snapshot indexing leaves a stale canonical root at a trailing empty slot](https://github.com/erigontech/erigon/issues/28796) - 2026-12-29
+* [Commit] [db/kv/mdbx: start duplicate ranges from the seek result (#28856)](https://github.com/erigontech/erigon/commit/e9ed503d8fd806af4c54f20e9939591cbdd5060d) - 2026-12-30
+* [Commit] [db/state/execctx: ignore unwind after close (#28867)](https://github.com/erigontech/erigon/commit/256634925beb91b2b5c25cee68f287879cce0909) - 2026-12-30
+* [Commit] [execution/execmodule: bound catch-up batches in the forkchoice test (#28837)](https://github.com/erigontech/erigon/commit/3ddde9a31660ac08d030e637c07b7a585ff55149) - 2026-12-30
+* [Commit] [db/recsplit/eliasfano32: read the first upper position from the jump table (#28822)](https://github.com/erigontech/erigon/commit/2b0f4d04103317f5cce7ef02096dd94ee426b22f) - 2026-12-30
+* [Commit] [cl/phase1/forkchoice: reuse viable headers in pre-Gloas head selection (#28852)](https://github.com/erigontech/erigon/commit/bfd7827567f185f040a158667a99d3d9897d6711) - 2026-12-30
+* [Commit] [cmd/utils/app: keep snapshots ls from creating datadir directories (#28877)](https://github.com/erigontech/erigon/commit/93ea1adc5a42d31a476d09c68839aceb65b0b45a) - 2026-12-30
+* [Commit] [cl/beacon: look up numeric validator identities by index (#28862)](https://github.com/erigontech/erigon/commit/242f9c45d32270ffffc39bdc2ca3743e4d88f9e0) - 2026-12-30
+* [Commit] [cl/phase1/network: scope verifier workers and timers to their tests (#28869)](https://github.com/erigontech/erigon/commit/82fd5c87b4b4ab8b09b580eb33d8b113c0ec07b1) - 2026-12-30
+* [Commit] [db/datastruct/btindex: reuse offset bits and start leaf reads early (#28717)](https://github.com/erigontech/erigon/commit/95955fd5eb2eaa243070bb78e3f2ddf552b368ff) - 2026-12-29
+* [Commit] [db/state, db/recsplit: prefetch history filter pages with madvise (#28713)](https://github.com/erigontech/erigon/commit/4d113d457961dd846e568067fc7eb91114718402) - 2026-12-29
+* [Commit] [db/datastruct/btindex: narrow large pivot buckets by suffix (#28716)](https://github.com/erigontech/erigon/commit/e84bfed9cae272db025d02e282ddd9376a669f34) - 2026-12-29
+* [Commit] [db/state, db/datastruct: reuse the fuse hash across domain files (#28712)](https://github.com/erigontech/erigon/commit/114506ef6c97bd268e5fef2a68e61b1b1b9c01c4) - 2026-12-29
+* [Commit] [cl/phase1/forkchoice, cl/sentinel: hold a gossip envelope for as long as it waits (#28739)](https://github.com/erigontech/erigon/commit/7cf976d1468f56ad5b90618fda8f82d19db407a2) - 2026-12-29
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 
