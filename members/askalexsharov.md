@@ -2317,6 +2317,30 @@ Team: Erigon
 * [Commit] [execution/vm: read-only Run test fails in Go code, not on nil pointer (#28748)](https://github.com/erigontech/erigon/commit/407232b13c6dd00866debbcdb7b6aab5e8902d32) - 2026-12-30
 * [Commit] [execution/cache: newPayload reads fill the state cache again (#28688)](https://github.com/erigontech/erigon/commit/8deeeb5208bcb03bab21acfb903e3c26ca7874a7) - 2026-12-30
 * [Commit] [go.mod: bump otter to main, about 10% faster state-cache hits (#28756)](https://github.com/erigontech/erigon/commit/2011ac37721b7a72b648c7c506edb8c77d0acee2) - 2026-12-30
+* [Pull Request] [execution/exec: keep a real read failure beside a permit refusal](https://github.com/erigontech/erigon/pull/28976) - 2026-12-31
+* [Pull Request] [db/kv/mdbx: keep the dirty page limit at or above the libmdbx minimum](https://github.com/erigontech/erigon/pull/28978) - 2026-12-31
+* [Pull Request] [node/gointerfaces/grpcutil: reject a TLS CA file with no certificates](https://github.com/erigontech/erigon/pull/28977) - 2026-12-31
+* [Review] [Review on: execution/stagedsync: start late heavy txs before the dispatch window reaches them](https://github.com/erigontech/erigon/pull/27706#pullrequestreview-6569841417) - 2026-12-31
+* [Review] [Review on: db/state: reuse history seek buffers and advance from DupSort hits](https://github.com/erigontech/erigon/pull/28955#pullrequestreview-6569835309) - 2026-12-31
+* [Review] [Review on: cmd/rpcdaemon/graphql, rpc/jsonrpc: fill nextBaseFeePerGas, effectiveTip and syncing](https://github.com/erigontech/erigon/pull/28959#pullrequestreview-6569831899) - 2026-12-31
+* [Review] [Review on: execution/execmodule: open overlay reads outside the module lock](https://github.com/erigontech/erigon/pull/28872#pullrequestreview-6555456384) - 2026-12-30
+* [Review] [Review on: db/etl: reject truncated spill records during merge](https://github.com/erigontech/erigon/pull/28857#pullrequestreview-6555472937) - 2026-12-30
+* [Review] [Review on: db/state: skip redundant seeks when adding index chunks](https://github.com/erigontech/erigon/pull/28864#pullrequestreview-6568710386) - 2026-12-31
+* [Review] [Review on: cl/transition: check Gloas signatures beside the state transition](https://github.com/erigontech/erigon/pull/28931#pullrequestreview-6568973472) - 2026-12-31
+* [Review] [Review on: cl/beacon/handler: exclude slashed validators from the votes in global validator inclusion](https://github.com/erigontech/erigon/pull/28755#pullrequestreview-6568788155) - 2026-12-31
+* [Review] [Review on: rpc/jsonrpc: run the AuRa block-start hook of debug_intermediateRoots and debug_traceBlock on a replay copy](https://github.com/erigontech/erigon/pull/28799#pullrequestreview-6560267557) - 2026-12-30
+* [Review] [Review on: rpc/jsonrpc: fail overlay_getLogs when a worker's view has another chain](https://github.com/erigontech/erigon/pull/28790#pullrequestreview-6555413608) - 2026-12-30
+* [Review] [Review on: rpc/jsonrpc: return the client-limit error when the eth_callMany budg…](https://github.com/erigontech/erigon/pull/28963#pullrequestreview-6568763075) - 2026-12-31
+* [Review] [Review on: cl/beacon/handler: keep the signed execution requests when unblinding an Electra block](https://github.com/erigontech/erigon/pull/28957#pullrequestreview-6568781611) - 2026-12-31
+* [Review] [Review on: db/seg, db/state: stop PagedWriter workers on Close](https://github.com/erigontech/erigon/pull/28378#pullrequestreview-6569007995) - 2026-12-31
+* [Review] [Review on: rpc/jsonrpc: return the block access list of a non-canonical block hash](https://github.com/erigontech/erigon/pull/28828#pullrequestreview-6568765172) - 2026-12-31
+* [Review] [Review on: db/snapshotsync: share commitment checks before header download](https://github.com/erigontech/erigon/pull/28923#pullrequestreview-6568732535) - 2026-12-31
+* [Review] [Review on: db/etl: advance the winning merge input in place](https://github.com/erigontech/erigon/pull/28844#pullrequestreview-6568717169) - 2026-12-31
+* [Pull Request] [db/state, btindex: return an error on a .kv file ending after a key](https://github.com/erigontech/erigon/pull/28980) - 2026-12-31
+* [Commit] [db/datastruct/btindex, db/state: return read error from Cursor.Next (#28886)](https://github.com/erigontech/erigon/commit/f209982018421c1a0d46a16244431e16f2984df0) - 2026-12-31
+* [Commit] [all: drop benchmarks that never run or measure nothing useful (#28746)](https://github.com/erigontech/erigon/commit/5274868ccb43a2808c825a55a90fe9674a788e67) - 2026-12-31
+* [Commit] [db/state: speed up the storage prefix walk of self-destruct (#28742)](https://github.com/erigontech/erigon/commit/68eda4865ae62a0837ea8820fdfc6ce6aedc69fe) - 2026-12-30
+* [Commit] [execution/vm: skip the precompile cache for a rejected ecrecover input (#28791)](https://github.com/erigontech/erigon/commit/edc44c137b093f2a5026758af808d9df70d017d7) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26

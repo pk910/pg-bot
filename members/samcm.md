@@ -749,6 +749,17 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(post-quantum): add PQ-Orbit page showing who holds the core that finalizes Ethereum (#627)](https://github.com/ethpandaops/lab/commit/ee7df84830fc8c85d2463ff4d074eabd71cd9d56) - 2026-12-21
 * [Pull Request] [chore(pqai): follow the latest consensus-specs commit](https://github.com/ethpandaops/lab/pull/667) - 2026-12-27
 * [Commit] [chore(pqai): follow the latest consensus-specs commit (#667)](https://github.com/ethpandaops/lab/commit/4e6d27dbd7c8aefc524fa6cbed66dc57805b7a52) - 2026-12-27
+* [Pull Request] [perf(build): split generated Zod types, typecheck with tsgo, shard Vet CI](https://github.com/ethpandaops/lab/pull/685) - 2026-12-31
+* [Pull Request] [fix(forks): "Who updated" names the operator of a custom build](https://github.com/ethpandaops/lab/pull/684) - 2026-12-30
+* [Pull Request] [feat(forks): rebuild the Forks page around what is next and what is live](https://github.com/ethpandaops/lab/pull/683) - 2026-12-30
+* [Pull Request] [style(forks): put Yes and No at the end of their rows, and cut two lines on the EIP-8560 page](https://github.com/ethpandaops/lab/pull/682) - 2026-12-30
+* [Pull Request] [feat(forks): show who updated by day, and put "Do I need to update?" first](https://github.com/ethpandaops/lab/pull/681) - 2026-12-30
+* [Commit] [perf(build): split generated Zod types, typecheck with tsgo, shard Vet CI (#685)](https://github.com/ethpandaops/lab/commit/b8a59cb384f7c230334356523074469595cf2c57) - 2026-12-31
+* [Commit] [feat(forks): follow EIP-8560 on Hoodi and Sepolia](https://github.com/ethpandaops/lab/commit/4ef322f9969da98385b1d63dae292ac9f3776b2f) - 2026-12-30
+* [Commit] [fix(forks): "Who updated" names the operator of a custom build (#684)](https://github.com/ethpandaops/lab/commit/518c885426a6d8572594ab2b5fc11dbe3ec6180c) - 2026-12-30
+* [Commit] [feat(forks): rebuild the Forks page around what is next and what is live](https://github.com/ethpandaops/lab/commit/7d80aa4195c12290b5f88e622c52b91c8c4ddc36) - 2026-12-30
+* [Commit] [style(forks): put Yes and No at the end of their rows, and cut two lines on the EIP-8560 page (#682)](https://github.com/ethpandaops/lab/commit/872599a3ccaeb7edb8d729a76e10b7cfd869a138) - 2026-12-30
+* [Commit] [feat(forks): show who updated by day, and put "Do I need to update?" first (#681)](https://github.com/ethpandaops/lab/commit/c0c802817ecd7710080d90ce3b0e753789420db0) - 2026-12-30
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

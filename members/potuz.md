@@ -145,6 +145,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Avoid quadratic list lookups in the Izar upgrade (#6066)](https://github.com/ethereum/consensus-specs/commit/3da9fb84223ae0a756a2255be96e75e563195bc2) - 2026-12-24
 * [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6551868118) - 2026-12-29
 * [Review] [Review on: Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6547051912) - 2026-12-29
+* [Review] [Review on: Preserve historical validator versions](https://github.com/ethereum/consensus-specs/pull/6141#pullrequestreview-6567118022) - 2026-12-30
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12
