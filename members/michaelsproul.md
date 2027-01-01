@@ -8,6 +8,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Amich
 
 ## Contributions
 
+## Q1 2027
+
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Review] [Review on: Recompute the head after setup in EF gossip tests](https://github.com/sigp/lighthouse/pull/11003#pullrequestreview-6580652041) - 2027-01-01
 ## Q4 2026
 
 

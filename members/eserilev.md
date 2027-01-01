@@ -162,6 +162,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Make the execution payload envelope fork-aware for EIP-8483](https://github.com/sigp/lighthouse/pull/10797#pullrequestreview-6549875472) - 2026-12-29
 * [Pull Request] [Enforce progressive list limits and run the ssz_limit EF tests](https://github.com/sigp/lighthouse/pull/10995) - 2026-12-30
 * [Pull Request] [Run Heze EF tests](https://github.com/sigp/lighthouse/pull/10994) - 2026-12-30
+* [Review] [Review on: Quote sweep_threshold in Heze PQ registration JSON](https://github.com/sigp/lighthouse/pull/10998#pullrequestreview-6570156172) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

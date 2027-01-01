@@ -869,6 +869,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/transition, cl/phase1, cl/utils: process block attestations in parallel (#28848)](https://github.com/erigontech/erigon/commit/448893b86f5c0f8776ce1ea1e58d1b62bd60b240) - 2026-12-31
 * [Commit] [cl/phase1/forkchoice: avoid checkpoint state rebuilds after a restart (#28934)](https://github.com/erigontech/erigon/commit/8b62b2e4ae69a4b8c81e5d346cf09f947a73a7fe) - 2026-12-30
 * [Commit] [cl/phase1, cl/transition: follow the bid and Heze deposit rules of consensus-specs v1.7.4 (#28880)](https://github.com/erigontech/erigon/commit/d6adba9de42a6ae141597003ec24a8a6275c5002) - 2026-12-30
+* [Pull Request] [cl: prepare the partial data column exchange for Caplin](https://github.com/erigontech/erigon/pull/29006) - 2026-12-31
+* [Review] [Review on: cl/phase1, cl/beacon: update the head before the block write](https://github.com/erigontech/erigon/pull/28947#pullrequestreview-6571157565) - 2026-12-31
+* [Commit] [cl/sentinel, cl/phase1: hide held envelopes that build on a rejected payload (#28962)](https://github.com/erigontech/erigon/commit/c092f4836173d25efe04e2bd92b960faabdfb108) - 2026-12-31
 ## Q3 2026
 
 

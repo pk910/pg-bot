@@ -384,6 +384,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(discovery): dial QUIC, and skip execution nodes on another fork (#1216)](https://github.com/ethpandaops/xatu/commit/c7a7179deaabb1a1711493012c82eca72832656e) - 2026-12-30
 * [Commit] [discovery: advertise the discv5 UDP port in the local ENR (#1184)](https://github.com/ethpandaops/xatu/commit/6c5f418f856ce4ef3d4cf091bb82d392dbe41363) - 2026-12-29
 * [Commit] [fix: record Lighthouse, Teku and Lodestar nodes in discovery, and accept node records the server never stored (#1209)](https://github.com/ethpandaops/xatu/commit/2da305e63e01283c582a0a9929e243bf3cf6db43) - 2026-12-29
+* [Pull Request] [feat: decode Izar of consensus-specs v1.7.5](https://github.com/ethpandaops/xatu/pull/1218) - 2026-12-31
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -760,6 +761,10 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(forks): rebuild the Forks page around what is next and what is live](https://github.com/ethpandaops/lab/commit/7d80aa4195c12290b5f88e622c52b91c8c4ddc36) - 2026-12-30
 * [Commit] [style(forks): put Yes and No at the end of their rows, and cut two lines on the EIP-8560 page (#682)](https://github.com/ethpandaops/lab/commit/872599a3ccaeb7edb8d729a76e10b7cfd869a138) - 2026-12-30
 * [Commit] [feat(forks): show who updated by day, and put "Do I need to update?" first (#681)](https://github.com/ethpandaops/lab/commit/c0c802817ecd7710080d90ce3b0e753789420db0) - 2026-12-30
+* [Pull Request] [chore(ci): remove platform deploy dispatch from release workflow](https://github.com/ethpandaops/lab/pull/688) - 2026-12-31
+* [Pull Request] [perf(ci): cache go.sum-verified Go modules and build cache in release](https://github.com/ethpandaops/lab/pull/687) - 2026-12-31
+* [Commit] [chore(ci): remove platform deploy dispatch from release workflow (#688)](https://github.com/ethpandaops/lab/commit/28a906d7bc68ace2e9bcc878cd46d77158cbc504) - 2026-12-31
+* [Commit] [perf(ci): cache go.sum-verified Go modules and build cache in release (#687)](https://github.com/ethpandaops/lab/commit/dae771f0e022dfcecfec38ed287619ed5eaabaf9) - 2026-12-31
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 
@@ -770,6 +775,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #940 from ethpandaops/image-mirror](https://github.com/ethpandaops/dora/commit/b26fef1a1701ef4ca01b8ebe44c7a1261b7b76cd) - 2026-11-24
 * [Pull Request] [Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/dora/pull/958) - 2026-12-07
 * [Review] [Review on: Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/dora/pull/958#pullrequestreview-6237382759) - 2026-12-08
+* [Review] [Review on: slot waves: query the xatu-cbt tables directly](https://github.com/ethpandaops/dora/pull/988#pullrequestreview-6571696369) - 2026-12-31
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/assertoor/pull/246#pullrequestreview-5596802760) - 2026-10-21
 

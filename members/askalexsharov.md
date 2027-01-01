@@ -8,6 +8,26 @@ Team: Erigon
 
 ## Contributions
 
+## Q1 2027
+
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Pull Request] [test: stop waiting on a log tick and on a missing chaindata](https://github.com/erigontech/erigon/pull/29011) - 2027-01-01
+* [Review] [Review on: db/integrity, cmd/utils/app: check all latest code entries on request](https://github.com/erigontech/erigon/pull/28983#pullrequestreview-6580876095) - 2027-01-01
+* [Review] [Review on: execution/tracing: stop JS getState on read errors, fix padding limit](https://github.com/erigontech/erigon/pull/28979#pullrequestreview-6579983662) - 2027-01-01
+* [Review] [Review on: db/snapshotsync: no Caplin state merge across an unindexed file](https://github.com/erigontech/erigon/pull/28919#pullrequestreview-6580902738) - 2027-01-01
+* [Review] [Review on: execution/exec: keep a real read failure beside a permit refusal](https://github.com/erigontech/erigon/pull/28976#pullrequestreview-6579933999) - 2027-01-01
+* [Review] [Review on: db/integrity: check latest code and storage without account history files](https://github.com/erigontech/erigon/pull/28971#pullrequestreview-6580709141) - 2027-01-01
+* [Review] [Review on: db/state/execctx: benchmark storage hits with transaction visibility](https://github.com/erigontech/erigon/pull/28969#pullrequestreview-6580710425) - 2027-01-01
+* [Review] [Review on: rpc/jsonrpc: report pruned history in erigon_* as 4444](https://github.com/erigontech/erigon/pull/28997#pullrequestreview-6580871510) - 2027-01-01
+* [Review] [Review on: db/snaptype, db/snapcfg: export IsCaplinState, drop the 1m seedable case](https://github.com/erigontech/erigon/pull/28984#pullrequestreview-6580839714) - 2027-01-01
+* [Review] [Review on: db/state: check a late v3 history root with an explicit transaction](https://github.com/erigontech/erigon/pull/28968#pullrequestreview-6580838517) - 2027-01-01
+* [Review] [Review on: db/version: mask the legacy v1- prefix in file names](https://github.com/erigontech/erigon/pull/28884#pullrequestreview-6580833698) - 2027-01-01
+* [Review] [Review on: db/state: test commitment history wider than domain files](https://github.com/erigontech/erigon/pull/28967#pullrequestreview-6580705983) - 2027-01-01
+* [Review] [Review on: cl/beacon/handler: report no votes of slashed validators in validator inclusion since Altair](https://github.com/erigontech/erigon/pull/28991#pullrequestreview-6580826583) - 2027-01-01
+* [Review] [Review on: ci: run five Hive gate jobs on GitHub-hosted runners](https://github.com/erigontech/erigon/pull/28942#pullrequestreview-6580732642) - 2027-01-01
+* [Commit] [node/gointerfaces/grpcutil: reject a TLS CA file with no certificates (#28977)](https://github.com/erigontech/erigon/commit/11d20ef12b8cfb30935a5df039b070411874547c) - 2027-01-01
+* [Commit] [execution/exec: keep a real read failure beside a permit refusal (#28976)](https://github.com/erigontech/erigon/commit/d7210a41fbf9f33868b90c121f08ad2091eb07d5) - 2027-01-01
 ## Q4 2026
 
 
@@ -2341,6 +2361,8 @@ Team: Erigon
 * [Commit] [all: drop benchmarks that never run or measure nothing useful (#28746)](https://github.com/erigontech/erigon/commit/5274868ccb43a2808c825a55a90fe9674a788e67) - 2026-12-31
 * [Commit] [db/state: speed up the storage prefix walk of self-destruct (#28742)](https://github.com/erigontech/erigon/commit/68eda4865ae62a0837ea8820fdfc6ce6aedc69fe) - 2026-12-30
 * [Commit] [execution/vm: skip the precompile cache for a rejected ecrecover input (#28791)](https://github.com/erigontech/erigon/commit/edc44c137b093f2a5026758af808d9df70d017d7) - 2026-12-30
+* [Commit] [db/kv/mdbx: keep the dirty page limit at or above the libmdbx minimum (#28978)](https://github.com/erigontech/erigon/commit/6102a7f9955c778865628552c8df33c8149a739d) - 2026-12-31
+* [Commit] [db, go.mod: skip fsync of test-built files, faster erigon start (#28945)](https://github.com/erigontech/erigon/commit/4c792de39e6d9cde29d5d5d917b9ad564af57da8) - 2026-12-31
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Pull Request] [mainnet/debug_traceCall: test_21 expects an out-of-range tx index error](https://github.com/erigontech/rpc-tests/pull/643) - 2026-10-26
