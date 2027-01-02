@@ -8,6 +8,21 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Note and test the Izar correlation penalty divisor](https://github.com/ethereum/consensus-specs/pull/6162) - 2027-01-01
+* [Pull Request] [Keep unsettled payments of unregistered builders at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6152) - 2027-01-01
+* [Review] [Review on: Keep unsettled payments of unregistered builders at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6152#pullrequestreview-6586071151) - 2027-01-01
+
+[OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
+* [Pull Request] [Add XMSS signature verification](https://github.com/OffchainLabs/prysm/pull/18227) - 2027-01-01
+* [Pull Request] [Add the Izar block and execution payload envelope wrappers](https://github.com/OffchainLabs/prysm/pull/18226) - 2027-01-01
+* [Pull Request] [Add the Izar beacon state](https://github.com/OffchainLabs/prysm/pull/18225) - 2027-01-01
+* [Pull Request] [Add the Izar consensus types](https://github.com/OffchainLabs/prysm/pull/18224) - 2027-01-01
+* [Pull Request] [Add the Izar execution request types](https://github.com/OffchainLabs/prysm/pull/18223) - 2027-01-01
+* [Pull Request] [Add the Izar fork version and config](https://github.com/OffchainLabs/prysm/pull/18222) - 2027-01-01
 ## Q4 2026
 
 

@@ -13,6 +13,12 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Review] [Review on: fix(rpc): accept 0x as storage slot 0 in eth_getStorageAt and eth_getStorageValues](https://github.com/NethermindEth/nethermind/pull/17366#pullrequestreview-6580897474) - 2027-01-01
+* [Review] [Review on: feat(beaconchain): perform validator duties on Gloas](https://github.com/NethermindEth/nethermind/pull/17389#pullrequestreview-6587824208) - 2027-01-02
+* [Review] [Review on: feat(rpc): add eth_callBundle](https://github.com/NethermindEth/nethermind/pull/17376#pullrequestreview-6585852359) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_callMany](https://github.com/NethermindEth/nethermind/pull/17375#pullrequestreview-6585687080) - 2027-01-01
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6582311147) - 2027-01-01
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6581147032) - 2027-01-01
+* [Review] [Review on: feat(specs)!: enable EIP-8483 in Bogota and remove Eip8483Prototype](https://github.com/NethermindEth/nethermind/pull/17365#pullrequestreview-6585219536) - 2027-01-01
 ## Q4 2026
 
 

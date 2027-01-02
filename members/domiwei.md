@@ -8,6 +8,13 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 
 ## Contributions
 
+## Q1 2027
+
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Review] [Review on: cl/phase1/network/services: track seen proposer slashings per fork version](https://github.com/erigontech/erigon/pull/29001#pullrequestreview-6581332905) - 2027-01-01
+* [Review] [Review on: cl/beacon/handler: read the participation of validator inclusion from the state of the canonical block](https://github.com/erigontech/erigon/pull/28990#pullrequestreview-6581338077) - 2027-01-01
+* [Commit] [cl/phase1/network/services: ignore Gloas data columns at or before the finalized slot (#29013)](https://github.com/erigontech/erigon/commit/29e3c125fc28e093853363bf5510da4c2a785ed5) - 2027-01-01
 ## Q4 2026
 
 
